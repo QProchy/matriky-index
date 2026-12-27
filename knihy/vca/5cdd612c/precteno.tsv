@@ -1,2 +1,5 @@
-snimek	datum	typ	obec	osoby	ostatni	jistota	cetl	odkaz
+snimek	datum	typ	obec	osoby	ostatni	jistota	cetl	odkaz	text
 19	1785-04-21	Z	Loukov 6	zemřelý: Jan Adam Gerhart (Krhart), 29 let	katolík, mužské; příčina smrti kurentem nedočtena („Wirtem sešlý“ [?]); oddíl Loukov	střední (příčina smrti nečitelná)	ppfeifer + claude-sonnet-5-5/medium 2026-11-05	
+92R	1796-05-17	Z	Broumova Lhota 13	zemřelý: Anna; manžel: Wogtěcha Mikiša	věk nevyplněn; oddíl Lhota, č. 13; přepis zkrácený (citováno jen jméno)	vysoká	roman.schulz + claude-opus-5-5/high 2026-12-27		Anna Wogtěcha Mikiša Podružího [?] manželka
+94R	1799-08	Z	Broumova Lhota 13	zemřelý: Mitiß Woytěch	datum nejisté (den čten [18.?]); věk 68; nemoc Starost (stáří); oddíl Lhota, č. 13; přepis zkrácený	střední	roman.schulz + claude-opus-5-5/high 2026-12-27		Mitiß Woytěch Stadlec [?] ¦ 68 ¦ Starost
+140	1799-08	J		zemřelý: Mikiš Vojtěch	rejstřík zemřelých; odkaz pag. 73	vysoká	roman.schulz + claude-opus-5-5/high 2026-12-27		Mikiš Vojtěch ¦ 73
