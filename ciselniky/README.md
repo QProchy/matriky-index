@@ -25,14 +25,15 @@ města jen kostel světce.
 u Rakovníka a u Litomyšle), návrh nedostane. Kde bod farní obce neodpovídá faře (Strahov RÚIAN v Praze nezná),
 patří řádek doplnit ručně; `kostely` existující řádky nepřepisuje a návrhy far, které index už nemá, smaže.
 
-`indexy-jinde.tsv` – jmenné rejstříky knih na [pmgenealogie.cz](https://pmgenealogie.cz/SeznamMatrik), stav k 30. 12. 2026:
+`indexy-jinde.tsv` – jmenné rejstříky knih na [pmgenealogie.cz](https://pmgenealogie.cz/SeznamMatrik):
 archiv, původce, signatura, typ, roky, odkaz do jejich hledání a kniha indexu, je-li tu; sloupce popisuje
 [docs/FORMAT.md](../docs/FORMAT.md#rejstříky-na-pmgenealogiecz). Tabulka říká jen, že rejstřík existuje, záznamy z něj
-nepřebírá. Obnovení: v prohlížeči otevřít jednu po druhé všechny strany seznamu (`?pageIndex=1`, `2`, …, dokud mají
-řádky), každou uložit do jedné složky mimo repozitář (celou jako HTML, nebo tabulku zkopírovanou jako text) a spustit
-`python tools/indexy_jinde.py <složka> --nanecisto`, pak bez `--nanecisto`. Skriptem strany nestahujte. Nástroj přidá
-nové knihy, přepíše změněné a vypíše zmizelé; zmizí-li víc než 5 % řádků, nezapíše nic. Dvojice „k posouzení“ ověřte
-v knize a doplňte do sloupce `kniha` ručně. Nakonec sem napište nové datum stavu.
+nepřebírá. Obnovuje ji workflow [Rejstříky na jiných webech](../.github/workflows/rejstriky-jinde.yml) 30. března, června,
+září a prosince: projde strany seznamu (asi 12, jednu za 10 s), přidá nové knihy, přepíše změněné a vyřadí zmizelé. Když
+web odmítne, strana nevypadá jako seznam nebo zmizí víc než 5 % řádků, skončí chybou a tabulka zůstane. Co udělal, vypíše
+v souhrnu běhu; dvojice „k posouzení“ odtud ověřte v knize a doplňte do sloupce `kniha` ručně. Obnovit ji jde i bez
+stahování: strany uložené z prohlížeče (celé jako HTML, nebo tabulka zkopírovaná jako text) dejte do jedné složky mimo
+repozitář a spusťte `python tools/indexy_jinde.py <složka> --nanecisto`, pak bez `--nanecisto`.
 
 `mista.tsv` – kam patří jméno obce, jak ho píšou zápisy jedné fary (fara = archiv/klíč fary, u knihy bez fary
 archiv/kniha): kód části obce z RÚIAN (`obec:<kód>` u celé obce, `wikidata:<Q>` u místa mimo RÚIAN), název, okres,

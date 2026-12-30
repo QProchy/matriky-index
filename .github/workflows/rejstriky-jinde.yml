@@ -1,0 +1,58 @@
+# Jednou za čtvrt roku obnoví ciselniky/indexy-jinde.tsv podle seznamu rejstříků na pmgenealogie.cz: asi 12 stran, jedna
+# za 10 s (tools/indexy_jinde.py --stahni). Když web odmítne, strana nevypadá jako seznam nebo zmizí víc než 5 % řádků,
+# běh skončí chybou a tabulka zůstane. Odmítnutí se neobchází; strany pak jde uložit z prohlížeče (ciselniky/README.md).
+name: Rejstříky na jiných webech
+on:
+  schedule:
+    - cron: "17 4 30 3,6,9,12 *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: rejstriky-jinde
+  cancel-in-progress: false
+jobs:
+  obnova:
+    # Forky na cizí web nechodí.
+    if: github.repository_owner == 'pe-pan'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash  # s pipefail, aby chyba nástroje prošla přes tee
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: Obnova tabulky
+        run: python tools/indexy_jinde.py --stahni ../strany 2>&1 | tee ../vypis.txt
+      - name: Souhrn
+        if: always()
+        run: |
+          if [ -f ../vypis.txt ]; then { echo '```'; cat ../vypis.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"; fi
+      - name: Kontrola a commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tabulka=ciselniky/indexy-jinde.tsv
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Mezitím mohl přibýt další commit; tabulka se pak ze stažených stran složí znovu nad ním.
+          for i in 1 2 3; do
+            if git diff --quiet -- "$tabulka"; then echo "Tabulka je beze změny."; exit 0; fi
+            git add "$tabulka"
+            git commit -q -m "Rejstříky na pmgenealogie.cz podle jejich seznamu"
+            python tools/kontrola.py --zmeny origin/main
+            if git push; then
+              # Push s tokenem workflow ostatní nespustí.
+              for w in pages.yml kontrola.yml; do gh workflow run "$w" --repo "$GITHUB_REPOSITORY" --ref main; done
+              exit 0
+            fi
+            git fetch origin main
+            git reset -q --hard origin/main
+            python tools/indexy_jinde.py ../strany
+          done
+          exit 1

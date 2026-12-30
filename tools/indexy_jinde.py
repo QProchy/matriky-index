@@ -1,10 +1,12 @@
 """Tabulka jmenných rejstříků na jiných webech: ciselniky/indexy-jinde.tsv ze seznamu knih na pmgenealogie.cz.
 
     python tools/indexy_jinde.py <složka nebo soubory uložených stran> [--nanecisto]
+    python tools/indexy_jinde.py --stahni <prázdná složka> [--nanecisto]
 
-Vstupem jsou strany seznamu https://pmgenealogie.cz/SeznamMatrik (?pageIndex=1, 2, …), které člověk otevřel v prohlížeči
-a uložil mimo repozitář: buď celé jako HTML, nebo tabulka zkopírovaná jako text se sloupci oddělenými tabulátorem.
-Nástroj sám nic nestahuje. Vždy patří dovnitř všechny strany: co v nich není, platí za zmizelé.
+Vstupem jsou strany seznamu https://pmgenealogie.cz/SeznamMatrik (?pageIndex=1, 2, …) uložené mimo repozitář: buď celé
+jako HTML, nebo tabulka zkopírovaná z prohlížeče jako text se sloupci oddělenými tabulátorem. Vždy patří dovnitř všechny
+strany: co v nich není, platí za zmizelé. S --stahni si je nástroj do složky nejdřív uloží sám, jednu za 10 s; jednou za
+čtvrt roku ho tak pouští workflow rejstriky-jinde.yml, častěji to není potřeba. Záznamy z rejstříků nestahuje.
 
 Nové knihy přidá, změněné přepíše, zmizelé vypíše a z tabulky vyřadí. Zmizí-li víc než MEZ_UBYTKU řádků, nezapíše nic,
 protože nejspíš chybí některá strana. Kniha indexu (sloupec kniha) se doplní, když sedí archiv, signatura a k tomu obec
@@ -25,7 +27,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import parse_qsl, quote, urlsplit
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path[:0] = [str(Path(__file__).resolve().parent), str(Path(__file__).resolve().parent / "scan")]
+import slusne  # noqa: E402
 import tsv  # noqa: E402
 
 REPO = Path(__file__).resolve().parent.parent
@@ -34,6 +37,7 @@ SLOUPCE = ("zdroj", "archiv", "puvodce", "signatura", "typ", "roky", "rozsah", "
 ZDROJ = "pmgenealogie.cz"
 SEZNAM = "https://pmgenealogie.cz/SeznamMatrik"
 MEZ_UBYTKU = 0.05
+NEJVIC_STRAN = 60  # pojistka proti nekonečnému listování; seznam má 12 stran po 100 řádcích
 NEJVIC_CIZICH = 3  # tolik cizích knih poznámka vyjmenuje, zbytek jen spočítá
 TYPY = {"Narození": "N", "Oddaní": "O", "Zemřelí": "Z"}
 STRANKY = {"N": "Birth", "O": "Marriage", "Z": "Death"}
@@ -81,6 +85,24 @@ def cti_stranu(text):
         radky = [r.split("\t") for r in text.splitlines()]
     radky = [[" ".join(b.split()) for b in r[:6]] for r in radky]
     return [r for r in radky if len(r) == 6 and r[3] in TYPY]
+
+
+def stahni(slozka):
+    """Uloží do prázdné složky všechny strany seznamu. Konec pozná podle vypnutého odkazu na další stranu, ne podle
+    prázdné strany: tou by se mohla tvářit i chybová stránka uprostřed."""
+    slozka.mkdir(parents=True, exist_ok=True)
+    if any(slozka.iterdir()):
+        raise ValueError(f"složka {slozka} není prázdná")
+    for n in range(1, NEJVIC_STRAN + 1):
+        with slusne.urlopen(f"{SEZNAM}?pageIndex={n}") as odpoved:
+            text = odpoved.read().decode("utf-8")
+        dalsi = re.search(rf"<a\b[^>]*\bpageIndex={n + 1}\b[^>]*>", text)
+        if not dalsi or not cti_stranu(text):
+            raise ValueError(f"strana {n} nevypadá jako seznam knih")
+        (slozka / f"strana-{n:02}.html").write_text(text, encoding="utf-8")
+        if re.search(r"\bdisabled\b", dalsi[0]):
+            return
+    raise ValueError(f"seznam má víc než {NEJVIC_STRAN} stran")
 
 
 def radek_seznamu(r):
@@ -338,8 +360,16 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("strany", nargs="+", type=Path, help="složka s uloženými stranami, nebo soubory")
+    ap.add_argument("--stahni", action="store_true", help="strany nejdřív stáhnout do zadané prázdné složky")
     ap.add_argument("--nanecisto", action="store_true", help="jen vypsat, co by se změnilo")
     a = ap.parse_args()
+    if a.stahni:
+        if len(a.strany) != 1:
+            ap.error("--stahni chce jednu složku")
+        try:
+            stahni(a.strany[0])
+        except (ValueError, OSError, slusne.Zablokovano) as e:
+            sys.exit(f"Nic nezapsáno, seznam se nestáhl: {e}")
     soubory = [s for p in a.strany for s in (sorted(x for x in p.iterdir() if x.is_file()) if p.is_dir() else [p])]
     try:
         radky, pocty = nacti_strany(soubory)

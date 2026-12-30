@@ -462,6 +462,31 @@ with tempfile.TemporaryDirectory() as tmp:
          f"rejstříky jinde: chybí-li strana, tabulka zůstane ({zprava})")
     (ij.REPO, ij.TABULKA), sys.argv = puvodni, argv
 
+    # Stažení seznamu bez sítě: konec je vypnutý odkaz na další stranu, chybová stránka uprostřed nesmí projít.
+    def strana(n, posledni=False, radku=1):
+        return ("<table>" + "".join("<tr>" + "".join(f"<td>{b}</td>" for b in SEZNAM[0]) + "</tr>" for _ in range(radku))
+                + f'</table><a class="btn" href="/SeznamMatrik?pageIndex={n - 1}">Previous</a>'
+                + f'<a class="btn{" disabled" if posledni else ""}" href="/SeznamMatrik?pageIndex={n + 1}">Next</a>')
+
+    def stazeni(jmeno, strany):
+        dotazy, puvodni_urlopen = [], ij.slusne.urlopen
+        ij.slusne.urlopen = lambda url: dotazy.append(url) or io.BytesIO(strany[len(dotazy) - 1].encode())
+        try:
+            ij.stahni(d / jmeno)
+            chyba = ""
+        except ValueError as e:
+            chyba = str(e)
+        finally:
+            ij.slusne.urlopen = puvodni_urlopen
+        return [u.rsplit("=", 1)[1] for u in dotazy], len(list((d / jmeno).iterdir())), chyba
+
+    over(stazeni("cele", [strana(1), strana(2), strana(3, posledni=True), strana(4)]) == (["1", "2", "3"], 3, ""),
+         "rejstříky jinde: stažení skončí stranou s vypnutým odkazem na další")
+    for jmeno, vadna in (("chyba", "<h1>Údržba</h1>"), ("prazdna", strana(2, radku=0))):
+        over(stazeni(jmeno, [strana(1), vadna])[2] == "strana 2 nevypadá jako seznam knih",
+             f"rejstříky jinde: vadná strana uprostřed stažení zastaví ({jmeno})")
+    over("není prázdná" in stazeni("cele", [])[2], "rejstříky jinde: do složky se staršími stranami se nestahuje")
+
 RUCNI = {"kde": "pmgenealogie.cz", "url": "https://pmgenealogie.cz/Birth?Searchstring6=170-2", "typ": "N", "zapsal": "Jan Novák"}
 over([(x["kde"], x["typ"]) for x in web.indexovano({"indexovano": [RUCNI]}, [
         {"kde": "pmgenealogie.cz", "url": f"https://pmgenealogie.cz/{s}?SearchString6=170-2&SearchString4=1784&SearchString5=1798", "typ": t}

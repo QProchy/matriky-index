@@ -38,7 +38,9 @@ INTERVAL = {"stranka": 2.0, "obrazek": 0.2}
 # ne dlaždice, takže i 1 za 2 s je pro ni znát.
 POMALE = {"www.mza.cz": {"stranka": 5.0, "obrazek": 2.0},
           # eBadatelna SOA Praha: každý snímek je stránka prohlížeče a obrázek; aspoň 15 s na snímek
-          "ebadatelna.soapraha.cz": {"stranka": 15.0, "obrazek": 2.0}}
+          "ebadatelna.soapraha.cz": {"stranka": 15.0, "obrazek": 2.0},
+          # Web dobrovolníků na malém hostingu; stahuje se z něj jen seznam rejstříků (tools/indexy_jinde.py)
+          "pmgenealogie.cz": {"stranka": 10.0, "obrazek": 10.0}}
 BLOKACE = 30 * 60
 SELHANI, PAUZA_SELHANI = 3, 10 * 60
 STAV = Path(os.environ.get("SLUSNE_STAV", Path.home() / ".cache" / "rodokmen-slusne"))

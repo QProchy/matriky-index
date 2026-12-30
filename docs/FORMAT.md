@@ -64,8 +64,8 @@ tools/
                   prosby o přečtení a žádosti o celou knihu od čtenářů bez účtu na GitHubu vloží jako bot do issue,
                   pošle e-maily; nastavení v cteni_relay/README.md
   ruian_body.py   definiční body částí obcí z RÚIAN pro mapu čtení (ciselniky/ruian_casti_obci_body.tsv)
-  indexy_jinde.py tabulka jmenných rejstříků na pmgenealogie.cz (ciselniky/indexy-jinde.tsv) z uložených stran jejich
-                  seznamu knih
+  indexy_jinde.py tabulka jmenných rejstříků na pmgenealogie.cz (ciselniky/indexy-jinde.tsv) ze stran jejich
+                  seznamu knih; čtvrtletně ji obnovuje workflow rejstriky-jinde.yml
   mista.py        tabulka míst a farních kostelů pro mapu čtení (ciselniky/mista.tsv, fary.tsv; návrhy z RÚIAN a Wikidat)
   web.py          vyrobí webovou stránku indexu do _site/ (GitHub Pages), i soubory po obcích s okresem podle RÚIAN
   statistiky_zapisu.py  podklady grafů na stránce statistik: měsíce, zlé roky, věk zemřelých, jména, okresy, novinky
@@ -160,8 +160,8 @@ i v tabulce, ukáže web jednou. Jeden řádek je jedna kniha, jeden typ zápis�
 | `zmeneno` | datum změny podle jejich seznamu |
 | `poznamka` | upozornění k odkazu: které jiné knihy najde taky (jejich hledání bere signaturu jako část slova, `216` najde i `12161`), nebo že jsou roky v seznamu zjevně chybně a odkaz je proto bez let |
 
-Tabulku píše `tools/indexy_jinde.py`, postup je v [ciselniky/README.md](../ciselniky/README.md). Ručně se doplňuje jen
-sloupec `kniha`; vyplněný nástroj nepřepíše. `tools/kontrola.py` hlídá sloupce, hodnoty, opakované řádky, že kniha
+Tabulku píše `tools/indexy_jinde.py`, jednou za čtvrt roku sám ([ciselniky/README.md](../ciselniky/README.md)). Ručně se
+doplňuje jen sloupec `kniha`; vyplněný nástroj nepřepíše. `tools/kontrola.py` hlídá sloupce, hodnoty, opakované řádky, že kniha
 existuje a že odkaz a poznámka odpovídají zbytku tabulky.
 
 ## Celé přečtené snímky
