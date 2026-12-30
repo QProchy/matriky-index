@@ -5,3 +5,7 @@ roky: "1595–1873"
 url: "https://www.mza.cz/actapublica/matrika/detail/6822"
 obsah: "snímek = číslo snímku na portálu"
 poznamka: "zápisy přečtené při práci na rodokmenu; jen vybrané zápisy, ne celá kniha"
+precteno_cele:
+  - snimky: "119–120"
+    typ: N
+    cetl: "claude-opus-5-6/medium 2026-12-30 (z rodokmenu)"

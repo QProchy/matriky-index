@@ -1009,7 +1009,7 @@ def knihy_ke_cteni():
     """Matriky z Porta fontium a VČA starší než 100 let pro strom na webu: kraj, okres a fara podle tools/web.py."""
     import yaml
     import web
-    fary, ruian = web.nacti_fary(), web.nacti_ruian()
+    fary, ruian, jinde_knih = web.nacti_fary(), web.nacti_ruian(), web.indexy_jinde.indexy_knih()
     out = []
     for archiv in ARCHIVY:
         for p in sorted((KNIHY / archiv).glob("*/kniha.yaml")):
@@ -1040,7 +1040,8 @@ def knihy_ke_cteni():
                         "obsah": str(meta.get("obsah") or "")[:400], "url": str(meta.get("url") or ""),
                         "precteno": dolad, "zapisu": zapisu, "ocr_stran": stran,
                         **({"signatura": s} if (s := web.signatura(archiv, meta)) else {}),
-                        **({"indexovano": jinde} if (jinde := web.indexovano(meta)) else {})})
+                        **({"indexovano": jinde} if (jinde := web.indexovano(meta, jinde_knih.get(f"{archiv}/{d.name}", ())))
+                           else {})})
     return out
 
 

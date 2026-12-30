@@ -82,6 +82,9 @@ ul.knihy li { padding: 10px 0; border-bottom: 1px solid var(--line); }
 .postup .pruh { height: 10px; background: var(--line); border-radius: 5px; overflow: hidden; }
 .postup .pruh div { height: 100%; background: var(--ok); width: 0; }
 .zprava { padding: 12px 14px; border-radius: 8px; margin: 10px 0; }
+ul.jinde { list-style: none; padding: 0; margin: 8px 0; }
+ul.jinde > li { margin: 0 0 8px; }
+ul.jinde ul { margin: 2px 0 0; padding-left: 20px; }
 .zprava.ok { background: var(--ok-bg); color: var(--ok); }
 .zprava.chyba { background: var(--chyba-bg); color: var(--chyba); }
 .vzor { background: var(--accent-bg); padding: 10px 14px; border-radius: 8px; }
@@ -289,16 +292,41 @@ function pismoKnihy(k) {
   if (k.od == null || k.od >= 1800) return `<span class="stitek">19. století: zatím nevyzkoušeno</span>`;
   return `<span class="stitek ok">písmo, které počítač čte nejlépe</span>`;
 }
-// Indexy knihy jinde (kniha.yaml `indexovano`): kde, typy, roky, celá nebo část, s odkazem.
+// Rejstříky na jiných webech (kniha.yaml `indexovano` a ciselniky/indexy-jinde.tsv). Stejný úsek má index.html.
 const odkazOk = u => /^https?:\/\//.test(String(u || ""));
-const jindeHtml = k => (k.indexovano || []).map(j => `${odkazOk(j.url) ? `<a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.kde)} ↗</a>` : esc(j.kde)}
-  ${esc([j.typ, j.roky].filter(Boolean).join(" "))}${j.rozsah === "část" ? " (část)" : ""}${j.poznamka ? ` – ${esc(j.poznamka)}` : ""}`).join("; ");
+const JINDE_NADPIS = "Jmenný rejstřík na jiném webu, ne náš přepis";
+const TYPY_JINDE = { N: "narození", O: "sňatky", Z: "úmrtí", P: "převody", S: "soupisy", K: "mapy", J: "jiné" };
+const popisJinde = j => [String(j.typ || "").split(/[\s,/]+/).filter(Boolean).map(t => TYPY_JINDE[t] || t).join(", "), j.roky].filter(Boolean).join(" ");
+const odkazJinde = (j, text = popisJinde(j)) => odkazOk(j.url)
+  ? `<a href="${esc(j.url)}" target="_blank" rel="noopener" title="${esc(`${JINDE_NADPIS}: ${j.kde}, ${popisJinde(j)}`)}">${esc(text)} ↗</a>` : esc(text);
+const polozkyJinde = polozky => polozky.map(j => `${odkazJinde(j)}${j.rozsah === "část" ? " (část)" : ""}${
+  j.poznamka ? ` <span class="muted">– ${esc(j.poznamka)}</span>` : ""}`).join("; ");
+const jindeHtml = k => [...new Set((k.indexovano || []).map(j => j.kde))]
+  .map(kde => `${esc(kde)}: ${polozkyJinde(k.indexovano.filter(j => j.kde === kde))}`).join("; ");
+// Rejstříky obcí, které dotaz jmenuje: slovo dotazu od tří písmen je začátek slova v názvu obce. „Nad Labem“ a podobné
+// přívlastky se vynechají, jinak by Ústí nad Labem našlo Opatovice; z víc obcí zbudou ty, kde sedí nejvíc slov.
+function jindeObci(radky, dotaz) {
+  const slova = s => norm(s).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  const hledane = slova(dotaz).filter(s => s.length > 2);
+  const shod = r => slova(r.puvodce.replace(/\s(nad|pod|při|u|na|v|ve)\s.*$/, "")).filter(o => hledane.some(h => o.startsWith(h))).length;
+  const pocty = radky.map(shod), nejvic = Math.max(0, ...pocty);
+  return nejvic ? radky.filter((_, i) => pocty[i] === nejvic) : [];
+}
+// Seznam podle obcí, v obci podle knih.
+function jindeObceHtml(radky) {
+  const podle = (seznam, klic) => seznam.reduce((m, r) => m.set(klic(r), [...(m.get(klic(r)) || []), r]), new Map());
+  return `<ul class="jinde">${[...podle(radky, r => `${r.puvodce}|${r.archiv_nazev}`).values()].map(obec => `<li><b>${jm(obec[0].puvodce)}</b>
+    <span class="small muted">${esc(obec[0].archiv_nazev)} · ${esc(obec[0].kde)}</span><ul class="small">${
+    [...podle(obec, r => `${r.signatura}|${r.kniha || ""}`).values()].map(kniha => `<li>kniha ${jm(kniha[0].signatura)}: ${polozkyJinde(kniha)}${
+      kniha[0].kniha ? ` · <a href="./#kniha/${esc(kniha[0].kniha)}">kniha v Indexu matrik</a>` : ""}</li>`).join("")}</ul></li>`).join("")}</ul>`;
+}
+// --- konec společného úseku
 // Co z knihy už v indexu je; kniha indexovaná jinde jde v nabídce dozadu.
 function vIndexu(k) {
   const c = [k.signatura ? `sign. ${esc(k.signatura)}` : "", k.zapisu ? `v indexu ${num(k.zapisu)} přečtených zápisů` : "",
     k.ocr_stran ? `strojový text ${num(k.ocr_stran)} stran` : ""].filter(Boolean);
   return (c.length ? `<div class="small muted">${c.join(" · ")}</div>` : "")
-    + (k.indexovano ? `<div class="small">Indexováno jinde: ${jindeHtml(k)}</div>` : "");
+    + (k.indexovano ? `<div class="small">${JINDE_NADPIS}: ${jindeHtml(k)}</div>` : "");
 }
 const poradi = (a, b) => Boolean(a.indexovano) - Boolean(b.indexovano) || nazevKnihy(a).localeCompare(nazevKnihy(b), "cs");
 const spravce = id => id.startsWith("portafontium/");
@@ -780,10 +808,12 @@ const FILM_FS = /^https:\/\/www\.familysearch\.org\/(?:[a-z]{2}\/)?search\/film\
 const PORTAL = /^https:\/\/(ebadatelna\.soapraha\.cz|www\.mza\.cz\/actapublica|www\.familysearch\.org|www\.portafontium\.eu|digi\.ceskearchivy\.cz|aron\.vychodoceskearchivy\.cz|digi\.archives\.cz|digi\.soalitomerice\.cz|(digi|katalog)\.ahmp\.cz)\/\S+$/;
 const MODEL_ZAPISU = /^[A-Za-z][A-Za-z0-9.\- ]{0,40}\/(none|minimal|low|medium|high|xhigh|max|neuvedeno|\d{1,6})$/;
 let VSECHNY = null;  // všechny knihy indexu (data/knihy.json), načtou se až s formulářem
+let JINDE = null;  // rejstříky na jiných webech (data/jinde.json), načtou se až se žádostí o knihu
 
 // Výběr knihy pro formuláře: kniha z indexu, nebo odkaz na portál archivu s názvem a roky; se zápisy jen kniha, která
-// v indexu nějaký zápis má. Vybranou knihu (nebo null) dostane i funkce zmena.
-function vyberKnihy(el, vybrana, param = {}, { seZapisy = false, zmena = () => {} } = {}) {
+// v indexu nějaký zápis má. Vybranou knihu (nebo null) dostane i funkce zmena. Volba jinde ukáže rejstříky jiných webů,
+// u vybrané knihy i u obce, jejíž kniha v indexu není.
+function vyberKnihy(el, vybrana, param = {}, { seZapisy = false, jinde = false, zmena = () => {} } = {}) {
   const prvek = id => el.querySelector(`#${id}`);
   const kresli = () => {
     zmena(vybrana);
@@ -791,7 +821,8 @@ function vyberKnihy(el, vybrana, param = {}, { seZapisy = false, zmena = () => {
       el.innerHTML = `<p><b>${jm(vybrana.nazev)}</b><br><span class="small muted">${esc(vybrana.archiv_nazev)}${vybrana.roky ? ` · ${esc(vybrana.roky)}` : ""}${
         vybrana.signatura ? ` · sign. ${esc(vybrana.signatura)}` : ""}</span>
         ${vybrana.url ? ` · <a class="small" href="${esc(vybrana.url)}" target="_blank" rel="noopener">kniha v archivu ↗</a>` : ""}
-        <button class="ghost" id="z-zmenit">Změnit</button></p>`;
+        <button class="ghost" id="z-zmenit">Změnit</button></p>${jinde && vybrana.indexovano ? `<div class="zprava small">
+        ${JINDE_NADPIS}: ${jindeHtml(vybrana)}. Možná vám stačí on.</div>` : ""}`;
       prvek("z-zmenit").onclick = () => { vybrana = null; kresli(); };
       return;
     }
@@ -808,6 +839,9 @@ function vyberKnihy(el, vybrana, param = {}, { seZapisy = false, zmena = () => {
       nalez.innerHTML = n.map(k => `<button data-id="${esc(k.id)}">${jm(k.nazev)}<br><span class="small muted">${esc(k.archiv_nazev)}${k.roky ? ` · ${esc(k.roky)}` : ""}</span></button>`).join("")
         || (q.length < 2 ? "" : `<p class="small">Nic nenalezeno. Zkuste jiný tvar jména${seZapisy
           ? "; hledá se jen v knihách, které v indexu mají aspoň jeden přečtený zápis" : ", nebo knihu zadejte odkazem níže"}.</p>`);
+      const cizi = jinde && q.length > 2 ? jindeObci(JINDE.filter(r => !r.kniha), e.target.value) : [];
+      if (cizi.length) nalez.innerHTML += `<div class="zprava small">Knihy, které v indexu nejsou, ale mají jmenný rejstřík na jiném
+        webu (ne náš přepis). Možná vám stačí on:${jindeObceHtml(cizi)}</div>`;
     };
     nalez.onclick = e => { const b = e.target.closest("button[data-id]"); if (b) { vybrana = VSECHNY.find(k => k.id === b.dataset.id); kresli(); } };
   };
@@ -1729,16 +1763,21 @@ async function formularProsby(param) {
   };
 }
 
+async function nactiJinde() {
+  try { JINDE ??= await fetch("data/jinde.json", NOVE).then(r => r.ok ? r.json() : []); } catch { JINDE = []; }
+}
+
 // Žádost o přečtení celé knihy: hledající bez účtu; žádosti téže knihy sečte prostředník v jednom issue.
 async function formularKnihy(param) {
   app.innerHTML = `<div class="panel">Načítám knihy…</div>`;
-  if (!(await nactiVsechny())) return;
+  if (!(await Promise.all([nactiVsechny(), nactiJinde()]))[0]) return;
   const typy = { N: "narození, křty", O: "sňatky", Z: "úmrtí, pohřby" };
   app.innerHTML = `
     <div class="panel"><h2>Požádat o přečtení celé knihy</h2>
       <p>Kniha vaší farnosti ještě přečtená není a hledat v ní nejde? Požádejte o ni. Žádosti o tutéž knihu se sčítají
         a dobrovolníci podle nich vybírají, co číst nebo připravit ke strojovému čtení. Slíbit termín nejde; kdo nechá
         e-mail, dostane zprávu, až kniha nové čtení dostane.</p>
+      <p>Hledáte-li jen jméno, podívejte se nejdřív, jestli ke knize nemá <a href="./#jinde">jmenný rejstřík jiný web</a>.</p>
       <p class="small muted">Žádost se zveřejní na GitHubu jako issue, bez vašeho jména. E-mail je nepovinný; zůstane jen
         u prostředníka a po vyřízení žádosti se smaže.</p></div>
     <div class="panel">
@@ -1759,7 +1798,8 @@ async function formularKnihy(param) {
       <div id="k-ts" style="margin:10px 0"></div>
       <button id="k-poslat">Požádat o přečtení knihy</button>
       <div id="k-vysledek" aria-live="polite"></div></div>`;
-  const kniha = vyberKnihy(document.getElementById("kniha"), VSECHNY.find(k => k.id === param.kniha) || null, param);
+  const kniha = vyberKnihy(document.getElementById("kniha"), VSECHNY.find(k => k.id === param.kniha) || null, param,
+    { jinde: true });
   const v = document.getElementById("k-vysledek");
   if (!odesilaniZapnute()) {
     v.innerHTML = `<div class="zprava chyba">Odesílání ještě není zapnuté. Zkuste to prosím později.</div>`;

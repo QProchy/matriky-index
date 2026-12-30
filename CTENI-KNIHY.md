@@ -251,7 +251,7 @@ shrnutí):
 | tištěná tabulka s ručně psanými údaji | 83–86 % | 74–81 % | Česká Třebová 1944, Ústí nad Orlicí 2061 |
 | úhledná ruka, kterou už čte startovní model | 89–91 % | 81–90 % | Deštné 24-4 (latinská tabulka) +0,8 bodu, Ústí nad Orlicí (latina) jen vyrovnal TužkuOCR |
 | německý kurent 19. století, rychlý a skloněný, v tabulce | 63,1 % | 55,5 % | Rokytnice v Orlických horách 138-11: TužkaOCR 63,8 %, PERO 65,8 %, doladěný model kurentu 60,0 % |
-| totéž, start TrOCR pro kurent 19. století | 70,2 % (s paprskovým hledáním 72,7 %) | 58,8 % (62,2 %) | Rokytnice 138-11, jako jediné čtení této ruky předběhlo PERO |
+| totéž, start TrOCR pro kurent 19. století | 70,2 % (s paprskovým hledáním 72,7 %) | 58,8 % (62,2 %) | Rokytnice 138-11, jako jediné čtení této ruky předběhlo PERO; Hovězí Vs IV 2, tři ruce: 70,0–74,8 % (start 37,7–62,4 %) |
 
 - **Nejvíc pomáhá** u rychlé, osobité česky psané ruky (kurent i latinka) nebo latiny, kterou startovní model čte špatně: proti PERO
   o 15–30 bodů znaků (u latiny proti PERO Czech Handwritten o 5–6) a o 14–27 bodů víc nalezených jmen.
@@ -274,8 +274,9 @@ shrnutí):
   písmo dává do výřezu kus sousedního řádku, jiná ruka kurentu může dopadnout jinak.
 - **Jen na ruku, na kterou se ladilo.** Na ruce jiného písaře může číst hůř než PERO (Litomyšl 1314), proto se ladí
   každá ruka zvlášť a čtení se zapíše jen tam, kde model vede aspoň o 2 body (`--min-naskok`).
-- **Nezkoušeno:** doladěný TrOCR na česky psaných rukou, další ruce německého kurentu 19. století, latinka
-  19. století, tisk (fraktura); hebrejštinu nečte nic.
+- **Doladěný TrOCR na české kurzívě** zaostává za doladěným PP-OCRv6 (75,3 proti 83,4 % znaků, Horažďovice K 1559
+  a K 1564), jako další čtení ale přidává jména ([Nalezená slova](docs/STROJOVE-CTENI.md#nalezená-slova)).
+- **Nezkoušeno:** latinka 19. století, tisk (fraktura); hebrejštinu nečte nic.
 
 Kontrolních řádků bývá 7–41, nejčastěji 14–20, čísla jsou proto orientační (chyba kolem několika bodů). Kdo zkusí jiné písmo, napište
 výsledek do issue knihy; `doladeni.tsv` ho zapíše i tak.

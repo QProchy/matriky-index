@@ -108,14 +108,18 @@ def snimek(bid, spec, out, sirka=None):
             if os.path.exists(p):
                 continue
             u = iiif(bid, n, sirka)
-            slusne.pockej(u, "obrazek")
-            r = c.get(u)
-            slusne.hlas(u, r.status_code)
-            if r.status_code != 200 or r.content[:2] != b"\xff\xd8":
-                print(n, "chyba", r.status_code)
-                continue
-            Path(p).write_bytes(r.content)
-            print(n, p, len(r.content))
+            data = slusne.z_mezipameti(u)
+            if data is None:
+                slusne.pockej(u, "obrazek")
+                r = c.get(u)
+                slusne.hlas(u, r.status_code)
+                if r.status_code != 200 or r.content[:2] != b"\xff\xd8":
+                    print(n, "chyba", r.status_code)
+                    continue
+                data = r.content
+                slusne.do_mezipameti(u, data)
+            Path(p).write_bytes(data)
+            print(n, p, len(data))
 
 
 def main():

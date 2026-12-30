@@ -8,6 +8,11 @@ Index nepoužívá jeden nástroj. Kniha může mít víc **čtení**, každé v
 s jeho polohou na snímku) a `stranky-<čtení>.tsv`; v `kniha.yaml` je u každého nástroj, model a datum. Žádné čtení
 se nepřepisuje ani nemaže, další se přidá vedle.
 
+**Aktuální čísla ze všech knih** jsou na webu, v kapitole
+[Strojové čtení a pokusy o doladění modelu](https://pe-pan.github.io/matriky-index/#statistiky/strojove-cteni): počty čtení,
+knih, stran a řádků podle nástroje, pokrytí a tabulka všech pokusů o doladění, i neúspěšných, s přesností každého modelu.
+Počítají se z dat při každém sestavení webu. Tady je k nim výklad: pojmy, nástroje, shrnutí podle písma a doporučení.
+
 ## Pojmy
 
 | pojem | význam |
@@ -35,12 +40,12 @@ se nepřepisuje ani nemaže, další se přidá vedle.
 | [TrOCR pro kurent](https://huggingface.co/dh-unibe/trocr-kurrent) | Universität Bern (dh-unibe) | doladěný na ruku písaře na německém kurentu 19. století, kde PP-OCRv6 nestačí | `ocr-trocr-<kniha>-<ruka>.tsv`; zkušební čtení bez doladění `ocr-trocr-kurrent*.tsv` |
 | Claude | Anthropic | nečte plošně: přepisuje řádky pro doladění, čte celé zápisy a zásahy ve strojovém textu (`precteno.tsv`) | – |
 
-Kolik knih a stran má které čtení, ukazují [statistiky](https://pe-pan.github.io/matriky-index/#statistiky).
+Kolik knih a stran má které čtení, ukazují [statistiky](https://pe-pan.github.io/matriky-index/#statistiky/strojove-cteni).
 
 ## Jak funguje doladěný model
 
 Doladěný model je podle písma knihy buď PP-OCRv6 (česky psané ruce 17.–18. století, kurent i latinka, a latina), nebo
-TrOCR (německý kurent 19. století; na jediné zkoušené ruce, Rokytnice 138-11, PP-OCRv6 ani po doladění nevedl).
+TrOCR (německý kurent 19. století; na jediné ruce, kde se zkoušely oba, Rokytnice 138-11, PP-OCRv6 ani po doladění nevedl).
 Postup je u obou stejný; popsaný je na PP-OCRv6. Při přepisu řádků v prohlížeči se zatím ladí jen PP-OCRv6, TrOCR jen
 se skripty (`ocr.py dokonci --trocr`, [CTENI-KNIHY.md](../CTENI-KNIHY.md)).
 
@@ -64,7 +69,7 @@ startovním modelem ten. Postup krok za krokem popisuje [CTENI-KNIHY.md](../CTEN
 ## Výsledky pokusů
 
 Stav k 19. 12. 2026. Pokusy o doladění od prosince 2026, i neúspěšné, jsou v `doladeni.tsv` knih a v tabulce na
-stránce [statistik](https://pe-pan.github.io/matriky-index/#statistiky); starší (Litomyšl 1314, Malý Bor 02, Opočno
+stránce [statistik](https://pe-pan.github.io/matriky-index/#statistiky/strojove-cteni); starší (Litomyšl 1314, Malý Bor 02, Opočno
 120-1) jen tady. Tady je shrnutí podle písma.
 
 **Výhrady:** kontrolních řádků bývá 7–41, nejčastěji 14–20, jeden bod přesnosti je pár znaků a čísla jsou orientační (chyba několik
@@ -80,6 +85,7 @@ bodů). Vzorem je většinou přepis Clauda, který člověk nekontroloval. Dva 
 | latina v tabulce, 17. století | 86,8 | 71,6 | – | – | – | Nové Město n. M. 114-1 |
 | tištěná tabulka s ručními údaji | 83–86 | 74–81 | – | – | – | Česká Třebová 1944, Ústí nad Orlicí 2061 |
 | německý kurent 19. století, rychlý, v tabulce | 63,1 (nevede) | 55,5 | 63,8 | 65,8 | **TrOCR doladěný 70,2, se 4 paprsky 72,7** (bez doladění 58,8 a 62,2); kraken german_handwriting doladěný 60,0; rec_bohemica doladěný 47,2 | Rokytnice v Orl. h. 138-11 |
+| německý kurent, první třetina 19. století, v tabulce | – | – | 55–71 | – | **TrOCR doladěný 70,0, 71,2 a 74,8** (bez doladění 37,7, 58,2 a 62,4) | Hovězí Vs IV 2, tři ruce |
 
 ### Nalezená slova
 

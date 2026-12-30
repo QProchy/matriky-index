@@ -137,6 +137,9 @@ tr[title] { cursor: help; }
 .tlacitko { display: inline-block; margin: 6px 8px 0 0; padding: 6px 12px; border-radius: 6px; background: var(--accent);
   color: #fff; text-decoration: none; }
 ol.kroky { margin: 0; padding-left: 22px; }
+ul.jinde { list-style: none; padding: 0; margin: 8px 0; }
+ul.jinde > li { margin: 0 0 8px; }
+ul.jinde ul { margin: 2px 0 0; padding-left: 20px; }
 ol.kroky li { margin: 0 0 10px; }
 #mapa { height: min(70vh, 640px); border-radius: 6px; }
 .legend { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; font-size: 13px; margin-top: 8px; }
@@ -181,7 +184,7 @@ const TYP = { N: "narození", O: "sňatek", Z: "úmrtí", P: "převod gruntu", S
 const REPO = "https://github.com/pe-pan/matriky-index";
 // Čísla první obrazovky; vkládá je tools/web.py (uvod), takže se na nic dalšího nečeká.
 const UVOD = /*UVOD*/{};
-let KNIHY = [], VYKLAD = [], BYID = new Map();
+let KNIHY = [], VYKLAD = [], BYID = new Map(), JINDE = [];
 // Zápisy mají přes 100 MB: stahují se po částech, až když je stránka potřebuje. Nenačtená část je v poli prázdná.
 const PRECTENO = new Array(UVOD.zapisu || 0);
 const app = document.getElementById("app");
@@ -221,6 +224,7 @@ const nactiKnihy = () => jednou("knihy", async () => {
   let od = 0;
   KNIHY.forEach((k, i) => { BYID.set(k.id, i); k.od = od; od += k.precteno; });
 });
+const nactiJinde = () => jednou("jinde", async () => { JINDE = await nactiJson("jinde"); });
 const nactiMapu = () => jednou("mapa", async () => { MAPA = await nactiJson("mapa"); });
 const CASTI = Math.ceil(PRECTENO.length / UVOD.cast) || 0;
 let castiHotove = 0, zapisyVsechny = false;
@@ -352,10 +356,35 @@ function highlight(text, query) {
   return (out + esc(text.slice(pos))).replace(/ ?(?:[\p{L}\p{N}]*<mark>[^<]*<\/mark>)+[\p{L}\p{N}]* ?/gu, `<span translate="no">$&</span>`);
 }
 
-// Indexy knihy jinde (kniha.yaml `indexovano`): kde, typy, roky, celá nebo část, s odkazem.
+// Rejstříky na jiných webech (kniha.yaml `indexovano` a ciselniky/indexy-jinde.tsv). Stejný úsek má cist.html.
 const odkazOk = u => /^https?:\/\//.test(String(u || ""));
-const jindeHtml = k => (k.indexovano || []).map(j => `${odkazOk(j.url) ? `<a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.kde)} ↗</a>` : esc(j.kde)}
-  ${esc([j.typ, j.roky].filter(Boolean).join(" "))}${j.rozsah === "část" ? " (část)" : ""}${j.poznamka ? ` – ${esc(j.poznamka)}` : ""}`).join("; ");
+const JINDE_NADPIS = "Jmenný rejstřík na jiném webu, ne náš přepis";
+const TYPY_JINDE = { N: "narození", O: "sňatky", Z: "úmrtí", P: "převody", S: "soupisy", K: "mapy", J: "jiné" };
+const popisJinde = j => [String(j.typ || "").split(/[\s,/]+/).filter(Boolean).map(t => TYPY_JINDE[t] || t).join(", "), j.roky].filter(Boolean).join(" ");
+const odkazJinde = (j, text = popisJinde(j)) => odkazOk(j.url)
+  ? `<a href="${esc(j.url)}" target="_blank" rel="noopener" title="${esc(`${JINDE_NADPIS}: ${j.kde}, ${popisJinde(j)}`)}">${esc(text)} ↗</a>` : esc(text);
+const polozkyJinde = polozky => polozky.map(j => `${odkazJinde(j)}${j.rozsah === "část" ? " (část)" : ""}${
+  j.poznamka ? ` <span class="muted">– ${esc(j.poznamka)}</span>` : ""}`).join("; ");
+const jindeHtml = k => [...new Set((k.indexovano || []).map(j => j.kde))]
+  .map(kde => `${esc(kde)}: ${polozkyJinde(k.indexovano.filter(j => j.kde === kde))}`).join("; ");
+// Rejstříky obcí, které dotaz jmenuje: slovo dotazu od tří písmen je začátek slova v názvu obce. „Nad Labem“ a podobné
+// přívlastky se vynechají, jinak by Ústí nad Labem našlo Opatovice; z víc obcí zbudou ty, kde sedí nejvíc slov.
+function jindeObci(radky, dotaz) {
+  const slova = s => norm(s).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  const hledane = slova(dotaz).filter(s => s.length > 2);
+  const shod = r => slova(r.puvodce.replace(/\s(nad|pod|při|u|na|v|ve)\s.*$/, "")).filter(o => hledane.some(h => o.startsWith(h))).length;
+  const pocty = radky.map(shod), nejvic = Math.max(0, ...pocty);
+  return nejvic ? radky.filter((_, i) => pocty[i] === nejvic) : [];
+}
+// Seznam podle obcí, v obci podle knih.
+function jindeObceHtml(radky) {
+  const podle = (seznam, klic) => seznam.reduce((m, r) => m.set(klic(r), [...(m.get(klic(r)) || []), r]), new Map());
+  return `<ul class="jinde">${[...podle(radky, r => `${r.puvodce}|${r.archiv_nazev}`).values()].map(obec => `<li><b>${jm(obec[0].puvodce)}</b>
+    <span class="small muted">${esc(obec[0].archiv_nazev)} · ${esc(obec[0].kde)}</span><ul class="small">${
+    [...podle(obec, r => `${r.signatura}|${r.kniha || ""}`).values()].map(kniha => `<li>kniha ${jm(kniha[0].signatura)}: ${polozkyJinde(kniha)}${
+      kniha[0].kniha ? ` · <a href="./#kniha/${esc(kniha[0].kniha)}">kniha v Indexu matrik</a>` : ""}</li>`).join("")}</ul></li>`).join("")}</ul>`;
+}
+// --- konec společného úseku
 
 function linkSnimek(kniha, snimek) {
   const s = String(snimek).match(/^\d+/);
@@ -554,7 +583,7 @@ function hlava(cil) {
         <li>Našli jste zápis, který nepřečtete? <a href="cist.html#prosba">Požádejte o přečtení</a>, přečtou ho dobrovolníci.</li>
         <li>Je kniha vaší farnosti přečtená? Ukáže to <a href="#mapa">mapa</a> a <a href="#knihy">seznam knih</a>. Když
           není, <a href="cist.html#kniha-prosba">požádejte o přečtení celé knihy</a>.</li>
-        <li>Knihy, které indexoval někdo jinde, mají odkaz na stránce knihy.</li>
+        <li>K některým knihám, i k těm, které tu nejsou, mají <a href="#jinde">jmenný rejstřík jiné weby</a>.</li>
       </ul>
     </div>
     <div class="panel">
@@ -586,7 +615,7 @@ function seznamKnih(cil) {
     const k = KNIHY[i];
     const meta = [k.farnost && k.farnost !== k.nazev ? k.farnost : "", k.roky].filter(Boolean).join(", ");
     return `<li><a href="#kniha/${esc(k.id)}">${jm(k.nazev)}</a> ${meta ? `<span class="small muted">${esc(meta)}</span>` : ""}
-      ${k.precteno ? `<span class="badge">${num(k.precteno)} přečteno</span>` : ""}${k.ocr_stran ? `<span class="badge">OCR ${num(k.ocr_stran)} str.</span>` : ""}${k.vyklad ? `<span class="badge">výklady ${k.vyklad}</span>` : ""}${k.rozpory ? `<span class="badge rozpor">rozpory ${k.rozpory}</span>` : ""}${k.indexovano ? `<span class="badge" title="${esc((k.indexovano || []).map(j => j.kde).join(", "))}">indexováno jinde</span>` : ""}</li>`;
+      ${k.precteno ? `<span class="badge">${num(k.precteno)} přečteno</span>` : ""}${k.ocr_stran ? `<span class="badge">OCR ${num(k.ocr_stran)} str.</span>` : ""}${k.vyklad ? `<span class="badge">výklady ${k.vyklad}</span>` : ""}${k.rozpory ? `<span class="badge rozpor">rozpory ${k.rozpory}</span>` : ""}${k.indexovano ? `<span class="badge">rejstřík jinde: ${k.indexovano.map(j => odkazJinde(j, j.typ)).join(" ")}</span>` : ""}</li>`;
   };
   const archivyKnih = [];  // indexy knih archivu podle data-a
   const tree = [...regions.entries()].sort((a, b) => a[0].localeCompare(b[0], "cs")).map(([oblast, archivy]) => {
@@ -697,6 +726,19 @@ function hledani(query, opts) {
   return HLEDANI = { klic, m, radky, tvary };
 }
 
+// Hledání bez výsledku: rejstříky jiných webů k obci z dotazu, i ke knihám, které v indexu nejsou.
+async function rejstrikyKDotazu(el, query, { typ, od, do: doo }) {
+  try { await nactiJinde(); } catch { return; }  // bez seznamu zůstane jen „Nalezeno 0 zápisů“
+  const nalezene = jindeObci(JINDE.filter(r => {
+    const [a, b = a] = r.roky.split("–").map(Number);
+    return (!typ || r.typ === typ) && (a > b || ((!od || b >= +od) && (!doo || a <= +doo)));
+  }), query);
+  el.innerHTML = nalezene.length ? `<h3>Zkuste jmenný rejstřík na jiném webu</h3>
+      <p class="small">Tyto rejstříky sestavil někdo jiný, nejsou to naše přepisy. Jméno si v nich najdete po otevření odkazu.</p>
+      ${jindeObceHtml(nalezene)}`
+    : `<p class="small">Jmenné rejstříky k některým knihám mají i jiné weby: <a href="#jinde">seznam podle obcí</a>.</p>`;
+}
+
 function search(query, opts) {
   // První přibližné hledání rozdělí texty všech zápisů na slova; do té doby stránka ukáže, že hledá.
   if (opts.fuzzy && !SLOVA_ZAPISU && query.trim()) {
@@ -744,7 +786,8 @@ function search(query, opts) {
       ? [query, ...tvary.flatMap(t => t.filter(s => !bez.has(s.k)).flatMap(s => s.slova.map(([x]) => x)))].join(" ") : query;
     document.getElementById("vysledky").innerHTML = `
       <p>${m ? `Nalezeno <b>${num(rows.length)}</b> zápisů${rows.length > limit ? ` (zobrazeno prvních ${limit})` : ""}.` : "Zadejte hledaný výraz."}</p>
-      ${rows.length ? entryRows(rows.slice(0, limit), zvyraznit, true) : ""}`;
+      ${rows.length ? entryRows(rows.slice(0, limit), zvyraznit, true) : m ? `<div id="rejstriky"></div>` : ""}`;
+    if (m && !rows.length) rejstrikyKDotazu(document.getElementById("rejstriky"), query, opts);
   };
   vysledky();
   const adresa = vynechat => {
@@ -811,7 +854,7 @@ async function book(id, tab, param) {
       <div class="small muted">${esc(k.oblast)} · ${esc(k.archiv_nazev)} · ${esc(k.druh)}</div>
       <h2 style="margin:2px 0 4px">${jm(k.nazev)}</h2>
       <div>${[k.farnost, k.roky, k.signatura ? "sign. " + k.signatura : ""].filter(Boolean).map(esc).join(" · ")}</div>
-      ${k.indexovano ? `<p class="small">Indexováno jinde: ${jindeHtml(k)}</p>` : ""}
+      ${k.indexovano ? `<p class="small">${JINDE_NADPIS}: ${jindeHtml(k)}</p>` : ""}
       ${k.obsah ? `<p class="small">${esc(k.obsah)}</p>` : ""}${k.poznamka ? `<p class="small muted">${esc(k.poznamka)}</p>` : ""}
       <div class="row small">
         ${k.url ? `<a href="${esc(k.url)}" target="_blank" rel="noopener">Kniha v archivu ↗</a>` : ""}
@@ -1370,7 +1413,7 @@ function poGrafech(Z) {
 
 const TYP_STATISTIKY = { N: "narození, křty", O: "sňatky", Z: "úmrtí, pohřby", S: "soupisy, sčítání", P: "převody gruntů", K: "katastrální mapy", J: "jiné" };
 
-async function statistiky() {
+async function statistiky(oddil) {
   app.innerHTML = `<div class="panel">Načítám statistiky…</div>`;
   const nove = { cache: "no-cache" };
   const [S, G] = await Promise.all([fetch("data/statistiky.json", nove).then(r => r.json()),
@@ -1422,7 +1465,7 @@ async function statistiky() {
         z.modely_effort.map(([m, c]) => [esc(m), soucet(c), ...z.efforty.map(e => c[e] || "")]))}
       <p class="small muted">Effort říká, jak dlouho model nad zápisem přemýšlí (low až max): vyšší čte pečlivěji
         a stojí víc tokenů. „Jiný model“ jsou Gemini, DeepSeek a podobné.</p></details></div>
-    <div class="panel"><details class="tabulky"><summary>Strojové čtení a pokusy o doladění modelu</summary>
+    <div class="panel"><details class="tabulky" id="strojove-cteni"><summary>Strojové čtení a pokusy o doladění modelu</summary>
       <p class="small">Kniha může mít víc čtení různými nástroji (<a href="${gh}">co který nástroj je</a>). První tabulka sčítá
         všechna čtení, takže stranu přečtenou dvakrát počítá dvakrát. Druhá počítá každou stranu jednou, podle jejího
         hlavního čtení: toho s nejvyšší změřenou přesností, bez měření doladěný model, startovní model, Transkribus,
@@ -1440,9 +1483,10 @@ async function statistiky() {
           o třetinu až dvakrát víc vzácných slov než PERO. Bez doladění stačí jen na úhlednou ruku (Deštné 90 %), jinde
           čte na 55–83 %.</li>
         <li><b>${odkazCteni("TrOCR bez doladění").replace("TrOCR bez doladění", "TrOCR")}</b> z Univerzity v Bernu nejlépe
-          zvládne německý kurent 19. století (po doladění na ruku 70,2 %, se 4 paprsky 72,7 %; bez doladění 58,8 %; PERO 65,8 %), který
-          nezvládá PP-OCRv6 ani po doladění (63 %). Zkoušený je zatím na jedné ruce. Doladěný TrOCR na česky psaných
-          rukou nikdo nezkoušel; bez doladění na nich našel jmen asi jako PERO, ale místo českých slov dosazuje německá.</li>
+          zvládne německý kurent 19. století: po doladění přečetl na čtyřech rukou (Rokytnice, tři v Hovězí) 70–75 % znaků, bez
+          doladění 38–62 %. V Rokytnici předběhl PERO (65,8 %) i doladěný PP-OCRv6 (63 %). Na české kurzívě (dvě knihy
+          z Horažďovic) doladěný TrOCR za doladěným PP-OCRv6 zaostává (75 proti 83 % znaků), jako další čtení ale najde
+          o něco víc jmen. Bez doladění na ní našel jmen asi jako PERO, ale místo českých slov dosazuje německá.</li>
         <li><b>Kterým modelem:</b> česká ruka nebo latina PP-OCRv6, německý kurent 19. století TrOCR. Každý doladěný
           model čte jen ruku, na kterou se ladil, a jeho čtení se do indexu zapíše, jen když na kontrolních řádcích vede
           zpravidla aspoň o 2 body. U písma, které ještě nikdo nezkoušel, se vyplatí doladit oba na týchž přepsaných řádcích
@@ -1484,7 +1528,7 @@ async function statistiky() {
         ${tab(["", "zápisů", "přepsaných řádků"], S.prispevatele.map(r => [r[0] === "pe-pan" ? "pe-pan (správce)" : jm(r[0]), r[1], r[2]]))}</div>
       <div><h3>Archivy</h3>${tab(["", "knih", "zápisů", "stran strojového textu"], S.archivy.map(r => [esc(r[0]), r[1], r[2], r[3]]))}
         <h3>Další</h3>${tab(["", ""], [["knih s přečtenými zápisy", S.knihy.s_zapisy], ["knih se strojovým textem", S.knihy.se_strojovym],
-          ["knih s modelem doladěným na ruku", S.knihy.s_doladenym], ["knih indexovaných jinde", S.knihy.jinde], ["oprav strojového čtení", S.oprav],
+          ["knih s modelem doladěným na ruku", S.knihy.s_doladenym], ["knih s rejstříkem na jiném webu", S.knihy.jinde], ["oprav strojového čtení", S.oprav],
           ["výkladů chyb písaře", S.vykladu], ...(G.prosby ? [["prosby o přečtení čekají", G.prosby.ceka || 0], ["prosby přečtené", (G.prosby.precteno || 0) + (G.prosby.uzavreno || 0)],
           ["zápisů poslaných z webu", G.zapisu_z_webu || 0], ["knih se právě čte", G.cte_se || 0],
           ["knih, o jejichž přečtení se žádá", (G.zadosti_knih || {}).ceka || 0],
@@ -1495,11 +1539,13 @@ async function statistiky() {
     return `týden od ${od}: <b>${num(zapisu)}</b> zápisů${radku ? `, ${num(radku)} přepsaných řádků` : ""}`;
   });
   if (Z) poGrafech(Z);
+  const cil = oddil && document.getElementById(oddil);
+  if (cil) { cil.open = true; cil.scrollIntoView(); }
 }
 
 // Kde čtenář na stránce byl (posun, rozbalené oddíly, filtr knih nebo zápisů), si pamatuje její záznam v historii:
 // zpět a obnovení ji ukážou, jak ji opustil, nové otevření začíná nahoře.
-const FILTR_STRANKY = "#fk, #fq";
+const FILTR_STRANKY = "#fk, #fq, #fj";
 let otevreni = 0, vykresleno = null;  // vykresleno = adresa stránky, která je celá vykreslená
 function ulozMisto() {
   // Než se nová stránka vykreslí (i mezi změnou adresy a hashchange), platí místo uložené v jejím záznamu.
@@ -1537,8 +1583,9 @@ function zobraz(h) {
   // #mapa?… nese filtry a výřez mapy, které mapa sama zapisuje do adresy.
   if (h === "mapa" || h.startsWith("mapa?")) return precteno(h.slice(5));
   if (h === "knihy") return precteno("", true);
+  if (h === "jinde") return sDaty(nactiJinde, jinde);
   if (h === "radky") return location.replace("cist.html#radky");
-  if (h === "statistiky") return statistiky();
+  if (h === "statistiky" || h.startsWith("statistiky/")) return statistiky(h.slice(11));  // #statistiky/strojove-cteni
   if (h.startsWith("misto/")) return sDaty(() => nactiMisto(h.slice(6)), () => misto(h.slice(6)));
   if (h.startsWith("kniha/")) {
     // ?cteni=<soubor> vybere strojové čtení, např. doladěný model ze stránky výsledku přepisu (cist.html)
@@ -1560,12 +1607,30 @@ function zobraz(h) {
   if (h) document.getElementById(h)?.scrollIntoView();  // #jak, #hledat-predka
 }
 
+// Stránka #jinde: rejstříky na jiných webech podle obcí, i ke knihám, které v indexu nejsou.
+function jinde() {
+  const nase = new Set(JINDE.map(r => r.kniha).filter(Boolean)).size, weby = [...new Set(JINDE.map(r => r.kde))];
+  app.innerHTML = `<div class="panel"><h2 style="margin:0 0 6px">Jmenné rejstříky na jiných webech</h2>
+      <p>Tyto rejstříky jmen sestavil a vystavil někdo jiný (${esc(weby.join(", "))}); děkujeme. Nejsou to naše přepisy: ukážou,
+        kdo a kdy v knize je, zápis samotný si přečtěte v archivu. Rozsah a roky uvádíme podle jejich seznamu.</p>
+      <p class="small muted" style="margin:0">${num(JINDE.length)} rejstříků podle knih a typů zápisů; ${num(nase)} z těch knih je
+        i v Indexu matrik. Kniha tu není? <a href="cist.html#kniha-prosba">Požádejte o její přečtení</a>.</p></div>
+    <div class="panel"><div class="row"><input type="search" id="fj" placeholder="Obec, archiv nebo signatura…" aria-label="Filtrovat rejstříky"></div>
+      <div id="rejstriky"></div></div>`;
+  const vypis = dotaz => {
+    const m = matcher(dotaz, false), radky = m ? JINDE.filter(r => m(`${r.puvodce} ${r.archiv_nazev} ${r.signatura}`)) : JINDE;
+    document.getElementById("rejstriky").innerHTML = radky.length ? jindeObceHtml(radky) : `<p>K tomu tu žádný rejstřík není.</p>`;
+  };
+  document.getElementById("fj").oninput = e => vypis(e.target.value);
+  vypis("");
+}
+
 // Stránka „Co je přečtené“: mapa a pod ní seznam knih, ke kterému se stránka posune, když si o něj adresa řekne.
 async function precteno(param, kKniham) {
   app.innerHTML = `<div class="panel"><h2 style="margin:0 0 6px">Co je přečtené</h2>
       <p style="margin:0">V indexu je <b>${num(UVOD.zapisu)}</b> přečtených zápisů z <b>${num(UVOD.knih)}</b> knih. Kde leží, ukazuje mapa,
-        pod ní je <a href="#knihy">seznam knih podle oblasti a archivu</a>. Kniha vaší farnosti tu není?
-        <a href="cist.html#kniha-prosba">Požádejte o její přečtení</a>.</p></div>
+        pod ní je <a href="#knihy">seznam knih podle oblasti a archivu</a>. Kniha vaší farnosti tu není? Podívejte se, jestli
+        k ní nemá <a href="#jinde">jmenný rejstřík jiný web</a>, nebo <a href="cist.html#kniha-prosba">požádejte o její přečtení</a>.</p></div>
     <section></section><section><div class="panel">Načítám knihy…</div></section>`;
   const [, castMapa, castKnihy] = app.children;
   app.querySelector("a").onclick = e => { e.preventDefault(); castKnihy.scrollIntoView(); };

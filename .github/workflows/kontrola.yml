@@ -3,7 +3,7 @@ name: Kontrola dat
 on:
   push:
     branches: [main]
-    paths: ["knihy/**", "tools/kontrola.py"]
+    paths: ["knihy/**", "ciselniky/indexy-jinde.tsv", "tools/kontrola.py", "tools/indexy_jinde.py"]
   # Spouští ho i kontrola-pr.yml po automatickém sloučení, které push workflow nespustí.
   workflow_dispatch:
 jobs:

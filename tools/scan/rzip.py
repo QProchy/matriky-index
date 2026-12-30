@@ -1,6 +1,7 @@
 """Read single files from a remote zip with HTTP range requests: rzip.py <url> list | <url> get <outdir> <n> [n ...]"""
 import http.client
 import io
+import json
 import os
 import re
 import sys
@@ -122,9 +123,37 @@ class RangeFile(io.RawIOBase):
         return len(d)
 
 
+class ZipKnihy:
+    """Zip knihy na serveru, čtený po souborech. Snímky v původní kvalitě a seznam souborů zůstávají v mezipaměti
+    slusne.py; na server se jde, jen když v ní něco chybí."""
+
+    def __init__(self, url):
+        self.url, self._zip = url, None
+
+    def _otevri(self):
+        if self._zip is None:
+            self._zip = zipfile.ZipFile(io.BufferedReader(RangeFile(self.url), buffer_size=1 << 16))
+        return self._zip
+
+    def namelist(self):
+        data = slusne.z_mezipameti(self.url, ".json")
+        if data is None:
+            data = json.dumps(self._otevri().namelist(), ensure_ascii=False).encode("utf-8")
+            slusne.do_mezipameti(self.url, data, ".json")
+        return json.loads(data)
+
+    def read(self, jmeno):
+        klic = f"{self.url}#{jmeno}"
+        data = slusne.z_mezipameti(klic)
+        if data is None:
+            data = self._otevri().read(jmeno)
+            slusne.do_mezipameti(klic, data)
+        return data
+
+
 if __name__ == "__main__":
     url, cmd = sys.argv[1], sys.argv[2]
-    z = zipfile.ZipFile(io.BufferedReader(RangeFile(url), buffer_size=1 << 16))
+    z = ZipKnihy(url)
     names = sorted(z.namelist())
     if cmd == "list":
         print(len(names), names[0], names[-1])

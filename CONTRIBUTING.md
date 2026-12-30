@@ -25,7 +25,8 @@ Zápisy přečtené při práci na rodokmenu se skillem [rodokmen](https://githu
 
 Než začnete číst celou knihu, podívejte se do [PREHLED.md](PREHLED.md) a `python tools/hledej.py`, jestli už přečtená
 není, a založte Issue „Čtu: <archiv>/<kniha>“ (formulář „Čtu knihu“), ať ji nečte někdo další souběžně. Do popisu
-pull requestu, který knihu dočte, napište `Closes #<číslo issue>`; GitHub issue po sloučení zavře sám.
+pull requestu, který knihu dočte, napište `Closes #<číslo issue>`; GitHub issue po sloučení zavře sám. Hledáte-li jen
+jméno, může stačit jmenný rejstřík na jiném webu: [seznam podle obcí](https://pe-pan.github.io/matriky-index/#jinde).
 
 ## Co se přidává
 
