@@ -1,6 +1,7 @@
 """pfl.py <book> <outdir> <width> <a-b|n> ... — Porta fontium images by snímek, the scan's position in the portal viewer
 (1, 2, 3 …; the same number as in the index, Mapa matrik and the rodokmen skill), read from the book's page.
 Saves <outdir>/<NNNN><suffix>.jpg, NNNN = snímek, suffix = that of the image file (-n, -o, -z, -x …).
+A scan the server answers with anything but a JPEG is not saved; it is listed on stderr and the exit code is 1.
 
 <book> is a register book (dolni-bela-17) or a full book address (amtsbuch, urbar)."""
 import os
@@ -31,16 +32,37 @@ for a in sys.argv[4:]:
     ks += [k for k in range(lo, hi + 1) if 1 <= k <= len(paths)]
 
 
+JPEG = b"\xff\xd8"
+
+
+def is_saved(p):
+    if not os.path.exists(p):
+        return False
+    with open(p, "rb") as f:
+        return f.read(len(JPEG)) == JPEG
+
+
 def one(k):
+    """(label, None) when the scan is on disk, else (label, what the server sent)."""
     path = paths[k - 1]
     m = re.search(r"\d{4}(-[a-z]+)?\.jp2$", path)
     suf = m[1] if m and m[1] else ""
     p = os.path.join(out, f"{k:04d}{suf}.jpg")
-    if not os.path.exists(p):
+    if not is_saved(p):
         u = f"https://www.portafontium.eu/fcgi-bin/iipsrv.fcgi?FIF={path.lstrip('/')}&WID={wid}&CVT=jpeg"
-        open(p, "wb").write(get(u))
-    return f"{k}{suf}"
+        data = get(u)
+        # for a damaged .jp2 the image server sends an error text with status 200
+        if not data.startswith(JPEG):
+            return f"{k}{suf}", " ".join(data[:200].decode("utf-8", "replace").split())
+        with open(p, "wb") as f:
+            f.write(data)
+    return f"{k}{suf}", None
 
 
 with ThreadPoolExecutor(6) as ex:
-    print(" ".join(ex.map(one, ks)))
+    results = list(ex.map(one, ks))
+print(" ".join(label for label, error in results if not error))
+failed = [(label, error) for label, error in results if error]
+for label, error in failed:
+    print(f"{label}: not an image, not saved: {error}", file=sys.stderr)
+sys.exit(1 if failed else 0)
