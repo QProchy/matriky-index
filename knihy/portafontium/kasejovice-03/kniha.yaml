@@ -2,11 +2,20 @@ archiv: "portafontium"
 kniha: "kasejovice-03"
 nazev: "Kasejovice 03"
 druh: "matrika"
-farnost: "Kasejovice (Kasejovice, Hradiště, Řesanice, Předmíř, Mětly, Újezd, Chlumek …)"
+farnost: "Kasejovice (Kasejovice, Hradiště, Chloumek, Polánka, Újezd u Kasejovic, Zámlyní; dále Lnáře, Kocelovice, Tchořovice, Zahorčice, Předmíř, Metly, Řesanice, Kladrubce, Bezděkov, Nová Ves, Řiště …)"
 roky: "1667–1689"
-obsah: "N 1667–1676 (snímky 3–44), O 1667–1676 (45–57), N 1677–1689 (58–108), O 1677–1689 (109–126), Z 1677–1689 (128–142); OCR jen N 1667–1676 a Z 1677–1689"
+obsah: "142 snímků; snímek = pořadí na portálu. N sn. 3R–44R: IV/1667 – 9. 12. 1676; O sn. 45R–57L: 26. 4. 1667 – 22. 11. 1676; N 1677–1689 (sn. 58–108), O 1677–1689 (109–126), Z 1677–1689 (128–142). Křty podle roků: 1667 sn. 3R–6L, 1668 sn. 6R–13R, 1669 sn. 14L–19L, 1670 sn. 19R–23R, 1671 sn. 24L–28R, 1672 sn. 29L–32R, 1673 sn. 32R–36R, 1674 sn. 36R–39R, 1675 sn. 39R–42R, 1676 sn. 42R–44R. Oddaní podle roků: 1667 sn. 45R–46L, 1668 sn. 46L–48L, 1669 sn. 48R–49R, 1670 sn. 49R–50L, 1671 sn. 50R–52R, 1672 sn. 52R–54L, 1673 sn. 54L–54R, 1674 sn. 55, 1675 sn. 56L, 1676 sn. 56R–57L. OCR jen N 1667–1676 a Z 1677–1689"
 url: "https://www.portafontium.eu/register/soap-pn/kasejovice-03"
-poznamka: "zápisy přečtené očima: N 0030–0440 (1667–1676) a 0580–1080 (1677–1689), O 0450–0570 a 1090–1260 (1667–1689); příjmení většinou čtena ze snímků 1600 px, proto nízká jistota"
+poznamka: "N a O 1667–1676 (sn. 3–57) jsou přečteny celé po zápisech s doslovným textem ze snímků 4000 px. Starší řádky bez doslovného textu čtené ze snímků 1600 px zůstaly vedle nich a mají nízkou jistotu; obce v nich bývají špatně (Zelnavy = Ze Lnář, tedy Lnáře; Zejšť nebo Zejišť = Ze Řišť, tedy Řiště; Předbuďovice = Přebudov; Rocželovice = Kocelovice; Těchonice často Tchořovice). N, O a Z 1677–1689 (sn. 58–142) jsou čteny jen ze snímků 1600 px. Písaři v křtech: do 27R první dvě ruce (střídají se na sn. 5), 19. až 22. 10. 1671 druhá, od 25. 10. 1671 třetí. Dvě oddavky jsou i mezi křty: 12. 1. 1670 na 19R a 13. 9. 1671 na 27L. Několik zápisů je nedopsaných, jen den, ves nebo jméno dítěte (např. 35L, 39R, 40L, 51L, 54R). Křty po 9. 12. 1676 pokračují na sn. 58."
+precteno_cele:
+  - snimky: "3R, 4–44"
+    typ: N
+    cetl: claude-opus-5-6/high 2026-12-30
+    poznamka: všechny křty 1667–1676 včetně nedopsaných zápisů; 31 z nich čteno claude-opus-5-6/xhigh
+  - snimky: "45R, 46–56, 57L"
+    typ: O
+    cetl: claude-opus-5-6/high 2026-12-30
+    poznamka: všechny oddavky 1667–1676
 import:
   prefix: "kasejovice-03"
 ocr:
