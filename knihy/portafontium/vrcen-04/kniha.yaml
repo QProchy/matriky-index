@@ -7,6 +7,15 @@ obsah: "N 1697–1728; první řada Vrčeň (od 0030), druhá řada filiálka Pr
 url: "https://www.portafontium.eu/register/soap-pn/vrcen-04"
 poznamka: "zápisy přečtené očima: N 1697–1705 (0030–0170) a Prádlo (1150–1230); snímek 1190 server nevydá (404); oddaní 1697–1728 přečteni celí (sn. 73–92 a 161–173); z pohřbů (sn. 93–114) jen vybrané"
 ocr:
+- soubor: "ocr-pp6-horazdovicko.tsv"
+  nastroj: "kraken 7.3 spuštěný lokálně na procesoru; řádky z rozložení TužkaOCR 1.13.1"
+  model: "model PP-OCRv6 small (Zenodo 10.5281/zenodo.21788405, Apache-2.0) doučený postupně, naposledy na 5 000 přepsaných řádcích z 24 knih Porta fontium z Horažďovicka a okolí; na odložených řádcích tří knih mimo trénink 77 % znaků a 75 % jmen (před posledním doučením 72 % a 63 %); soubor modelu sha256 a7a0176ed805e856"
+  nastaveni: "bez doladění na této knize; řádek vyrovnaný podle účaří"
+  datum: "2026-12-30"
+  snimky: "křty a pohřby, 3–187"
+  stranek: 149
+  radku: 11140
+  poznamka: "na křtech a pohřbech knih mimo trénink 80 % znaků a 84 % jmen, PERO Czech Handwritten na týchž stranách 65 % a 53 % (malý vzorek, 16 zápisů); souřadnice v pixelech obrázku (viz stranky-pp6-horazdovicko.tsv); jistotu znaků nástroj neukládá; text je strojový, nekontrolovaný"
 - soubor: "ocr-spolecny-1223.tsv"
   nastroj: "kraken 7.3 spuštěný lokálně na procesoru; řádky z rozložení TužkaOCR 1.13.1"
   model: "společný model best_0.7737 (PP-OCRv6 small, Zenodo 10.5281/zenodo.21788405, Apache-2.0) doladěný na přepsaných řádcích více knih Porta fontium (kolo spolecny-model 2026-12-23); na odložených řádcích 80,4 % znaků"
