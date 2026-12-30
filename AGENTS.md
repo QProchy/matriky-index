@@ -7,6 +7,8 @@ skončilo i v původním repozitáři, ne jen v tomto klonu. Postupuj takto.
 
 - Hledej, jestli už je kniha nebo zápis přečtený: `python tools/hledej.py <slovo> --maxd 1` a [PREHLED.md](PREHLED.md).
   Co v indexu je, znovu nestahuj ani neOCRkuj.
+- Jmenný rejstřík knihy může mít i jiný web: `ciselniky/indexy-jinde.tsv` (hledej obec nebo signaturu) a `indexovano`
+  v `kniha.yaml`. Ukáže rok a stranu zápisu; zápis samotný přečti v knize, z rejstříku ho do indexu neopisuj.
 - Skeny stahuj jen přes `tools/scan/` a modul `tools/scan/slusne.py` (sdílený limit dotazů, pauza po 429/503). Vlastní
   skripty volají `slusne.urlopen()` / `slusne.get()`. Archiv, který nestíhá nebo blokuje, nech být
   (`python tools/scan/slusne.py zablokuj <server> <hodin>`); blokaci neobcházej.
