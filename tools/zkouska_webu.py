@@ -1,12 +1,15 @@
 """Zkouška výpočtů pro web (tools/web.py) bez sestavení celého webu: pořadí strojových čtení knihy, hlavní čtení
 strany a pokrytí, krátký název knihy, údaje pokusů o doladění a modely se effortem do statistik; zabalené soubory
-a přibližné hledání stránky (web/index.html) v Node; statistiky zápisů (tools/statistiky_zapisu.py).
+a přibližné hledání stránky (web/index.html) v Node; statistiky zápisů (tools/statistiky_zapisu.py); rejstříky na jiných
+webech (tools/indexy_jinde.py a jejich výběr podle obce na stránkách).
 
     python tools/zkouska_webu.py
 """
+import contextlib
 import csv
 import datetime as dt
 import gzip
+import io
 import json
 import re
 import subprocess
@@ -15,6 +18,7 @@ import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import indexy_jinde as ij  # noqa: E402
 import statistiky_zapisu as sz  # noqa: E402
 import tsv  # noqa: E402
 import web  # noqa: E402
@@ -391,6 +395,97 @@ over(sz.okresy([{"okres": "Tábor", "r": [1, 2]}, {"okres": "", "r": [3]}], {"T�
      "okresy: i okres bez zápisu, místo bez okresu se nepočítá")
 over(sz.hloubka([{"precteno": x} for x in (0, 1, 9, 10, 999, 1000)]) ==
      [["1–9 zápisů", 2], ["10–99", 1], ["100–999", 1], ["1 000 a víc", 1]], "hloubka čtení: meze skupin, kniha bez zápisů ne")
+
+# Rejstříky na jiných webech: uložené strany seznamu jako HTML i text, roky, upozornění, párování a obnovení tabulky.
+SEZNAM = [("Lhota (pouze část)", "216", "1700 - 1750", "Narození", "MZA", "01.02.2026"),
+          ("Lhota (pouze část)", "216", "1700 - 1750", "Narození", "MZA", "05/03/2026"),
+          ("Brod", "12161", "1740 - 1760", "Narození", "MZA", "01.02.2026"),
+          ("Písek", "2162", "1800 - 1810", "Narození", "MZA", "01.02.2026"),
+          ("Hradec", "51-5", "1715", "Oddaní", "MZA", "01.02.2026"),
+          ("Bezno", "4026", "1697 - 1733", "Zemřelí", "SOA P", "01.02.2026"),
+          ("Bezno", "4026", "1734 - 1773", "Zemřelí", "SOA P", "01.02.2026"),
+          ("Bezno", "4027", "1734 - 1773", "Narození", "SOA P", "01.02.2026"),
+          ("Vesec", "VM I 1", "1843 - 1187", "Narození", "ZAO", "01.02.2026")]
+with tempfile.TemporaryDirectory() as tmp:
+    d = Path(tmp)
+    (d / "1.html").write_text("<TABLE><tr><th>Původce</th></tr>" + "".join(
+        "<tr>" + "".join(f"<td>\n {b} </td>" for b in (*r, "<a href='#'>Zobraz</a>")) + "</tr>" for r in SEZNAM) + "</TABLE>",
+        encoding="utf-8")
+    pis(d / "1.txt", [("Původce", "Signatura"), *SEZNAM])
+    zhtml, ztextu = (ij.nacti_strany([d / s])[0] for s in ("1.html", "1.txt"))
+    over(zhtml == ztextu and len(zhtml) == 8, f"rejstříky jinde: HTML i text dají stejné řádky, opakovaný jednou ({len(zhtml)})")
+    ij.dopln_odkazy(zhtml)
+    r = {(x["signatura"], x["roky"]): x for x in zhtml}
+    lhota = r["216", "1700–1750"]
+    over((lhota["puvodce"], lhota["rozsah"], lhota["zmeneno"]) == ("Lhota", "část", "2026-03-05"),
+         "rejstříky jinde: „pouze část“ jde do rozsahu, z opakovaných platí novější změna")
+    over(lhota["poznamka"] == "odkaz najde i zápisy jiných knih: Brod 12161" and not r["12161", "1740–1760"]["poznamka"],
+         f"rejstříky jinde: upozornění jen na knihu, kterou nevyloučí roky ({lhota['poznamka']})")
+    over(r["51-5", "1715"]["archiv"] == "vca" and r["51-5", "1715"]["url"].endswith("SearchString4=1715&SearchString5=1715"),
+         "rejstříky jinde: signatura 51-5 patří SOA Zámrsk, jeden rok je od i do")
+    over(all("SearchString4" not in r[k]["url"] and r[k]["poznamka"] for k in (("4026", "1734–1773"), ("VM I 1", "1843–1187")))
+         and "SearchString4" in r["4026", "1697–1733"]["url"] and "VM%20I%201" in r["VM I 1", "1843–1187"]["url"],
+         "rejstříky jinde: se zjevně chybnými roky je odkaz bez let a s poznámkou")
+
+    knihy = [(i, ij.signatury_knihy(i.split("/")[0], i.split("/")[1], m), m) for i, m in (
+        ("mza/1", {"nazev": "Lhota, kniha 216", "roky": "1700–1750"}), ("mza/2", {"nazev": "Jinde, kniha 2162", "roky": "1600–1650"}),
+        ("soapraha/4026", {"nazev": "Bezno", "roky": "1697–1733"}), ("vca/abc", {"nazev": "Sbírka, sign.: 51-5, 1715", "roky": "1715"}))]
+    ij.dopln_knihy(zhtml, knihy)
+    over({k: x["kniha"] for k, x in r.items() if x["kniha"]} ==
+         {("216", "1700–1750"): "mza/1", ("4026", "1697–1733"): "soapraha/4026", ("51-5", "1715"): "vca/abc"},
+         "rejstříky jinde: kniha se páruje podle signatury s obcí nebo roky, cizí obec s jinými roky ne")
+
+    # Celý nástroj nad vlastní složkou: první zápis, oprava let, ručně doplněná kniha a chybějící strana.
+    repo, puvodni, argv = d / "repo", (ij.REPO, ij.TABULKA), sys.argv
+    (repo / "ciselniky").mkdir(parents=True)
+    ij.REPO, ij.TABULKA = repo, repo / "ciselniky" / "indexy-jinde.tsv"
+
+    def nastroj(radky):
+        pis(d / "strana.txt", radky)
+        sys.argv = ["indexy_jinde.py", str(d / "strana.txt")]
+        try:
+            with contextlib.redirect_stdout(io.TextIOWrapper(io.BytesIO(), encoding="utf-8")):
+                ij.main()
+        except SystemExit as e:
+            return str(e)
+        return ""
+
+    MNOHO = [("Obec", str(1000 + i), "1700 - 1750", "Narození", "MZA", "01.02.2026") for i in range(40)]
+    nastroj(MNOHO)
+    ij.uloz([{**x, "kniha": "mza/7" if x["signatura"] == "1000" else ""} for x in ij.nacti(ij.TABULKA)], ij.TABULKA)
+    nastroj([(*MNOHO[0][:2], "1701 - 1751", *MNOHO[0][3:]), *MNOHO[1:39]])
+    tabulka = ij.nacti(ij.TABULKA)
+    over(len(tabulka) == 39 and [x["roky"] for x in tabulka if x["kniha"] == "mza/7"] == ["1701–1751"],
+         "rejstříky jinde: obnovení opraví roky, nechá ručně doplněnou knihu a vyřadí zmizelý řádek")
+    zprava = nastroj(MNOHO[:20])
+    over(zprava.startswith("Nic nezapsáno: zmizelo 19 z 39") and ij.nacti(ij.TABULKA) == tabulka,
+         f"rejstříky jinde: chybí-li strana, tabulka zůstane ({zprava})")
+    (ij.REPO, ij.TABULKA), sys.argv = puvodni, argv
+
+RUCNI = {"kde": "pmgenealogie.cz", "url": "https://pmgenealogie.cz/Birth?Searchstring6=170-2", "typ": "N", "zapsal": "Jan Novák"}
+over([(x["kde"], x["typ"]) for x in web.indexovano({"indexovano": [RUCNI]}, [
+        {"kde": "pmgenealogie.cz", "url": f"https://pmgenealogie.cz/{s}?SearchString6=170-2&SearchString4=1784&SearchString5=1798", "typ": t}
+        for s, t in (("Birth", "N"), ("Marriage", "O"))])] == [("pmgenealogie.cz", "N"), ("pmgenealogie.cz", "O")],
+     "rejstříky jinde: týž odkaz z kniha.yaml a z tabulky je u knihy jednou")
+
+spolecne = [re.search(r"^const odkazOk = .*?(?=^// --- konec společného úseku$)", x, re.M | re.S)[0] for x in (html, cist)]
+over(spolecne[0] == spolecne[1], "rejstříky jinde: index.html a cist.html mají stejný společný úsek")
+jinde_js = "\n".join((*(re.search(rf"^const {f} = .*$", html, re.M)[0] for f in ("esc", "jm", "norm")), spolecne[0], """
+const radky = [["Hlinsko v Čechách", "216", "O"], ["Opatovice nad Labem", "1478", "N"], ["Ústí nad Orlicí", "1", "N"], ["Bílé Podolí", "2", "N"],
+  ["Bílá Lhota", "3", "N"], ["Bílá Lhota", "3", "O"]].map(([puvodce, signatura, typ]) => ({ puvodce, signatura, typ, roky: "1700–1750", rozsah: "část",
+  url: "https://pmgenealogie.cz/x", kde: "pmgenealogie.cz", archiv_nazev: "Archiv" }));
+const najdi = q => [...new Set(jindeObci(radky, q).map(r => r.puvodce))];
+const kniha = jindeHtml({ indexovano: [...radky.slice(4), { kde: "jinde", typ: "N", url: "javascript:alert(1)", poznamka: "<b>" }] });
+console.log(JSON.stringify({ najdi: ["Novák Hlinsko", "hlins", "Opatovice nad Labem", "Ústí nad Labem", "Bílá Lhota", "Čechách", "Li", "Novák"].map(najdi),
+  kniha: [kniha.match(/pmgenealogie\\.cz: /g).length, kniha.match(/<a /g).length, kniha.includes("sňatky 1700–1750 ↗</a> (část)"), kniha.includes("&lt;b>") || kniha.includes("&lt;b&gt;")],
+  obce: (jindeObceHtml(radky).match(/<li>/g) || []).length }));
+"""))
+vystup = subprocess.run(["node", "-e", jinde_js], capture_output=True, text=True, encoding="utf-8")
+p = json.loads(vystup.stdout) if vystup.returncode == 0 else {}
+over(p.get("najdi") == [["Hlinsko v Čechách"], ["Hlinsko v Čechách"], ["Opatovice nad Labem"], ["Ústí nad Orlicí"], ["Bílá Lhota"], [], [], []],
+     f"rejstříky jinde: obec z dotazu, přívlastek „nad Labem“ se nepočítá ({p.get('najdi') or vystup.stderr})")
+over(p.get("kniha") == [1, 2, True, True] and p.get("obce") == 10,
+     f"rejstříky jinde: web je u knihy jednou, odkaz jen na http(s), text ošetřený ({p.get('kniha')}, {p.get('obce')})")
 
 print("všechno prošlo" if not chyb else f"chyb: {chyb}")
 sys.exit(1 if chyb else 0)

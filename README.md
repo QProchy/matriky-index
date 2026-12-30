@@ -37,4 +37,7 @@ předky, prohlížíte knihy, mapu čtení a statistiky. Nic se neinstaluje a ú
 | [PERO.md](PERO.md) | strojové čtení knihy v PERO OCR a jeho import |
 | [AGENTS.md](AGENTS.md) | pokyny pro AI agenty |
 
+Děkujeme [pmgenealogie.cz](https://pmgenealogie.cz/) a jeho přispěvatelům za jmenné rejstříky, na které index odkazuje
+u svých knih i [podle obcí](https://pe-pan.github.io/matriky-index/#jinde).
+
 Licence: nástroje MIT ([LICENSE](LICENSE)), data v `knihy/` CC BY 4.0 ([LICENSE-DATA.md](LICENSE-DATA.md)).

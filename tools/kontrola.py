@@ -1,4 +1,4 @@
-"""Kontrola dat v knihy/: formát souborů, povinná pole a ochrana žijících lidí.
+"""Kontrola dat v knihy/ a tabulky ciselniky/indexy-jinde.tsv: formát souborů, povinná pole a ochrana žijících lidí.
 
     python tools/kontrola.py                 # celý index
     python tools/kontrola.py --zmeny main    # jen knihy změněné proti větvi main, zákaz mazání řádků a přísná
@@ -25,6 +25,7 @@ import yaml
 # Kontrola běží s -I (nástroje z main na datech pull requestu); sdílené funkce bere ze své vlastní složky.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from cteni import MODEL_EFFORT, PRODUKT, _tvar, ctenar, kdo_cetl, lide_v_cetl, muzske_jmeno  # noqa: E402
+import indexy_jinde  # noqa: E402
 import tsv  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -394,6 +395,61 @@ def kontrola_indexovano(meta, kde, h):
             h.chyba(k, "zapsal je jméno, nejvýš 80 znaků")
         if (v := e.get("poznamka")) is not None and (not isinstance(v, str) or len(v) > 300):
             h.chyba(k, "poznamka je krátký text, nejvýš 300 znaků")
+
+
+INDEXY_JINDE = "ciselniky/indexy-jinde.tsv"
+
+
+def kontrola_indexu_jinde(h):
+    """Tabulka rejstříků na jiných webech (tools/indexy_jinde.py); formát v docs/FORMAT.md."""
+    cesta, sloupce = ROOT / INDEXY_JINDE, indexy_jinde.SLOUPCE
+    if not cesta.exists():
+        return
+    radky = tsv.radky(cesta)
+    if not radky or tuple(radky[0]) != sloupce:
+        h.chyba(INDEXY_JINDE, f"hlavička má být {' '.join(sloupce)}")
+        return
+    zaznamy, videne, chyb = [], {}, len(h.chyby)
+    for n, bunky in enumerate(radky[1:], start=2):
+        kde = f"{INDEXY_JINDE}:{n}"
+        if len(bunky) != len(sloupce):
+            h.chyba(kde, f"má {len(bunky)} sloupců místo {len(sloupce)}")
+            continue
+        r = dict(zip(sloupce, bunky))
+        zaznamy.append((kde, r))
+        if prazdne := [p for p in sloupce if p not in ("kniha", "poznamka") and not r[p].strip()]:
+            h.chyba(kde, f"prázdné pole {', '.join(prazdne)}")
+        if r["zdroj"] != indexy_jinde.ZDROJ:
+            h.chyba(kde, f"zdroj „{r['zdroj']}“ – tabulka je jen pro {indexy_jinde.ZDROJ}; index jinde patří do pole "
+                         "indexovano v kniha.yaml")
+        if r["archiv"] not in indexy_jinde.ARCHIVY.values():
+            h.chyba(kde, f"neznámý archiv „{r['archiv']}“")
+        if r["typ"] not in indexy_jinde.STRANKY:
+            h.chyba(kde, f"typ „{r['typ']}“ – N, O, nebo Z")
+        # Roky pozpátku tu být smějí: opisují chybu jejich seznamu a odkaz je pak bez let.
+        if not re.fullmatch(r"1\d{3}(–1\d{3})?", r["roky"]):
+            h.chyba(kde, f"roky „{r['roky']}“ – rok nebo rozsah let, např. „1784–1798“")
+        if r["rozsah"] not in ("celá", "část"):
+            h.chyba(kde, f"rozsah „{r['rozsah']}“ – „celá“ nebo „část“")
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", r["zmeneno"]):
+            h.chyba(kde, f"zmeneno „{r['zmeneno']}“ – datum ve tvaru 2026-12-16")
+        if r["kniha"] and (not re.fullmatch(rf"{re.escape(r['archiv'])}/[\w.-]+", r["kniha"])
+                           or not (KNIHY / r["kniha"] / "kniha.yaml").is_file()):
+            h.chyba(kde, f"kniha „{r['kniha']}“ v indexu není, nebo je z jiného archivu; opravte sloupec kniha")
+        if m := OSOBNI.search("\t".join(bunky)):
+            h.chyba(kde, f"osobní údaj nebo cesta na disku: „{m[0]}“")
+        klic = (*indexy_jinde.klic_knihy(r), r["roky"])
+        if klic in videne:
+            h.chyba(kde, f"táž kniha, typ a roky jsou i na řádku {videne[klic]}")
+        videne.setdefault(klic, n)
+    if len(h.chyby) > chyb:
+        return  # odkaz a poznámka se počítají z celé tabulky, z vadné by hlásily následky, ne příčinu
+    spravne = [dict(r) for _, r in zaznamy]
+    indexy_jinde.dopln_odkazy(spravne)
+    for (kde, r), s in zip(zaznamy, spravne):
+        for pole in ("url", "poznamka"):
+            if r[pole] != s[pole]:
+                h.chyba(kde, f"{pole} dopočítává tools/indexy_jinde.py, má tu být „{s[pole]}“")
 
 
 POLE_PRECTENO_CELE = {"snimky", "typ", "cetl", "poznamka"}
@@ -933,8 +989,11 @@ def main():
         for d in sorted(zmenene_knihy(a.zmeny)):
             if d.is_dir():
                 kontrola_knihy(d, h, prisne=True, pridane=pridane, nova=d in nove)
+        if any(c == INDEXY_JINDE or (s == "D" and c.endswith("/kniha.yaml")) for s, c in zmeny):
+            kontrola_indexu_jinde(h)
         posouzeni_pr(a.zmeny, zmeny, pridane, h)
     else:
+        kontrola_indexu_jinde(h)
         for d in sorted(p for p in KNIHY.glob("*/*") if p.is_dir() and p.parent.name != "testy"):
             kontrola_knihy(d, h, prisne=False)
     for v in h.varovani:

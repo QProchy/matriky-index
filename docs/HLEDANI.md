@@ -42,6 +42,9 @@ z víc farností, nebo jméno víceznačné a okres neurčený), uvádí `obce.j
 a zápisů) a v souboru obce má každá kniha v `knihy` svou farnost: svou obec vyberte podle farnosti. Zápisy bez obce
 a strojový text (OCR) v souborech obcí nejsou.
 
+Když obec v indexu nic nemá, zkuste [data/jinde.json](https://pe-pan.github.io/matriky-index/data/jinde.json): jmenné
+rejstříky knih na jiných webech s odkazem (`puvodce` je farnost nebo úřad, `kniha` složka v indexu, je-li tu).
+
 ## Víc čtení téhož zápisu: shoda a rozpor
 
 Kdo zápis přečte znovu, protože ho pro svůj rodokmen stejně potřebuje, přidá svoje čtení

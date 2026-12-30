@@ -9,8 +9,8 @@ uspět tam, kde starý nevedl.
 
 Sloupce: kniha (<archiv>/<kniha> pro ocr.py), farnost nebo název, roky, snímků, jazyk a písmo podle popisu knihy
 (lat, něm, čes, kurent, tab = tabulka), strojová čtení v indexu, zápisy očima a kde je kniha indexovaná jinde
-(`indexovano` v kniha.yaml); takové knihy jsou na konci výpisu. Jazyk a počet snímků jsou jen v části knih; prázdné
-pole znamená „nezjištěno“, ne „není“. Kdo knihu čte, ukáže issue „Čtu: <archiv>/<kniha>“
+(`indexovano` v kniha.yaml a ciselniky/indexy-jinde.tsv); takové knihy jsou na konci výpisu. Jazyk a počet snímků jsou
+jen v části knih; prázdné pole znamená „nezjištěno“, ne „není“. Kdo knihu čte, ukáže issue „Čtu: <archiv>/<kniha>“
 (gh issue list --repo pe-pan/matriky-index --search "Čtu").
 """
 import argparse
@@ -23,6 +23,9 @@ import unicodedata
 from pathlib import Path
 
 import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import indexy_jinde  # noqa: E402
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # konzole Windows neumí češtinu v cp1252
 INDEX = Path(__file__).resolve().parents[2]
@@ -68,7 +71,7 @@ model = Path(a.model or os.environ.get("OCR_START_MODEL")
              or Path(os.environ.get("OCR_PRACE") or Path.home() / "matriky-ocr") / "modely" / "start.safetensors")
 dnesni_start = hashlib.sha256(model.read_bytes()).hexdigest()[:16] if model.exists() else None
 
-vypis = []
+vypis, jinde_knih = [], indexy_jinde.indexy_knih()
 for archiv in ([a.archiv] if a.archiv else ARCHIVY):
     for y in sorted((INDEX / "knihy" / archiv).glob("*/kniha.yaml")):
         d = yaml.safe_load(y.read_text(encoding="utf-8")) or {}
@@ -99,8 +102,9 @@ for archiv in ([a.archiv] if a.archiv else ARCHIVY):
         r = roky_knihy(d)
         if od_do and (not r or r[1] < od_do[0] or r[0] > od_do[1]):
             continue
+        rucni = [j for j in (d.get("indexovano") or []) if isinstance(j, dict)]
         jinde = "; ".join(" ".join(str(j.get(k) or "") for k in ("kde", "typ", "roky")).strip()
-                          for j in (d.get("indexovano") or []) if isinstance(j, dict))
+                          for j in indexy_jinde.vsechny_indexy(rucni, jinde_knih.get(f"{archiv}/{y.parent.name}", ())))
         vypis.append((f"{archiv}/{y.parent.name}", farnost[:45], f"{r[0]}–{r[1]}" if r else "", snimku(y.parent, d),
                       ",".join(znacky), ",".join(cteni), ocima, "; ".join(pokusy), jinde))
 

@@ -41,7 +41,8 @@ knihy/<archiv>/<kniha>/
                   TužkyOCR a jiných čtení (např. pero 65.8), náskok před nejlepším z nich, výsledek (zapsáno,
                   nevede, bez tréninku), čtení, otisk startovního modelu, kdo přepsal
 knihy/testy/      pokusná OCR (výřezy)
-ciselniky/        části obcí z RÚIAN (okres stejnojmenných obcí pro web), převzato z Mapy matrik
+ciselniky/        části obcí z RÚIAN (okres stejnojmenných obcí pro web), převzato z Mapy matrik; jmenné rejstříky
+                  na jiných webech (indexy-jinde.tsv, viz Signatura a indexy jinde)
 tools/
   kontrola.py     kontrola dat (formát, povinná pole, lhůty pro žijící lidi, doklady výkladů, u pull requestu i body
                   k posouzení); běží u každého pull requestu
@@ -63,6 +64,8 @@ tools/
                   prosby o přečtení a žádosti o celou knihu od čtenářů bez účtu na GitHubu vloží jako bot do issue,
                   pošle e-maily; nastavení v cteni_relay/README.md
   ruian_body.py   definiční body částí obcí z RÚIAN pro mapu čtení (ciselniky/ruian_casti_obci_body.tsv)
+  indexy_jinde.py tabulka jmenných rejstříků na pmgenealogie.cz (ciselniky/indexy-jinde.tsv) z uložených stran jejich
+                  seznamu knih
   mista.py        tabulka míst a farních kostelů pro mapu čtení (ciselniky/mista.tsv, fary.tsv; návrhy z RÚIAN a Wikidat)
   web.py          vyrobí webovou stránku indexu do _site/ (GitHub Pages), i soubory po obcích s okresem podle RÚIAN
   statistiky_zapisu.py  podklady grafů na stránce statistik: měsíce, zlé roky, věk zemřelých, jména, okresy, novinky
@@ -110,8 +113,8 @@ Dvě volitelná pole v `kniha.yaml`, aby šlo poznat, že knihu už někdo zprac
 ```yaml
 signatura: "170-2"
 indexovano:
-  - kde: pmgenealogie.cz
-    url: https://pmgenealogie.cz/Birth?Searchstring6=170-2
+  - kde: rejstriky.example
+    url: https://rejstriky.example/kniha/170-2
     typ: N
     roky: 1784–1798
     rozsah: celá
@@ -135,6 +138,31 @@ indexovano:
 Web ukazuje indexy jinde u knihy a v nabídce knih ke čtení; knihy indexované jinde řadí nabídka i
 `tools/ocr/kandidati.py` na konec. Index jinde nic nezakazuje: kniha se smí číst dál, doslovný přepis s místem na
 skenu je jiná práce než jmenný rejstřík. `tools/kontrola.py` obě pole ověří.
+
+### Rejstříky na pmgenealogie.cz
+
+Jmenné rejstříky z [pmgenealogie.cz](https://pmgenealogie.cz/SeznamMatrik) do `kniha.yaml` nepište, jsou všechny v tabulce
+`ciselniky/indexy-jinde.tsv`, i ke knihám, které v indexu nejsou. Web je ukazuje u knihy a v seznamu knih, u žádosti
+o přečtení knihy, u hledání bez výsledku a na stránce [rejstříků podle obcí](https://pe-pan.github.io/matriky-index/#jinde);
+celá tabulka je i v [data/jinde.json](https://pe-pan.github.io/matriky-index/data/jinde.json). Odkaz, který je v `kniha.yaml`
+i v tabulce, ukáže web jednou. Jeden řádek je jedna kniha, jeden typ zápisů a roky:
+
+| sloupec | obsah |
+|---|---|
+| `zdroj` | `pmgenealogie.cz` |
+| `archiv` | složka archivu v `knihy/` |
+| `puvodce`, `signatura` | farnost nebo úřad a signatura, jak je píše jejich seznam |
+| `typ` | `N`, `O`, nebo `Z` |
+| `roky` | rok nebo rozsah let podle jejich seznamu |
+| `rozsah` | `část`, když to u knihy píše jejich seznam („pouze část“), jinak `celá`; úplnost rejstříku index neověřuje |
+| `url` | hledání podle signatury a let v jejich rejstříku |
+| `kniha` | `<archiv>/<kniha>` v indexu, nebo prázdné, když kniha v indexu není nebo dvojice není jistá |
+| `zmeneno` | datum změny podle jejich seznamu |
+| `poznamka` | upozornění k odkazu: které jiné knihy najde taky (jejich hledání bere signaturu jako část slova, `216` najde i `12161`), nebo že jsou roky v seznamu zjevně chybně a odkaz je proto bez let |
+
+Tabulku píše `tools/indexy_jinde.py`, postup je v [ciselniky/README.md](../ciselniky/README.md). Ručně se doplňuje jen
+sloupec `kniha`; vyplněný nástroj nepřepíše. `tools/kontrola.py` hlídá sloupce, hodnoty, opakované řádky, že kniha
+existuje a že odkaz a poznámka odpovídají zbytku tabulky.
 
 ## Celé přečtené snímky
 

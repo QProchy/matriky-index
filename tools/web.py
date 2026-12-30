@@ -9,7 +9,8 @@ rows referring to a book by its position in knihy.json), <out>/data/precteno/<n>
 CAST_ZAPISU rows, which the page loads as it needs them; the page never loads the whole file, it is for scripts),
 <out>/data/obce/<obec>.json (one village's eye-read entries and interpretations with their books, so a search by village
 need not download precteno.json.gz) with the list of villages <out>/data/obce.json (with vyskyty: archive and parish of
-the books the entries come from), <out>/data/mapa.json (entries per village point for the map, see Mapa) and copies
+the books the entries come from), <out>/data/mapa.json (entries per village point for the map, see Mapa),
+<out>/data/jinde.json (name indexes on other sites, books we do not have included, see indexy_jinde.py) and copies
 knihy/ without precteno.tsv, with ocr-*.tsv as ocr-*.tsv.gz, so the page can load a book's OCR and corrections on demand.
 GitHub Pages allows a site of 1 GB, counted unpacked: files that only the page reads are gzipped here and unpacked by the
 page (web/index.html, textSouboru); data/obce stays plain JSON, AI assistants read it by its address. Mind the size before adding
@@ -39,6 +40,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import statistiky_zapisu  # noqa: E402
 from cteni import MODEL_EFFORT, PRODUKT, kdo_cetl, stavy  # noqa: E402
+import indexy_jinde  # noqa: E402
 from mapa import kniha as kniha_mapy  # noqa: E402
 import tsv  # noqa: E402
 
@@ -103,11 +105,20 @@ def signatura(archiv, meta):
     return ""
 
 
-def indexovano(meta):
-    """Indexes of the book made elsewhere (kniha.yaml `indexovano`), only the fields the web shows."""
+def indexovano(meta, z_tabulky=()):
+    """Indexes of the book made elsewhere, only the fields the web shows: kniha.yaml `indexovano`, then the book's items
+    from ciselniky/indexy-jinde.tsv (indexy_jinde.indexy_knih) that kniha.yaml does not link already."""
     jinde = meta.get("indexovano")
-    return [{k: str(e[k]) for k in POLE_INDEXOVANO if e.get(k) not in (None, "")}
-            for e in (jinde if isinstance(jinde, list) else []) if isinstance(e, dict) and e.get("kde")]
+    rucni = [{k: str(e[k]) for k in POLE_INDEXOVANO if e.get(k) not in (None, "")}
+             for e in (jinde if isinstance(jinde, list) else []) if isinstance(e, dict) and e.get("kde")]
+    return indexy_jinde.vsechny_indexy(rucni, z_tabulky)
+
+
+def rejstriky_jinde():
+    """Rows of ciselniky/indexy-jinde.tsv by village for the page, with the archive's name; empty fields left out."""
+    return [{**{k: r[k] for k in ("puvodce", "signatura", "url", "typ", "roky", "rozsah", "kniha", "poznamka") if r[k]},
+             "kde": r["zdroj"], "archiv_nazev": ARCHIVY.get(r["archiv"], (r["archiv"],))[0]}
+            for r in sorted(indexy_jinde.nacti(), key=lambda r: klic_obce(r["puvodce"]))]
 
 
 SLOUPCE_PRECTENO = ("snimek", "datum", "typ", "obec", "osoby", "ostatni", "jistota", "cetl", "odkaz")
@@ -879,6 +890,7 @@ def main():
     ruian = nacti_ruian()
     polohy, fary_body, mapa = nacti_polohy(), nacti_fary(), Mapa()
     knihy, precteno, vyklad = [], [], []
+    jinde_knih = indexy_jinde.indexy_knih()
     # file key -> {"nazvy": set, "okresy": set, "precteno": [(book index, row, stav, readers)], "vyklad": [(book, row)]}
     obce = {}
 
@@ -927,7 +939,7 @@ def main():
             "ocr_cteni": cteni_knihy,
             "precteno_od": min(roky) if roky else None, "precteno_do": max(roky) if roky else None,
             **({"signatura": s} if (s := signatura(archiv, meta)) else {}),
-            **({"indexovano": jinde} if (jinde := indexovano(meta)) else {}),
+            **({"indexovano": jinde} if (jinde := indexovano(meta, jinde_knih.get(f"{archiv}/{kniha}", ()))) else {}),
         })
 
     umisteni = Umisteni([(knihy[i]["id"], knihy[i]["archiv"], jmeno, klice) for i, *_, jmeno, klice in cteni_knih],
@@ -1014,6 +1026,7 @@ def main():
             seznam[klic]["vyskyty"] = [{**v, "knihy": len(v["knihy"])}
                                        for v in sorted(vyskyty.values(), key=lambda v: (-v["zapisu"], v["farnost"]))]
     dump("obce.json", seznam)
+    dump("jinde.json", rejstriky_jinde())
     body = mapa.json()
     dump("mapa.json", body)
     stat, dnes = statistiky(knihy, precteno, vyklad), dt.date.today()
