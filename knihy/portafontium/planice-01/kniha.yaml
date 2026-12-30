@@ -6,3 +6,8 @@ farnost: "Plánice"
 roky: "1630–1645"
 obsah: "N po vsích; podle popisu knihy na portálu Plánice 1637–1644 fol. 1–10, narození 1630–1645 ostatních vsí (Bližanovy, Bystré, Číhaň, Habartice, Hnačov, Hoštice, Kocourov, Kroměždice, Křížovice, Kvasetice, dále Žďár aj.) fol. 11–68; silně poškozená, mezerovitá"
 url: "https://www.portafontium.eu/register/soap-pn/planice-01"
+precteno_cele:
+- snimky: "12–25"
+  typ: N
+  cetl: claude-opus-5-6/high 2026-12-30
+  poznamka: "křty různých vsí 1631–1645, zápisy nejdou po letech; 15R je prázdná, u 24R a 25L (fol. 23) je letopočet utržený"
