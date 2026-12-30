@@ -45,7 +45,7 @@ Kolik knih a stran má které čtení, ukazují [statistiky](https://pe-pan.gith
 ## Jak funguje doladěný model
 
 Doladěný model je podle písma knihy buď PP-OCRv6 (česky psané ruce 17.–18. století, kurent i latinka, a latina), nebo
-TrOCR (německý kurent 19. století; na jediné zkoušené ruce, Rokytnice 138-11, PP-OCRv6 ani po doladění nevedl).
+TrOCR (německý kurent 19. století; na jediné ruce, kde se zkoušely oba, Rokytnice 138-11, PP-OCRv6 ani po doladění nevedl).
 Postup je u obou stejný; popsaný je na PP-OCRv6. Při přepisu řádků v prohlížeči se zatím ladí jen PP-OCRv6, TrOCR jen
 se skripty (`ocr.py dokonci --trocr`, [CTENI-KNIHY.md](../CTENI-KNIHY.md)).
 
@@ -85,6 +85,7 @@ bodů). Vzorem je většinou přepis Clauda, který člověk nekontroloval. Dva 
 | latina v tabulce, 17. století | 86,8 | 71,6 | – | – | – | Nové Město n. M. 114-1 |
 | tištěná tabulka s ručními údaji | 83–86 | 74–81 | – | – | – | Česká Třebová 1944, Ústí nad Orlicí 2061 |
 | německý kurent 19. století, rychlý, v tabulce | 63,1 (nevede) | 55,5 | 63,8 | 65,8 | **TrOCR doladěný 70,2, se 4 paprsky 72,7** (bez doladění 58,8 a 62,2); kraken german_handwriting doladěný 60,0; rec_bohemica doladěný 47,2 | Rokytnice v Orl. h. 138-11 |
+| německý kurent, první třetina 19. století, v tabulce | – | – | 55–71 | – | **TrOCR doladěný 70,0, 71,2 a 74,8** (bez doladění 37,7, 58,2 a 62,4) | Hovězí Vs IV 2, tři ruce |
 
 ### Nalezená slova
 
