@@ -1,0 +1,17 @@
+archiv: "portafontium"
+kniha: "vejprnice-01"
+nazev: "Vejprnice 01, Matrika narozených a oddaných"
+url: "https://www.portafontium.eu/register/soap-pn/vejprnice-01"
+roky: "1654–1690"
+obsah: "křty březen 1654 – 14. 5. 1690, oddaní 1655–1690, pohřbení 1657 a 1665–1690, oddíl filiální fary Kozolupy 1679–1681; snímek = pořadí snímku na portálu, 146 snímků, snímky 1 a 116 portál nevydá"
+poznamka: "křty 1654–1666 jdou podle času, 1667–1678 podle prvního písmene křestního jména, od roku 1679 zase podle času i na volných místech mezi písmeny; ves v zápisu často není, potom je v poli obec [?]; na snímku 138 je jen latinská poznámka a na snímku 145 vložené listiny z 18. století"
+precteno_cele:
+  - snimky: "3–115, 139–141, 146"
+    typ: N
+    cetl: chalda + claude-opus-5-6/medium 2026-12-30
+  - snimky: "117–131, 141–143"
+    typ: O
+    cetl: chalda + claude-opus-5-6/medium 2026-12-30
+  - snimky: "131–137, 144"
+    typ: Z
+    cetl: chalda + claude-opus-5-6/medium 2026-12-30
