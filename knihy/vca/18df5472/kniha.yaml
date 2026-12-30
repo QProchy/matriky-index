@@ -2,26 +2,30 @@ archiv: "vca"
 kniha: "18df5472"
 nazev: "Sbírka matrik Východočeského kraje, sign.: 136-2 (poř.č. 9200), 1663-1706 – Přepychy N (oddíly Opočno, Semechnice, Pohoří, Trnov), O"
 roky: "1663–1706"
-obsah: "N 1663–1706 po obcích: Opočno a okolní obce (do snímku 81, od sn. 64 roky 1690–1699; pokračování 1699–1706 od fol. 153 = snímek 161 R do sn. 177, listy zčásti přeházené: sn. 168 R – 169 L = V/1699 – I/1700, okolní obce sn. 175 R – 177 L; sn. 178 R = ojedinělý zápis 1665, sn. 183 R = fol. 169 další křty okolních obcí; na sn. 161 L a 178 L jen odkazy na další oddíly), Wes Semechnice od fol. 77 = snímek 82 (fol. 79 = sn. 84 rok 1667, fol. 83 = sn. 88 roky 1673–1675, fol. 85 = sn. 90 rok 1680, fol. 89 = sn. 94 rok 1690, fol. 93 = sn. 98 rok 1700), Wes Pohoří od fol. 95 = snímek 101, dál Trnov; O filiálky Opočno od 1. 5. 1663 od fol. 131 = snímek 140 (sn. 144 = 1674–1680, sn. 149–150 = 1690–1692, sn. 152 = 1694–1697); snímek = pořadí snímku v ARON"
+obsah: "N 1663–1706 po obcích: Opočno a okolní obce (do snímku 81, sn. 49–62 roky 1681–1690, od sn. 64 roky 1690–1699; pokračování 1699–1706 od fol. 153 = snímek 161 R do sn. 177, listy zčásti přeházené: sn. 168 R – 169 L = V/1699 – I/1700, okolní obce sn. 175 R – 177 L; sn. 178 R = ojedinělý zápis 1665, sn. 183 R = fol. 169 další křty okolních obcí; na sn. 161 L a 178 L jen odkazy na další oddíly), Wes Semechnice od fol. 77 = snímek 82 (fol. 79 = sn. 84 rok 1667, fol. 83 = sn. 88 roky 1673–1675, fol. 85 = sn. 90 rok 1680, fol. 89 = sn. 94 rok 1690, fol. 93 = sn. 98 rok 1700), Wes Pohoří od fol. 95 = snímek 101, dál Trnov; O filiálky Opočno od 1. 5. 1663 od fol. 131 = snímek 140 (sn. 144 = 1674–1680, sn. 149–150 = 1690–1692, sn. 152 = 1694–1697); snímek = pořadí snímku v ARON"
 url: "https://aron.vychodoceskearchivy.cz/apu/18df5472-68cb-4552-ae90-e750907c8781"
 poznamka: "jen jednotlivé stránky"
 import:
   prefix: "prepychy1362"
   delitel: 1
 precteno_cele:
+- snimky: "49–60, 62"
+  typ: "N"
+  cetl: "claude-opus-5-6/high 2026-12-30"
+  poznamka: "křty Opočna 1681–1690; listy jsou přeházené: sn. 49–52L = fol. 46v–49v (11/1683 – 3/1686), sn. 52R–55L = fol. 43–45v (9/1681 – 5/1683), od sn. 55R fol. 50 a dál po pořádku; křty 5–11/1683 (fol. 46) tu nejsou"
 - snimky: "64–81, 161R, 162–177"
-  typ: N
-  cetl: claude-opus-5-6/high 2026-12-30
+  typ: "N"
+  cetl: "claude-opus-5-6/high 2026-12-30"
   poznamka: "křty Opočna a okolních obcí 1690–1706; na sn. 175–177 utržené rohy listů"
 ocr:
 - soubor: "ocr-transkribus-czech-m1.tsv"
   nastroj: "Transkribus (app.transkribus.org), Process with AI – Text Recognition"
-  dokument: "21295389, 21296786, 21297065, 21297104, 21297264"
+  dokument: "21295389, 21296786, 21297065, 21297104, 21297264, 21300683, 21301123"
   model: "Transkribus Czech Handwriting M1 (model 263129)"
   nastaveni: "rozbor rozložení automaticky, jazykový model žádný; nahráno 2400 px šedotónově"
   datum: "2026-12-30"
-  export: "transkribus-prepychy1362-2026-12-30.zip"
-  snimky: "64–81, 161–178"
-  stranek: 36
-  radku: 2057
+  export: "transkribus-prepychy1362-2026-12-30-sn49-178.zip"
+  snimky: "49–62, 64–81, 161–178"
+  stranek: 50
+  radku: 2769
   poznamka: "souřadnice v pixelech nahraného obrázku (viz stranky-transkribus-czech-m1.tsv); text je strojový, nekontrolovaný"

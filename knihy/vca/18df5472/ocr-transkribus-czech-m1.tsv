@@ -1,4 +1,716 @@
 snimek	soubor	strana	radek	x	y	sirka	vyska	jistota	text
+49	prepychy1362_0049	L	1	226	105	969	110		20. Gort. Pokrzten dite. Hans Rudolst. zrodicžiby wssliclhe
+49	prepychy1362_0049	L	2	211	176	974	94		Kyoktone Yan sflasska. Tudolff Hanuchna. Zohanna maržil,
+49	prepychy1362_0049	L	3	232	232	887	98		ka Zydržycha zenmiasse. Jn zw dicžum posslych.
+49	prepychy1362_0049	L	4	171	286	874	92		Rifffem nych Daryub. a Kallierzina obyneg.
+49	prepychy1362_0049	L	5	195	338	946	108		etc. t. ec Aotty ha Ladem Zrodone posslzchy.
+49	prepychy1362_0049	L	6	192	410	968	71		Waczlaw skyndelarž. Awa: Krzokrowe. Matěg Sogka,
+49	prepychy1362_0049	L	7	197	452	969	87		Sladek. Yan bileg mlynarž. Dorothy marželka Gyržyka
+49	prepychy1362_0049	L	8	742	500	293	88		Matkowjtyho.
+49	prepychy1362_0049	L	9	390	519	262	105		A. 1689.
+49	prepychy1362_0049	L	10	182	593	1006	101		11. Tebmarj. Pokrzteno dile Waczlan Lapol Zrodiczuw Posslych
+49	prepychy1362_0049	L	11	199	671	984	61		Gzan fflasska. Salomina Kmelwie. Pan Waczlaw Haymssem bersky
+49	prepychy1362_0049	L	12	199	724	981	50		zau Gyržy Rachman. Drotha Manželka Gyržyka Markowjke
+49	prepychy1362_0049	L	13	189	768	990	69		S. Martij: Pokržteno dike. Rozeff. Zrediczwr posslych Michak
+49	prepychy1362_0049	L	14	187	819	967	76		hertcz Suma. Knotrowe, Man Gileg mlawj. Mathyco
+49	prepychy1362_0049	L	15	166	859	945	78		Bažka. Kutheriyna Manželka Gyržyka Lintosse. Obmma.
+49	prepychy1362_0049	L	16	181	904	930	71		27. Marky. Pokržiteno Ale Gzyržyk Zrodiczew posslych Gzyrzyk
+49	prepychy1362_0049	L	17	187	954	974	66		Mraczek. a Anna. Kmolrowe. Yan Zagycžek. Lukass Hawrawek.
+49	prepychy1362_0049	L	18	235	1004	604	62		Dorotha Manzelka Mateßa Gažky.
+49	prepychy1362_0049	L	19	175	1036	993	90		21. Apritie Pokržteno dile. Halomera Zoharna, Zwdiczna wsslych
+49	prepychy1362_0049	L	20	190	1096	919	58		zan Winpriek. a Mandalena. Amolnne, Zehama mansel ka
+49	prepychy1362_0049	L	21	189	1145	919	70		Ryndrzycha rekmiasse. Salemena Manzella Yana fflassky
+49	prepychy1362_0049	L	22	390	1170	264	85		matey Cazka.
+49	prepychy1362_0049	R	1	2050	121	167	83		Fol: 47.
+49	prepychy1362_0049	R	2	1276	140	993	127		30. Mayj, Pokržtkeno dile. Frantisene Knaospzue. Zradicže
+49	prepychy1362_0049	R	3	1302	225	961	97		Posslych: Zyržyk Markowsky. a Dorotha. Amotrowe. Rudoly
+49	prepychy1362_0049	R	4	1297	288	953	90		Hanuchna. Zan Gzyržy Baczman. Salomena manzelka Zara¬
+49	prepychy1362_0049	R	5	1926	353	124	75		Massky
+49	prepychy1362_0049	R	6	1281	363	916	122		11. Tny Pokyskewo e. Lnne Marzl. Za dieczem poslych.
+49	prepychy1362_0049	R	7	1297	430	895	99		Matub Klaychtnstzim Zahradnik. a Mandalena. Kmokrowe
+49	prepychy1362_0049	R	8	1299	480	909	101		Anna Manželka Yana Gržaka. Salomena Vzdaržka Waczlam
+49	prepychy1362_0049	R	9	1259	543	929	123		29. Juny. Poktyzteno dite. Lma Maryl. Wodicouw wsslych.
+49	prepychy1362_0049	R	10	1851	556	322	66		Pytmer Radek.
+49	prepychy1362_0049	R	11	1286	602	948	105		Pawel Wich. a Mandalena. Knokwme. Lydmilla maa zelka
+49	prepychy1362_0049	R	12	1286	642	932	117		Yzana Gržeka. Katheryna marielka Gyrzyka Macla: Myd.
+49	prepychy1362_0049	R	13	1287	714	925	89		Manzelka Waczlawa Ryknera. Paoi Waczlaw Cnym sehmy benky
+49	prepychy1362_0049	R	14	1311	738	575	86		Matka Sogka podstarssy z Penowaru.
+49	prepychy1362_0049	R	15	1277	794	966	121		2 Sucžj Pokrzkeno dite. Loma zwdieziw Posslych Gzyrzyk
+49	prepychy1362_0049	R	16	1262	840	997	125		Pracharz. a dorotha z Podelbwni). Kmekrowe. Mandalena
+49	prepychy1362_0049	R	17	1269	895	941	133		Wrawozwa, Rozylu Palryanwa Mlyuanzka. Gryzyt
+49	prepychy1362_0049	R	18	1774	972	451	106		Cyhezen. teh Weuzun.
+49	prepychy1362_0049	R	19	1269	1065	257	110		17. guly. Pahrž
+49	prepychy1362_0049	R	20	1389	1088	775	127		Gitwre d. Soczlw. Zo digzen g yt
+49	prepychy1362_0049	R	21	1294	1173	905	91		zyrzya Macži a nalheržyna. Kmenne P Waczlam Polucžeky
+49	prepychy1362_0049	R	22	1281	1201	926	129		zadez cemueha. Kaoczya Marzla Wec hee Liodicztz
+49	prepychy1362_0049	R	23	1959	1299	274	72		cea de 2. A: 1788
+50	prepychy1362_0050	L	1	199	112	962	114		1 tem. 11. judi. Pokržtino ditě. Alžbeta Zrodicznem posstych.
+50	prepychy1362_0050	L	2	209	196	950	67		czyczyk Holub. a Weruna Gmetrowe. Mandalyna marzelka
+50	prepychy1362_0050	L	3	196	240	852	82		Yzana Winektera. Salomenu marželka Zana Pslassky.
+50	prepychy1362_0050	L	4	321	288	376	87		Hanf Ryck: Gznharž.
+50	prepychy1362_0050	L	5	202	328	896	105		etc. 1643 Po tržteno Ate, Rozyna. Zrodicžim posslychi.
+50	prepychy1362_0050	L	6	202	398	969	85		Gyczyk Gemeg a Salomea. zwozdinie. Knytnome Maryana
+50	prepychy1362_0050	L	7	202	442	956	76		marzelka Gyndržicha ssaffarže Zewrweneho dwora. Dorotha
+50	prepychy1362_0050	L	8	209	487	956	72		Manželka mikolasse Zagyczka. Zan Winokler Borncz
+50	prepychy1362_0050	L	9	181	543	979	85		10. Zbuic. Pokržten doke. Waczlam. Zrodtchwy possiych zyžjk
+50	prepychy1362_0050	L	10	179	608	942	64		Switil. a menyana. Kmosrowe. Waczlaw Panezj. Waczlau
+50	prepychy1362_0050	L	11	174	646	852	72		Ryttner Sladek. Lydmilla manželka Yana Czyžka.
+50	prepychy1362_0050	L	12	187	696	918	82		Tehoz dne. Pokrzteno dite. Rudolss. Wodicžwm Posslych.
+50	prepychy1362_0050	L	13	196	746	979	78		Grytokt Migßner a Aana: Kmocrom. Rudolsnc Hanuchna
+50	prepychy1362_0050	L	14	162	800	979	99		Yan Mladssy Mancžek. KaShzeržyna Manzilka Zycžyka Margza.
+50	prepychy1362_0050	L	15	179	840	950	88		14. Obuie Pokrztino Ate: Waczlaw. Trodicžiwy Pesslych Pan
+50	prepychy1362_0050	L	16	179	914	919	53		Zan Ledecky Halomena. Kmotrorze. ZanCzyrzy Nachmar¬
+50	prepychy1362_0050	L	17	172	945	987	65		Martin Kautskey z Pohorže. Dokotya Matželka Pana Cara Kueženj
+50	prepychy1362_0050	L	18	1078	988	80	41		-/
+50	prepychy1362_0050	L	19	179	989	967	80		20. g6w. Pokrzteno dite. Rudalss. Zrodiczuw Posslych Miktolass
+50	prepychy1362_0050	L	20	182	1036	993	68		maleg a Maryana. Kmolrome. Yan mladssy waniczek. Yan Brzak
+50	prepychy1362_0050	L	21	370	1086	589	68		Anna Manželka P. Waczlawa Pokucžka.
+50	prepychy1362_0050	L	22	190	1091	999	99		2 9. 662is. Pokržbeno Mi Toma Marze. Wodiczni gysslych Lakass Sutyz
+50	prepychy1362_0050	L	23	190	1160	930	56		lxa a Anna. Motrone. Alžbela pawželka Waczluwa
+50	prepychy1362_0050	L	24	219	1205	856	62		ssmy werskeho Kalherna Manzelka P. zyrzyka Macha.
+50	prepychy1362_0050	L	25	265	1233	287	77		za slesska.
+50	prepychy1362_0050	R	1	2085	109	153	62		Fot: 48.
+50	prepychy1362_0050	R	2	1279	135	976	91		T. 9buic. Pokržtěno dite: Martii. Zwdicžuw Plsslych z grty¬
+50	prepychy1362_0050	R	3	1310	202	900	79		chlester a Alžběta. Kmotrome. Waczlaw Bytner Sladek¬
+50	prepychy1362_0050	R	4	1301	250	960	95		Czyrzyk Pucžak. Maržen dczera Poneb Mantinowi Maysneru
+50	prepychy1362_0050	R	5	1304	345	943	85		10. 9bne. Pokržten dike Martin. Zrodienum Posslych
+50	prepychy1362_0050	R	6	1292	381	883	87		Mikolass ss ke dreg. a Maržena Kmolnme.
+50	prepychy1362_0050	R	7	1287	450	968	84		Waczlaw Ruzycžka. Yadkub Klaychen steyr zahranek
+50	prepychy1362_0050	R	8	1387	508	802	86		Oorotha Manželka Haus Zyrga Rathmana.
+50	prepychy1362_0050	R	9	1254	547	990	117		A anie, sobyseho Sy. Hag Brodcznum poslych Gen plassykarcec
+50	prepychy1362_0050	R	10	1264	607	951	92		a Dorzkha. Kmotrom. Ywzeny Pan Can Atel Plzzlyy. Po Hehtmau koho
+50	prepychy1362_0050	R	11	1284	653	563	94		Cou. Pan Gan Kucžen: Pan Waczl
+50	prepychy1362_0050	R	12	1883	681	311	83		n dbersßy Dowetha
+50	prepychy1362_0050	R	13	1249	706	1005	97		manzaka Gzyrzyka Paclimona Ma mebcžel ka Waczlam Pitnera
+50	prepychy1362_0050	R	14	1252	757	988	112		4. wbter. Pokrzkene dite Waczlaw: Srodiezuw psslyech. Pan Zau¬
+50	prepychy1362_0050	R	15	1272	802	976	88		Huczkaz Ryhomi: a Dorocza Krzikorze, Paz Pamull Plzychne
+50	prepychy1362_0050	R	16	1257	858	994	97		Pryma ot. Pan Mipolass Zardierzky z Krrussky. Linna Maržika
+50	prepychy1362_0050	R	17	1294	884	598	95		. Wazao Potucze gstmiyiho.
+50	prepychy1362_0050	R	18	1456	948	247	67		N. 1665.
+50	prepychy1362_0050	R	19	1287	965	953	141		9. Tebruazij. Pokržteno dile: Dorolhyata Zrodicznu Posslych
+50	prepychy1362_0050	R	20	1290	1051	922	113		Chobiass Chudeg kruhlurž a Maryana. Kmekrowe Vrozena
+50	prepychy1362_0050	R	21	1285	1089	854	107		Puri KaCherzyna Manželka Broteneha Pana Cana Plzyly popy¬
+50	prepychy1362_0050	R	22	1262	1133	955	98		Mydl marželka P. Waczlawa RyMera. Ainna muržaka P. Gzana
+50	prepychy1362_0050	R	23	1277	1181	923	140		Krzata. Gan Rytzer. Ka brozniczych Harmiase.
+50	prepychy1362_0050	R	24	2045	1314	82	73		47
+51	prepychy1362_0051	L	1	217	127	972	103		9. Marty. Pokržteno dite Dorollya Zrodiczuw wosslych
+51	prepychy1362_0051	L	2	214	195	907	88		Wakubnowak. a Katheržyna. Amotrome. Dowtha.
+51	prepychy1362_0051	L	3	217	247	891	81		manželka P. gara Kuczen Dowthaf Katterzyma Plzlyl
+51	prepychy1362_0051	L	4	207	307	989	85		Vwzeneho P. Heyttnar Matiel . Dorokha diera Yzyndržycha
+51	prepychy1362_0051	L	5	458	342	722	79		Waczlaw Bytner. Rudol Hanuchna.
+51	prepychy1362_0051	L	6	207	342	209	80		Neemásse
+51	prepychy1362_0051	L	7	197	382	944	79		S. Apritie Pokržkeno dito Gyrdyk. Zwediczuw Posslych.
+51	prepychy1362_0051	L	8	574	438	140	44		o Avřay
+51	prepychy1362_0051	L	9	202	441	978	83		Pan Waczlaw Pokucžet. Rawna. Kmotrowe: Prozeny Panzaw
+51	prepychy1362_0051	L	10	199	495	963	62		swei Plykyp. Pan Heytmau kehož Punstmj Pan zan Kucz era¬
+51	prepychy1362_0051	L	11	198	537	810	68		Pisarz dwho dne. Ainna manželka. Yana Sytnen.
+51	prepychy1362_0051	L	12	182	576	959	77		ze. Stprutir. Jokyeno dite. manalena. Zro Siczin posslych
+51	prepychy1362_0051	L	13	193	635	1004	76		Yau Cžyzek mlynarž. a Lodmilla. Gmepene Owtha Manžeke
+51	prepychy1362_0051	L	14	185	675	990	98		Mathepa Czažky. Kal Hežiyna Manželka Gzyrzyka Macha.
+51	prepychy1362_0051	L	15	378	724	402	60		Hausß Grorge Pachman.
+51	prepychy1362_0051	L	16	197	765	978	116		6. Msayj. Pokrtkeno gste. Yar. Zwticziw Pesslych Wse yel
+51	prepychy1362_0051	L	17	402	774	130	48		+
+51	prepychy1362_0051	L	18	202	844	984	68		A Obrotha. Kmotrow. Pan Yan Kedeczkey. Waczlaw Rytner slidek
+51	prepychy1362_0051	L	19	220	897	951	77		Hauß CZeergy Rachmar. P. Dorotha Marželka P. Zan Kucžery
+51	prepychy1362_0051	L	20	363	944	566	72		Anna Manielka Zara Brzala.
+51	prepychy1362_0051	L	21	190	964	964	98		7. gwnij. Po wrstene dnych blyzenczuw. zrodscziwo poslych Hannel
+51	prepychy1362_0051	L	22	208	1027	926	94		Leny Nb. aulžběla. Smutrowe Zanowy Man pozal. .
+51	prepychy1362_0051	L	23	238	1081	828	68		Zyrzk Michalek. Brokha Manželka Mathyasse Ražky.
+51	prepychy1362_0051	L	24	232	1113	969	77		Amutrowe. Tym Milla Pani dentha Marželka P. Zana Kuczoy
+51	prepychy1362_0051	L	25	245	1165	905	57		Rzyna Oczeta Pana Wacziawu schmy berskyho. Wacziay Bytmer
+51	prepychy1362_0051	L	26	716	1200	407	86		Rladek ypocženssy Mse:
+51	prepychy1362_0051	R	1	2048	114	156	75		Fol: 49.
+51	prepychy1362_0051	R	2	1300	129	978	113		. Žanj. Poskržteno dike. Yzan. Zrolicžuw posslyel.
+51	prepychy1362_0051	R	3	1294	213	993	99		Gan Saudl: a Salomera. Kmutrowe. Pudolsf Haduch
+51	prepychy1362_0051	R	4	1306	267	918	100		Yan bytnec Wylym Wyrner Lolzko AManea
+51	prepychy1362_0051	R	5	2192	292	84	45		9e
+51	prepychy1362_0051	R	6	1315	338	962	105		P. Waczlawa ssmdbulyzo Dowtha dozea zynržyech
+51	prepychy1362_0051	R	7	1886	400	300	88		Gekmiasse.
+51	prepychy1362_0051	R	8	1308	402	911	137		9. Tbrie. Posryžteno Aile Frantisas: Zenr Wehun
+51	prepychy1362_0051	R	9	1296	487	946	103		wosslych. Gan Bykner. a Konna Kmatryne. Parcza
+51	prepychy1362_0051	R	10	1294	547	960	81		smicztra dwhodni kehož panfny. P Yan Brzak. V. Zzan¬
+51	prepychy1362_0051	R	11	1321	590	912	99		czkmrbecžka. P. Mandulena momupocze p ebe ssti.
+51	prepychy1362_0051	R	12	1318	659	958	95		Pen Mzana Czeneminssow Potoa dozera Paza Maczla¬
+51	prepychy1362_0051	R	13	1295	688	557	80		awel Heym schmy dbersbyho.
+51	prepychy1362_0051	R	14	1281	777	905	95		20. gbuie. Pokržteno Sily. Yan Zrodiczuw posslych
+51	prepychy1362_0051	R	15	1280	808	963	116		Martin Matalz a Magdalena. Kmotrome. Mathyask Zažka
+51	prepychy1362_0051	R	16	1285	863	991	116		Yan Zagyczek. P. Alžběka Manžella P. Waczlawu Cznymschem
+51	prepychy1362_0051	R	17	1622	912	232	76		bersbyho.
+51	prepychy1362_0051	R	18	1281	914	937	144		2a. gow. Pokrzeno dite. Kathorna Zadiczne pessych
+51	prepychy1362_0051	R	19	1286	984	900	122		Ssymon Wemer: a Magdilena. Amotowe. Dowtha
+51	prepychy1362_0051	R	20	1280	1043	966	122		Czytchorcžka Mandalena Rladkowa: wylym vytne
+51	prepychy1362_0051	R	21	1275	1087	928	147		A. x2r. Pokrssten. NS. Swa. Ztodicžite possy l tzan
+51	prepychy1362_0051	R	22	1958	1132	175	60		pod Parssi
+51	prepychy1362_0051	R	23	1276	1159	586	86		zanyez. a Mandalena. Kmetzowe. Pa
+51	prepychy1362_0051	R	24	1278	1192	948	107		n. P. Ažbela Marzelka P. Maczhena Zepyslim Wersky
+51	prepychy1362_0051	R	25	1288	1225	933	131		milla manz ea Gant Cyza, pat ghm Murea.
+52	prepychy1362_0052	L	1	223	117	930	113		28. xdzor. Pokržzken dito Frantissek. Zrodicžum
+52	prepychy1362_0052	L	2	220	200	849	90		posslych. Martin dernek. a Kakherzyna
+52	prepychy1362_0052	L	3	218	250	812	102		Sokrowe Pan Rudolf Haruchna.
+52	prepychy1362_0052	L	4	218	301	935	104		Hansßeorgy Rachmon Malžběta Manželka
+52	prepychy1362_0052	L	5	226	370	516	95		Samuely Zempelda.
+52	prepychy1362_0052	L	6	306	439	327	97		6 f. 1606.
+52	prepychy1362_0052	L	7	205	508	907	98		19. Mazty Pokržtene dile Rozesf. Zrodiczum Posslych.
+52	prepychy1362_0052	L	8	231	556	950	87		Matěg Pawlycžek. a Weronyka. Kmnotrowe Waczlaw
+52	prepychy1362_0052	L	9	178	613	966	93		Wytner Sladek. Yan Gzyrzy Rachmon. Anna Marzelka Yanu
+52	prepychy1362_0052	L	10	733	669	198	74		Gytnera.
+52	prepychy1362_0052	L	11	184	691	949	79		20. Marti. Pokržteno Site: Zyczyk. prodichuu posslzcl.
+52	prepychy1362_0052	L	12	191	749	934	63		Mikolass S stěhroz. Maryana. Kmotrowe. Yan Rzyžek.
+52	prepychy1362_0052	L	13	193	800	980	68		Wylyne Bytner podstarssy. Dorokha Marželka Yana Mystyho
+52	prepychy1362_0052	L	14	198	845	229	71		achmena
+52	prepychy1362_0052	L	15	184	863	939	91		Te Mattii. Pokržteno Dste Gyržyk, Brodiczw Posslych.
+52	prepychy1362_0052	L	16	219	937	975	89		zyržyk Klaus. a Alžběla, Kmokrowie. P: Waczlaw sehmydbersky
+52	prepychy1362_0052	L	17	198	985	953	62		Purtrabi Yan Wuttner. wylym Ryttner. P. Dorotha Manzelka
+52	prepychy1362_0052	L	18	189	1021	936	71		P. ozana Auczetysanna manželka Pana Waczlawa Potocžka.
+52	prepychy1362_0052	L	19	197	1054	963	64		29. saitij. Po stržteno dike. Anna p taury posslych.
+52	prepychy1362_0052	L	20	197	1113	949	43		Waczlar Meryunim: a Katharzyna Mnotrwe, N. Dorothiay
+52	prepychy1362_0052	L	21	202	1132	978	66		mzanzelka P. Manu Kuczera, Rožyna Dezera P. Waczlawa smyd bbyske ho
+52	prepychy1362_0052	L	22	199	1184	930	62		Anna manželda Yan Michala Heroze. P. Waczlaw Potucžek.
+52	prepychy1362_0052	L	23	305	1205	359	69		Jan Gar gelrrctth
+52	prepychy1362_0052	R	1	2048	97	148	56		Fol: 43.
+52	prepychy1362_0052	R	2	1279	113	987	123		6. Zbrze. Pokržiteno djte Prawtoz Kulohof. Zio dicžiny
+52	prepychy1362_0052	R	3	1276	213	960	75		posslych Melychar Menczlrostbezeyker. a Kakheržyna
+52	prepychy1362_0052	R	4	1272	262	959	86		Amokrowl. Pan Waczlaw Potucžek Obrocznj rzymrzych
+52	prepychy1362_0052	R	5	1279	315	967	103		sspalek. Dorokhu Macželka Jana Samueie Playsmena
+52	prepychy1362_0052	R	6	1271	406	979	93		27. rotie. Pokržteno Dike. Zyržyk. Zradicžny wsslycz zgrzyt
+52	prepychy1362_0052	R	7	1271	471	974	102		Mach. a Katheržyna. Knytrome: Pun Waczlaw Polucže
+52	prepychy1362_0052	R	8	1282	533	900	108		Pisuez Obroczu. Yan Gykeg milznari po Jame rkz¬
+52	prepychy1362_0052	R	9	1319	576	701	119		Rakheržyna Marželka Mazlamu Puczyczky.
+52	prepychy1362_0052	R	10	1272	636	984	138		Tehož Me. Potržkne dike. Ewa. Zw dicgzum possly h. Zakas
+52	prepychy1362_0052	R	11	1264	708	970	112		Hawranek a dowkhu Amokrome. Anna marželka Pana
+52	prepychy1362_0052	R	12	1260	758	947	130		Waczlawa Polucžka. Katheryna Marželka Metyeczžera
+52	prepychy1362_0052	R	13	1269	820	726	122		Menze Nen Baydl ozržensy.
+52	prepychy1362_0052	R	14	1416	898	264	75		N. 1862.
+52	prepychy1362_0052	R	15	1263	932	947	109		2. Febracry Pokržteno dite. Antony Gozep. prodicgny
+52	prepychy1362_0052	R	16	1266	974	954	101		posslych. P. Waczlaw Polucžek. aAma. Ametrem Wyrzeny Pan
+52	prepychy1362_0052	R	17	1279	1011	974	135		czn Plzilyr P. Zzezenau tehož pansnj. P. 32 Kucžera Nhodne Zerz¬
+52	prepychy1362_0052	R	18	1261	1075	545	64		Jan metryka Ssprzukarka.
+52	prepychy1362_0052	R	19	1261	1129	987	84		Lehao et. 16 tžiten Ne. Gyczyst. Prodwze y sholyk gela
+52	prepychy1362_0052	R	20	1260	1162	917	95		Dowega muotrome zan mla ssywancžek. Zzaw Petr. Et.
+52	prepychy1362_0052	R	21	1280	1193	902	135		M Slu momu Kermiesska. ppaczenity.
+53	prepychy1362_0053	L	1	249	85	941	122		20. Febmarij: Pokržtew dite. Waczlaw Zrodicziwey prsslych
+53	prepychy1362_0053	L	2	255	173	946	78		Paczlaw Streycžek. a Salomena. Amotrome Zaucyczy Rachmar¬
+53	prepychy1362_0053	L	3	240	219	902	80		yrzudržych spalek. Alžboka Manzelka Jana Bilyho mlymine.
+53	prepychy1362_0053	L	4	227	275	941	69		2. Martia Pokržteno dise. Dowtha Zmdiczuow posslych Pawel,
+53	prepychy1362_0053	L	5	223	331	951	64		Prochazka, a dorotha: Knikruwe: Ka theržmna Maržeka melychara
+53	prepychy1362_0053	L	6	217	382	838	57		Mencze. Werunyka, wdowa poneb: Zanym ssorznkawni.
+53	prepychy1362_0053	L	7	984	413	173	65		w5tr 1?
+53	prepychy1362_0053	L	8	249	423	603	51		Pan waczlaw ssmy dbersky Purknak z. w. h.
+53	prepychy1362_0053	L	9	200	467	974	72		30. Msaty. Posržtigo dstj, Charezya. Zrodiczuw posslych Waczlaw
+53	prepychy1362_0053	L	10	205	515	981	64		Ryttner zyrak Siadek. a Maryk. Kmotrowe Zohama Marželka
+53	prepychy1362_0053	L	11	213	563	985	81		Zyndržycha Zermjasse. Alzběka Manzelka zana swrssyho wanižka
+53	prepychy1362_0053	L	12	210	593	354	78		Gandrzieh sspulek.
+53	prepychy1362_0053	L	13	205	650	983	72		to Apuli. Postržkeno diko Franti seup. Zwdiczwr Posslych. aan
+53	prepychy1362_0053	L	14	207	718	977	70		Wynywrer, a Mandalena Kmotrowe Gan fflasska, Madess Zzažsfka.
+53	prepychy1362_0053	L	15	264	757	512	67		Aeta Marzelka Yay ssmenczaka.
+53	prepychy1362_0053	L	16	214	776	972	82		14. Aprilis. Pokryteno Tite. Dowotha. Zodicziem Posslych Waczlaw
+53	prepychy1362_0053	L	17	229	847	966	92		Michalek. k Alžběka. Amotrow. Alžběta Marzelka zanu Petra
+53	prepychy1362_0053	L	18	223	883	718	78		Bohuna Marželku. Zana Pantsbeha Nedaržk
+53	prepychy1362_0053	L	19	378	929	249	69		nay Bulez.
+53	prepychy1362_0053	L	20	200	933	950	107		2. Toitje. potržteno Aite. Alibeta. Zwodjczuw Posslyche Bza¬
+53	prepychy1362_0053	L	21	225	1011	978	71		Winarže a Marye. Knotrowe. Alzzěta Manželka Jakla Waczlawa
+53	prepychy1362_0053	L	22	220	1048	881	63		smyzberskeho. Alibita madzekku Zana Belyho mlynarze.
+53	prepychy1362_0053	L	23	290	1082	140	51		Matliya
+53	prepychy1362_0053	L	24	426	1086	158	67		Zažkaz.
+53	prepychy1362_0053	L	25	426	1098	401	82		Hrstene Sit. Madilz 6 Sta
+53	prepychy1362_0053	L	26	199	1103	172	80		2. F2i6
+53	prepychy1362_0053	L	27	908	1109	257	64		Nezun Hooss lyeh
+53	prepychy1362_0053	L	28	212	1155	963	71		Gzyrzyk Switil a Maryana. Mmytrome. Alžběta Marželsky Yana
+53	prepychy1362_0053	L	29	238	1200	932	72		bilyho. Alzběti maliželka Waczlana Pantych. Jamull Pytra.
+53	prepychy1362_0053	R	1	2120	54	100	66		
+53	prepychy1362_0053	R	2	2072	103	135	54		Fol: 44.
+53	prepychy1362_0053	R	3	1265	112	998	98		26. Zehoždne tpritis. Pokržteno dile. Dorotha Zediczun posslyg
+53	prepychy1362_0053	R	4	1282	183	922	71		maktia Makus, a mandalena. Kono Nome: Dorukha maržel ka¬
+53	prepychy1362_0053	R	5	1289	230	835	65		Matesa zažky. Dorohha naczelka zprzyka Holoty.
+53	prepychy1362_0053	R	6	1386	266	373	80		mikolass Zagyljek.
+53	prepychy1362_0053	R	7	1269	294	907	89		17. Marie. Pokržteno dite Zustyna. z wdiczino posslyzch
+53	prepychy1362_0053	R	8	1276	366	961	71		Pozyna Po zakubiczkowj zhor. Megitime nata: Kznotrowe. ALžběta
+53	prepychy1362_0053	R	9	1276	438	941	55		Maržilku Zana ssweyczura ze dmerupanskeho. Alžběka manzlka
+53	prepychy1362_0053	R	10	1279	474	948	69		Yana Gělyho Mlynarika Mateg Sogka Podstarssy zpimomaru.
+53	prepychy1362_0053	R	11	1257	550	892	90		2. Mare. Pokržteno Dite. Ban. Zrodiczuw posslych
+53	prepychy1362_0053	R	12	1270	598	937	74		Matěg Kneclyukla. a Twig: Amntryre Matey Fedek.
+53	prepychy1362_0053	R	13	1272	652	983	94		Gyrzyk wyswělil. Myd Pomanželka Waczlawa Bytmera¬
+53	prepychy1362_0053	R	14	1566	692	382	81		Ger Radkowa.
+53	prepychy1362_0053	R	15	1265	703	962	129		25. sstaij. Pokryžten ditk. Martin. Zye diezwor posslych Maytin
+53	prepychy1362_0053	R	16	1285	796	954	94		Dernat: a Kalherzyna. Kmotrome Gausß Ztoryme Rzeh man.
+53	prepychy1362_0053	R	17	1269	813	890	110		Puaotyzne Harulyra. Aoma Manželka Zar Sauie.
+53	prepychy1362_0053	R	18	1260	889	1003	132		30. Maze Pokrstow Sty. Yan Gyrzyl zw Siczno poslych
+53	prepychy1362_0053	R	19	1262	941	993	122		Yan Roch. a Anna: Smotnne. Waczlaw Holcež zDebrusk
+53	prepychy1362_0053	R	20	1267	980	993	127		Yan ssweyczar. Dorokla Manzelka Zana Gyrzyho Rach morla
+53	prepychy1362_0053	R	21	1282	1037	937	130		Tehož dne. Po krztew Tite. Lortnun Rucelp. Zrdi ziw
+53	prepychy1362_0053	R	22	1260	1098	982	125		dossleyh. Zan Bytnec. a Ama. Hmrtrowe Panczin Gomiess¬
+53	prepychy1362_0053	R	23	1260	1144	924	118		Yan Grzak Kuchmiste. Jane dowtha manielka Pana
+53	prepychy1362_0053	R	24	1312	1191	270	89		gata Mežež
+54	prepychy1362_0054	L	1	196	94	998	102		28. žuly. Pokržteno dite. Carel Anbony Zie dicžneu posslych
+54	prepychy1362_0054	L	2	201	167	994	91		Pan Zan Zereniass: a Mandalena. Kmutrome. Pa maczlau Pystnese
+54	prepychy1362_0054	L	3	196	226	948	97		a brystosf Paul z dobrussky. Alžběka Manželka Yana Beluho.
+54	prepychy1362_0054	L	4	957	272	186	69		mlynaska.
+54	prepychy1362_0054	L	5	200	275	930	113		2. Stuguhy. Pokržteno Dite: Waczlew. ze dicžem Posslyel
+54	prepychy1362_0054	L	6	200	348	971	82		Martin Nowuk Obytneg a Mandalena. Kmotrome zan běleg
+54	prepychy1362_0054	L	7	196	408	1003	66		m lynacz. Zan Saudl. martjn derne 1. Mandalem marželka Zakaka
+54	prepychy1362_0054	L	8	201	456	994	79		Gozeffa Cyhlaste Alžbitu mun zeku Pneb Zanomissne zadim.
+54	prepychy1362_0054	L	9	183	525	995	81		24. Aupusti. Po kržtiw dite: Waczlawy Zysiczem posslych Samuek
+54	prepychy1362_0054	L	10	205	564	981	111		Pytran a Lana Smdrome Zyndržych zewmnuss Mikolass tay¬
+54	prepychy1362_0054	L	11	189	620	817	69		Acžeke Rozyna wdowa Po Neb: Zarowj Smobodenj.
+54	prepychy1362_0054	L	12	168	669	1021	109		s Tehož dne potyten dite, Paczlat zwdižnu wosslychz Mj k lest
+54	prepychy1362_0054	L	13	201	730	910	77		maleg. a Marnana. Smatame Pat Wa Naw Potuczek.
+54	prepychy1362_0054	L	14	195	781	1010	87		zan Brzak. za anicžek. Alžběka nauzelka Yan Helyho.
+54	prepychy1362_0054	L	15	439	824	714	80		Zehauna wdowu Po Neb. Martini mlasowi.
+54	prepychy1362_0054	L	16	195	849	1000	107		27. Augisti. Pskržteno dite. Kalhorzyra. Zra dezwor posslyel.
+54	prepychy1362_0054	L	17	187	932	1011	68		Ban owatoss. a Zohanna. Kmytnre, Pane Brotha Mauželky
+54	prepychy1362_0054	L	18	211	980	918	78		P zana Kuczeny Anna munielka zana Pantle Pan
+54	prepychy1362_0054	L	19	261	1017	431	88		Waczlaw chnydbersky.
+54	prepychy1362_0054	L	20	211	1042	976	91		Telycž dne: Potrzteno Tite. Karel Rudalss, Zrodicziw poslah.
+54	prepychy1362_0054	L	21	211	1107	969	56		zan mladssy Wancžes. A Dorotha. Amotrowe. Zan zyczy Paulenak
+54	prepychy1362_0054	L	22	208	1142	960	70		urozeny Pan Jan Harel Przilycr Pin Heytmna. Pan Waczlam Bchny leest
+54	prepychy1362_0054	L	23	238	1182	963	82		my e Manželku Waczlana Pitneca. lemnu manselka ozenosagka
+54	prepychy1362_0054	R	1	2126	81	118	50		Llsa
+54	prepychy1362_0054	R	2	2062	109	153	68		Fol: 45.
+54	prepychy1362_0054	R	3	1257	116	985	110		t. 167. Pokržsten dike Waczlaw Zradicziem Pesslych. Chzobiass zuden
+54	prepychy1362_0054	R	4	1280	189	985	73		a Matryana Snokrow. Pan Waczlaw Potucžek Yak Grzak Ruchmiste.
+54	prepychy1362_0054	R	5	1274	226	653	80		Pan Doweha Manželka P. Zana Auczery
+54	prepychy1362_0054	R	6	1259	264	978	98		wo Sbuc. Pokržleno dile Frawtissek. Zratczuw wasstych
+54	prepychy1362_0054	R	7	1279	329	936	80		Gzyrzyk Crubess a Awia. Ametrone. Pan Zan Kucera.
+54	prepychy1362_0054	R	8	1280	386	839	89		Pan Waczlaw Sgnatu ffazbersky. P. Waczlaw Wyknee.
+54	prepychy1362_0054	R	9	1279	428	980	108		P. Mandalena marzelka P. Zaku zenemiasse. P. laza Mazlam
+54	prepychy1362_0054	R	10	1276	479	459	80		P Waczlawa Pokucžka.
+54	prepychy1362_0054	R	11	1264	535	943	116		1f. gbur. Pokržken dite. Doweha. Zr dicguu posslych.
+54	prepychy1362_0054	R	12	1261	601	931	106		Gzyržzyt Klaup. a Alžběla Amotrowe Urozena Panž
+54	prepychy1362_0054	R	13	1267	651	987	99		Za Cheržma Manželka Vozeneho Pana Gura Gynatia Plylliy
+54	prepychy1362_0054	R	14	1279	704	956	102		anra leztmina. Panidowtha Marželka P. Yana Kuczen.
+54	prepychy1362_0054	R	15	1271	745	977	121		mych Manržehka Waczlawa Bytera . Waclaw ssmy dber¬
+54	prepychy1362_0054	R	16	1260	792	515	112		bez, Tudaff Hamielyra.
+54	prepychy1362_0054	R	17	1428	876	248	66		N. 663.
+54	prepychy1362_0054	R	18	1259	889	967	137		11. Januaij. Pokrityno dite. Mateg: Zerdužum posslych
+54	prepychy1362_0054	R	19	1256	957	948	101		Yan michalek a Mandelyna. Amitwne, Rudelf Hamulna.
+54	prepychy1362_0054	R	20	1252	1006	917	94		Jun yczy Rachwon: Wgalaw Rybner. Dorothi manzelku
+54	prepychy1362_0054	R	21	1239	1042	944	100		mategze zužka. Katheržyma Manželka Zrzyka macha
+54	prepychy1362_0054	R	22	1260	1095	966	117		ge samnauži Pokristeno dte. zan. zwdicwr posslych zyrzyk
+54	prepychy1362_0054	R	23	1257	1150	916	101		Mtoss. a Kabheriyna. Mutrowe, Zan Rytner, Mateg
+54	prepychy1362_0054	R	24	1275	1178	793	98		Sogka podstarssy. Pfrantissek Halybau Sladkomsky.
+54	prepychy1362_0054	R	25	1266	1236	982	99		A ete Marzel gena bleze Wne maniekazaw Wrzake
+55	prepychy1362_0055	L	1	220	113	973	99		Skem 14. Januarij Pokržteno dile: Merine Stabnin.
+55	prepychy1362_0055	L	2	229	188	965	82		Srodecžuw posslych. Pan Zan Kucžera Zuchodnj, a dorotha
+55	prepychy1362_0055	L	3	208	247	982	103		Srotwwe. P. Samuel ffleyssenon. P. Mikolass zaromiržsky
+55	prepychy1362_0055	L	4	197	298	896	97		Zobrussky, Aana Manzelka P. Waczlawa Potuczka.
+55	prepychy1362_0055	L	5	202	347	935	88		2. Tebmunj. Pokržtiem dile: Man Wa. Zrodicžiwr
+55	prepychy1362_0055	L	6	227	422	870	74		posslych zakub Kleychansstrin Zahradnik. a mandalena.
+55	prepychy1362_0055	L	7	214	459	987	88		Amo krome. Johanna Marželka Gyndržycha zgzemasse. Kakhenyra
+55	prepychy1362_0055	L	8	214	517	727	54		Manželka Plienasse Potucžka. Yan sflasska.
+55	prepychy1362_0055	L	9	214	547	965	95		2. Martii Potržkene dite. za Waczlwy, z radiczuw pysslych zakub
+55	prepychy1362_0055	L	10	223	618	879	62		Nowak. a Kasleržyna Amotrowe. Waczlaw Byttnerbiaden
+55	prepychy1362_0055	L	11	239	656	761	79		Yan bileg. Dorotha Sczera zyndržycha czenyniasse.
+55	prepychy1362_0055	L	12	214	676	977	97		12. Marty. pokežt dw dito: Dorotha. zw diczwy posshych Aukass
+55	prepychy1362_0055	L	13	223	745	970	69		hawninek a Dorokha. Konotrme. Aana Manželka P. Waczlawa
+55	prepychy1362_0055	L	14	235	796	932	92		pokuczka. Katheržyna wdona po Neb: melycharonj mraczlowj
+55	prepychy1362_0055	L	15	339	844	206	72		van Saydl.
+55	prepychy1362_0055	L	16	234	855	864	102		25. Mattyj, Po krzteno dite. Fraciseuc. Zedizwy wosslych.
+55	prepychy1362_0055	L	17	249	914	898	84		Gzyrzyk Lychly a Kakhatyna Ametreme. Pan Yaa Kuczera¬
+55	prepychy1362_0055	L	18	243	960	953	92		Rudolsf Haraelna. Ahna Manželka P. Waczlawa Potucžkaw
+55	prepychy1362_0055	L	19	227	1002	978	76		2te say. Poseržtenu NNe. Waczlaw. zw Siezum pysslych. Prozem
+55	prepychy1362_0055	L	20	242	1071	957	53		Pan Karel Plyllyery Pan Czenomunkehowausti a P nalhoz zna¬
+55	prepychy1362_0055	L	21	230	1092	960	94		Kmotrowe Paza Zamuel fflyyssnie Prymatow Po Cyndrzych
+55	prepychy1362_0055	L	22	284	1145	838	69		rztremass. P. Werrnžka wdomap. Neb P. Zzanom
+55	prepychy1362_0055	L	23	834	1175	272	75		přikawmm.
+55	prepychy1362_0055	R	1	2098	81	131	55		Fol: 50.
+55	prepychy1362_0055	R	2	1301	98	960	95		Aputie, Pokržteno Ate. Dorotha Zrodiczaw wesslych Knytros¬
+55	prepychy1362_0055	R	3	1450	172	800	81		Poydmilla : Amotrowe. Kehnima maužella Gyzyku
+55	prepychy1362_0055	R	4	1289	177	124	46		warty
+55	prepychy1362_0055	R	5	1307	209	949	85		Mecha obra. Lydmilla Manžella Yana Cžyžla Dowtha naržehla
+55	prepychy1362_0055	R	6	1289	210	122	54		Gor
+55	prepychy1362_0055	R	7	1308	255	953	87		Marzsa gažky Matey dědere wylym Vytner Sladkor tey.
+55	prepychy1362_0055	R	8	1299	326	941	70		z0. Mayj. Pokrzleno Tike, Antonin Zgnatjus. Zrodiczuw
+55	prepychy1362_0055	R	9	1313	372	926	77		posslych. Yan Grzak. a Anna Nachnieste. Amokrowe.
+55	prepychy1362_0055	R	10	1316	425	921	87		Gyrzyk Latost. Wan Cžyžek mlynaž Anna Marielka
+55	prepychy1362_0055	R	11	1681	469	455	84		Yana Wyrnera, opsuczenssti.
+55	prepychy1362_0055	R	12	1299	509	913	101		17. Jaij Pokržten diki, Waczlam Pawel. Zrodiežwi posslyzch
+55	prepychy1362_0055	R	13	1320	580	923	69		Kakhzerryna Berzaminka. Mmiotrowe Prn rudolsf Hamuna.
+55	prepychy1362_0055	R	14	1320	631	891	53		Pan Jan Kutera, Pan Gan Cženrkacžka. P. Lona manželka
+55	prepychy1362_0055	R	15	1312	677	978	69		Powaczlawa Potazka. Rozma dczera Pana Waczlawa Schna dbarskyho.
+55	prepychy1362_0055	R	16	1292	711	1001	114		26. gity. Potržteno dite. Dorotha. Zer dicžuw Posslych, Ten Sek
+55	prepychy1362_0055	R	17	1294	778	991	91		a Tydmilla Amotrowe. Dorotha Manželka Cal Zyrzycze Rachmona.
+55	prepychy1362_0055	R	18	1300	842	955	78		Kakheržyna mauželka Gyržyska Antosse. Mathyast Gažka.
+55	prepychy1362_0055	R	19	1330	880	874	92		btc 1625. Pokržteno sile Ffantissek Wachlaw.
+55	prepychy1362_0055	R	20	1308	945	978	88		zro iczuu posskych. Pry kych Darzik Obyztney a Rakhezy
+55	prepychy1362_0055	R	21	1318	979	823	84		Kmakroma Yan sflasska. Rudel fur Hanuchna.
+55	prepychy1362_0055	R	22	1374	1025	706	115		cohaenzo awela zidczyso seroask
+55	prepychy1362_0055	R	23	2120	1264	89	67		54.
+56	prepychy1362_0056	L	1	213	115	933	96		26. Pozie. Pokržteno dike. Waczlan Prantissek.
+56	prepychy1362_0056	L	2	211	197	976	82		Zrodicziw posslych. Frantissek sseulek. a Annardim Man¬
+56	prepychy1362_0056	L	3	199	249	913	87		Waczlaw Rybner Sladek. zan sslasska Hansß Czeowu
+56	prepychy1362_0056	L	4	208	309	960	92		Rachnan. Dorolha Marželka P. Gzyryka Markonskeho.
+56	prepychy1362_0056	L	5	245	353	883	86		Po Alžbeta Manželka P. Waczlawa ssmydberskyho.
+56	prepychy1362_0056	L	6	184	414	993	95		f. Obrjc: Pokržteno ditě. Moryae Salowena: Zwdjžaw, w sslych
+56	prepychy1362_0056	L	7	208	476	938	78		Gyržyk Megman a dorotla. Anotrowe. Pani Salomena pozustala
+56	prepychy1362_0056	L	8	199	516	997	86		Lonebo: Yyržykow Paczeczkom. Drotla Czyrcharžka, Pozyna Kzera¬
+56	prepychy1362_0056	L	9	208	576	987	57		Pana Wazlawa Schmkeskeho. Zan ztwrteczka Wylym Zytner
+56	prepychy1362_0056	L	10	969	598	157	68		1 farssy
+56	prepychy1362_0056	L	11	193	609	972	98		1. 90t. Postozteno dite Azlta. zw Sezum posslych Zan
+56	prepychy1362_0056	L	12	208	670	942	71		awzman. Aalzkota. A mutrome P. Dototha niczlyka
+56	prepychy1362_0056	L	13	214	712	937	81		Sortha manželku Matesta zazky Gak zAkemcy.
+56	prepychy1362_0056	L	14	954	746	109	44		Imla
+56	prepychy1362_0056	L	15	193	758	983	75		S. rbuie. Pokržteno Lite Ewa Marye. Hrodiczur passlych
+56	prepychy1362_0056	L	16	211	807	992	88		Ryržyk Schwiyd. a Madalena. Kmotrome. Moryl Maržzeka
+56	prepychy1362_0056	L	17	202	863	966	100		Waczlawa Ryknera Loma Marzilka Gara Nytnen.
+56	prepychy1362_0056	L	18	192	920	468	102		Han Georgi Rachnea.
+56	prepychy1362_0056	L	19	205	941	947	115		2. Rbzie. Pokržteno dite. Yan. Zrodiczuw posslych
+56	prepychy1362_0056	L	20	217	1022	987	102		Mikylas Skreyczek a Kalheržina. Kmotrome: Yan Wanižek.
+56	prepychy1362_0056	L	21	208	1083	992	77		Radolfus Hamulna. Dorokha dczera poNeb: Zyndwychom
+56	prepychy1362_0056	L	22	766	1117	280	87		Genemiassenj.
+56	prepychy1362_0056	R	1	2059	91	166	70		Fol: 51.
+56	prepychy1362_0056	R	2	1316	119	272	109		Ao. 1607.
+56	prepychy1362_0056	R	3	1294	200	986	89		24. Januarij Pokržleno dike. Waczlau Srodiczum possly
+56	prepychy1362_0056	R	4	1313	258	972	72		mikolass maley. A Maryana Kmotrwome P. Waczlem Pokužet
+56	prepychy1362_0056	R	5	1294	327	988	69		zan Waucžek: Gyržyk Miechalek: Anna Munželka Jana Bržata
+56	prepychy1362_0056	R	6	1357	365	741	77		Dozoffa dczema Masehe Sedka
+56	prepychy1362_0056	R	7	1274	387	993	118		20. Matty. Pokržteno dile. Nadolff, Smdycžner gssych.
+56	prepychy1362_0056	R	8	1286	471	966	70		Zakub Nowak. a Katherzynaa Kmotreme Rudolf Hauulng
+56	prepychy1362_0056	R	9	1288	518	996	89		Waczlaw Pytne. Dototha dozera ydczyeha abygsse
+56	prepychy1362_0056	R	10	1303	592	981	74		12. g. pritis. Pokžteno dik. Adam. Zratinee po sslyche A dau Pinika.
+56	prepychy1362_0056	R	11	1310	637	927	70		a Nakheržyna Smyknho Smelwme: Welym Rztne podstarssy.
+56	prepychy1362_0056	R	12	1305	680	922	82		Gyndrzych ssassarz zez Grozeneho dwru Dorotha Marzelka.
+56	prepychy1362_0056	R	13	1469	721	643	91		Rzenpkyryku k Relnat oprieassi.
+56	prepychy1362_0056	R	14	1296	763	986	105		14. Mati Pokrzteno te. Ratkerž puco zw drczowesslych
+56	prepychy1362_0056	R	15	1248	819	1042	110		Pzyrzyk Autoss. a Katheržyna. Smotwne. Anna Marzelka
+56	prepychy1362_0056	R	16	1275	880	971	89		P. Waczlawa Polucžka. Natherzyta Marželka Waczlawa
+56	prepychy1362_0056	R	17	1262	928	667	91		Neczycžky. P. Rudalf Hamalna.
+56	prepychy1362_0056	R	18	1300	991	927	89		22. ssayj. Pokzstew Ate. Loma prane crowcziew wo ssyc
+56	prepychy1362_0056	R	19	1312	1041	950	84		zHobiass Cudey a Maryana Amotwie P. Dowtcza mantelku
+56	prepychy1362_0056	R	20	1304	1069	933	104		Przima Kuczery. Aunna mawielka P. Na zlawu potužka Mydl¬
+56	prepychy1362_0056	R	21	1298	1115	888	110		Marželku Waczlawi Prkulra. P. Waczlaw Schmydberskey.
+56	prepychy1362_0056	R	22	1405	1160	382	79		Pruolf Hanuehra
+57	prepychy1362_0057	L	1	199	114	970	122		13. sulij. Po kržteno dite. Alyna lzdwilla. Zrodicžiw,
+57	prepychy1362_0057	L	2	204	200	967	89		posslych. Zyrzyk Habažekwirarž Wwiwiczepawsky, a Luamaczy
+57	prepychy1362_0057	L	3	188	259	985	88		Kmotrowe. twa Cczera matesua zažky. Marzena marzelka
+57	prepychy1362_0057	L	4	178	311	982	94		Yyndrycha Szastarže z Germeneho dwora. Matieg dědek.
+57	prepychy1362_0057	L	5	881	364	88	41		34
+57	prepychy1362_0057	L	6	166	366	1010	87		2. Jutija Powržteno Dite: Krytoss. Zrodiczm posslych Rryhosf
+57	prepychy1362_0057	L	7	190	441	963	52		m gyster aAnia Wnlotnne Manwine Czek Radolsf.
+57	prepychy1362_0057	L	8	194	470	930	85		Huwuehna o Rukherzyna manzelka Grrzyka Latosse
+57	prepychy1362_0057	L	9	165	528	1013	87		¶ Ziskřt. Pokoten Ake, Wetuu. Zwdicžim wssljrh Naglam
+57	prepychy1362_0057	L	10	181	596	983	76		Slrascžek a dosobhae Kmotcawe. P. Doraksi Marzelka Paczugu
+57	prepychy1362_0057	L	11	184	624	952	89		KuCzeny. PaniLil 166ta Manzelka Pana Wacžlawa Sesmy dburskyho.
+57	prepychy1362_0057	L	12	195	688	961	138		19. xbie. Pokerzkeno di tp. Yan Zw diezna wsslych
+57	prepychy1362_0057	L	13	240	691	382	71		Aan. Mee
+57	prepychy1362_0057	L	14	197	775	951	79		mikolasssske drey Gmiaki a Marzana Amotrene
+57	prepychy1362_0057	L	15	187	802	1005	131		Man cereminsstu wylym Rokter. Do rotha manželk
+57	prepychy1362_0057	L	16	188	886	537	94		Hauns Gairgn Wachmeta.
+57	prepychy1362_0057	L	17	199	913	975	125		Tirbise. Pokrztenadile. Ldam, Zrodienr postlych
+57	prepychy1362_0057	L	18	208	991	985	84		Waczlaw Heyslur. a Kakheržyna. Kmotrome CzansßCzedyh
+57	prepychy1362_0057	L	19	204	1051	988	95		kachman. Rudolsst Hanechna Alžběta Manzelka Damuene
+57	prepychy1362_0057	L	20	826	1099	363	101		Tem fuldka Pehne.
+57	prepychy1362_0057	R	1	2024	88	163	73		Fot: 52.
+57	prepychy1362_0057	R	2	1451	93	267	103		A. 1600.
+57	prepychy1362_0057	R	3	1285	178	916	92		2. Jamaryj Pokržkeno dieo Yan Zrodiezien Posslych
+57	prepychy1362_0057	R	4	1285	233	931	101		Kystosf Harkman Kydmilla Smobwne Pan GZyržy¬
+57	prepychy1362_0057	R	5	1298	285	869	89		Antoss. Waczlatzyržyk Waczeke Wylym Bykner.
+57	prepychy1362_0057	R	6	1406	330	852	114		Wrelha manzelka Malessa Gatky. Dowkha Dczera
+57	prepychy1362_0057	R	7	1493	393	336	88		matěge di ge.
+57	prepychy1362_0057	R	8	1277	418	916	116		2. Jebruanž Potržtene dibě. Gyrcžyo Zndicžiy prsslych.
+57	prepychy1362_0057	R	9	1273	501	925	90		Wat Maleg. a Kalheržyna. Ametwme Gyrzyk Antoss Obr.
+57	prepychy1362_0057	R	10	1287	551	910	89		Rudass Hanulna. Salomena Manželka P. Canu ffkassky
+57	prepychy1362_0057	R	11	1296	614	909	83		10. Maiky. Po kržteno Site Mikolasß. Zwdozuw Posslych
+57	prepychy1362_0057	R	12	1287	655	932	97		Ran ržyzek a Rydmilla. Amotwne. Haus Georgy Pach man.
+57	prepychy1362_0057	R	13	1293	706	945	83		Matyase Zazka Katherzina Manželka Zyrzyku katosse.
+57	prepychy1362_0057	R	14	1246	748	1033	121		11. Marty Polžiteno de Gyykerzo wss. Mdsozwo posslych
+57	prepychy1362_0057	R	15	1282	819	916	92		Man Wanecžek a dowlha: Kmelrone Pudelh Hanuchna
+57	prepychy1362_0057	R	16	1312	869	912	89		Pan czau Kucženi. P. Waczlaw Selyny bieskye Alžilieta
+57	prepychy1362_0057	R	17	1296	920	843	63		Marzeka Gata Brtnem. Sarotha Rynharžka.
+57	prepychy1362_0057	R	18	1278	956	965	98		ki Spritjie. Pokrzkeno dale. PoSyna. zwssczuw sesslych
+57	prepychy1362_0057	R	19	1290	1006	930	93		rzyrzy k Waczek. a Rohazna Kmotrome. Pozyta dczera
+57	prepychy1362_0057	R	20	1289	1050	965	94		P. Waczlawa Sehmy Zberskyho. Dowtha manželka Hanshzeorgy
+57	prepychy1362_0057	R	21	1281	1090	998	116		Wachmana. Cohunna pona Czerencusska: wylym Ryteno
+57	prepychy1362_0057	R	22	1353	1129	381	100		Pan Man fslassta
+57	prepychy1362_0057	R	23	2079	1281	99	75		54
+58	prepychy1362_0058	L	1	198	162	985	113		70. ssayj Pokržtene dito: Wylym zwdicžien wosslych
+58	prepychy1362_0058	L	2	218	239	978	91		Yau Sratocna zohanna. Anokwyer Pawozto Muožena,
+58	prepychy1362_0058	L	3	232	285	962	98		Waczkau schnetbersky. Anna Marzelka P. waczlywa
+58	prepychy1362_0058	L	4	152	347	420	124		Wrupu era 22 Ma.
+58	prepychy1362_0058	L	5	231	361	170	61		Pokucžky
+58	prepychy1362_0058	L	6	452	371	68	38		
+58	prepychy1362_0058	L	7	186	410	996	104		9 Juny Pokteny Syn Antomin Wika Gižba, a Manželky
+58	prepychy1362_0058	L	8	268	451	897	83		darotz Zopocžna, Kmyte P. Jan Kuchera Rydl¬
+58	prepychy1362_0058	L	9	276	505	908	93		Gan Winchez Kmotra Salomena Man Pana Bana
+58	prepychy1362_0058	L	10	962	549	154	61		..7
+58	prepychy1362_0058	L	11	269	567	261	71		Polosnyko
+58	prepychy1362_0058	L	12	261	593	913	110		Pobržteny Syn Yan Lalasse Dawranku a Marzel
+58	prepychy1362_0058	L	13	263	651	887	101		dorty S. Pan Waczlaw Potucžek, Ty Kmobr P.
+58	prepychy1362_0058	L	14	263	701	887	72		Rudolj nanuchna, zti Giržik Lzebey, Kmetra
+58	prepychy1362_0058	L	15	278	745	882	86		Pany Bohanna Geremiassowa, 2ka R. Magia
+58	prepychy1362_0058	L	16	276	780	887	85		Lena M. P. Jana: Ktrraecžky P. wesforagilra
+58	prepychy1362_0058	L	17	256	822	904	88		Polyteny Syn Jan Giržik, Otcze Gržika Brubsse, a Mat¬
+58	prepychy1362_0058	L	18	276	882	838	67		ky Anny Kmotrowe. P. Jan Jynatius Rucžera, Pano
+58	prepychy1362_0058	L	19	265	920	893	63		Waczlaw Ssmydbersky, P. Wawlaw Byttner, Amotry, Pani
+58	prepychy1362_0058	L	20	271	952	861	62		Anna Mank P. Waulawa Potuyžk Pisarže obwczwiho
+58	prepychy1362_0058	L	21	252	1004	886	53		Lydmilla Manželka L: Kidra Mynarže Panskyka,
+58	prepychy1362_0058	L	22	160	1043	1015	89		N9. 22. mag Pohyteno gest dite zmenem alzbita 10 tne
+58	prepychy1362_0058	L	23	198	1101	984	81		Wauslawa WPanczyze Mariy Satomeny Kwetra levau Pani
+58	prepychy1362_0058	L	24	196	1130	968	79		alžbada Neirsiem, Obersky Dorotu Rapmawna alibeka
+58	prepychy1362_0058	L	25	187	1172	986	109		Cemfaldeme P. Richest Janiucsnat P. Jan Marujch.
+58	prepychy1362_0058	R	1	2030	86	154	82		Fol: 53.
+58	prepychy1362_0058	R	2	1247	148	975	112		24 Polržteny Syn Yan Pawla Prochazky, a Manželky Kate¬
+58	prepychy1362_0058	R	3	1324	226	893	66		ržiny, Kmotr P. Waczslaw Sswadkesky 2 Kmote P.
+58	prepychy1362_0058	R	4	1316	265	935	68		Radolf Wanuchna, 3, Kmotr P. Giržik Mach, Kmetra
+58	prepychy1362_0058	R	5	1319	322	878	69		P. Runczka M. P. Waczlawa Potucžka 2a Pani
+58	prepychy1362_0058	R	6	1324	362	911	86		lydmitla Bittnerowa, wssyezkni zmésta Oppočžna
+58	prepychy1362_0058	R	7	1266	405	935	84		Jstem Polžteny Syn Yan Gindržich Pana Yana Bržaka, a
+58	prepychy1362_0058	R	8	1316	456	856	59		Mat. Anny Alsběty s: tatiž P. Kuchmistra;: Kmotr Pan
+58	prepychy1362_0058	R	9	1310	496	870	70		Gziczi Mach, P. Wan Gižek Kmotra Pani Werunzka
+58	prepychy1362_0058	R	10	1321	525	680	82		Sspryngbarowa, wssyeskni smesta oppočna
+58	prepychy1362_0058	R	11	1242	586	950	106		1Jaty Pokržtena Hera Alobita Anna Marge, Otecz Pan
+58	prepychy1362_0058	R	12	1324	665	869	71		Jan Bittner, Matka Anna, Kmotra P. Dowta Kučže¬
+58	prepychy1362_0058	R	13	1318	702	888	68		towa, P. Magdalena Geremiassowa, P. Rozynka Hera¬
+58	prepychy1362_0058	R	14	1309	750	888	71		P. Wacolawa Ssmidberskyho, Kmotr P. Jan Brzak, Kmotz
+58	prepychy1362_0058	R	15	1310	774	574	86		P. Jan Htwetecžeka Rozfforagter.
+58	prepychy1362_0058	R	16	1244	809	964	115		30 Pokžtena Hera Anna Marze. Otcze Ssymona Zednika
+58	prepychy1362_0058	R	17	1305	872	874	108		a M. Magdaleny, Kmotra P. Dorota Gircharžka 22a
+58	prepychy1362_0058	R	18	1295	908	907	108		K Klateržina Mackowa, Zti K. Lydmilla Littneroma
+58	prepychy1362_0058	R	19	1290	957	935	121		Kmotr P. Rudolf Zanuchna 2 2y K P. Mylym Bystner
+58	prepychy1362_0058	R	20	1293	1004	573	82		wssyczknj změsta Oppocžna
+58	prepychy1362_0058	R	21	2115	1271	82	87		55
+59	prepychy1362_0059	L	1	197	116	999	99		23 Kugusti Polržkeny Gery 2, gedne Gměno Auna.
+59	prepychy1362_0059	L	2	268	192	924	72		a druhe dorota P. Lukasße Batrapy, a M. Anny Kmo
+59	prepychy1362_0059	L	3	878	253	299	72		1Zza Kmotra P.
+59	prepychy1362_0059	L	4	265	254	437	71		tra Magdalena Magi M.
+59	prepychy1362_0059	L	5	262	286	842	66		Dorota Manj P. Yana Manecžka, Kmotu Po Zan¬
+59	prepychy1362_0059	L	6	563	335	177	40		katenyka
+59	prepychy1362_0059	L	7	296	340	807	79		Dmotra Mageelena M. P. G
+59	prepychy1362_0059	L	8	296	345	183	49		H
+59	prepychy1362_0059	L	9	849	354	328	55		Giržika Macka Zka¬
+59	prepychy1362_0059	L	10	253	393	939	85		Smotra P. Rozynka P. Waczklawa Ssmioberskyho Kmoti
+59	prepychy1362_0059	L	11	268	439	300	79		P. Mylym Sochor
+59	prepychy1362_0059	L	12	169	451	1028	107		15. Octobri Pokytien gest Synacžel Henncur Fudenar Zotu
+59	prepychy1362_0059	L	13	219	526	950	103		P. Waczslawa Pokucžka Tenczas Pisarze Obroczniho z matky
+59	prepychy1362_0059	L	14	436	564	748	67		motrowe geho prozeny P. Jan Kare Zgnacin
+59	prepychy1362_0059	L	15	223	607	167	40		annyi.
+59	prepychy1362_0059	L	16	219	612	976	81		Ssilipyi toho czasu zryzeny segtmar Panstwj Opsoczen
+59	prepychy1362_0059	L	17	215	647	965	99		Druhy P. Jan Nczera Duchodni tehož Panstnj Motra
+59	prepychy1362_0059	L	18	220	699	962	79		P anna Cyttnerowa wssychni oppoczenssi. Baptisma
+59	prepychy1362_0059	L	19	213	729	991	113		Er executot L. N Fndenar Spalek ordini Assere weligichy
+59	prepychy1362_0059	L	20	772	781	93	54		d:0.
+59	prepychy1362_0059	L	21	544	793	227	74		Nove mber
+59	prepychy1362_0059	L	22	188	822	1005	102		9: novembrie Pokžtiena gest dczerusska gmenem alzkieta zotrze
+59	prepychy1362_0059	L	23	240	897	950	58		Ktrantisska Walka Zmatky Anny. Anatrowe Pani Dorota
+59	prepychy1362_0059	L	24	220	919	971	75		Kuczerka Levaus, P. Salomena Klasskoma, P. Dorota rirchacka
+59	prepychy1362_0059	L	25	226	968	966	89		P. Waczslaw leopold Aein Schmidbersky Puryrabi tohoczasu, P. Wa¬
+59	prepychy1362_0059	L	26	229	1008	968	66		gslaw Bikner Panskey Nadel toho gasu wssychni zoppogia
+59	prepychy1362_0059	L	27	635	1050	84	35		O.f.d
+59	prepychy1362_0059	L	28	173	1057	1035	86		Jehož dne polytieno gest ditie gmenem Nadenyna Hotcza Gryka podskel
+59	prepychy1362_0059	L	29	217	1104	984	67		niho zmatky anny Amotrowe Panna Lozyna Pana Purgratiz
+59	prepychy1362_0059	L	30	210	1141	978	58		dczera Krane Nruha Pani Dorota Zircarzka Pani Dorota Wa¬
+59	prepychy1362_0059	L	31	205	1175	992	48		nikowa, Smotrowe P. Rudock Hamusna Pisar Kangekaž
+59	prepychy1362_0059	L	32	211	1213	986	59		Pan Yan Adeykez dohozasu Polesseg zeppogna Wssehn
+59	prepychy1362_0059	L	33	585	1253	192	63		6. Kroth a.
+59	prepychy1362_0059	R	1	1563	82	187	67		Seamber
+59	prepychy1362_0059	R	2	2013	86	150	80		Fot: 54.
+59	prepychy1362_0059	R	3	1257	134	960	73		20. Secemby: Pokytieno gest ditia zmenem Wayslaw
+59	prepychy1362_0059	R	4	1269	201	957	61		gotcze Waczlawa ssyndelarže Smatky Twy; Amoti
+59	prepychy1362_0059	R	5	1273	240	958	76		Pan Waczslaw Aopold kei Symi obersky kohozasu Pan
+59	prepychy1362_0059	R	6	1287	280	912	52		grabi lerane, druhh P. Wayslaw Wyttner Radek
+59	prepychy1362_0059	R	7	1273	330	954	54		Wmohra Satomena Polesna gynak ledeyka. G. C: x.
+59	prepychy1362_0059	R	8	1259	345	983	102		27. Decemby Pohyte no gest ditie gmenem Jan 3 otcze Jana
+59	prepychy1362_0059	R	9	1262	405	968	83		Symule, z matky maceny Kmotr Pan Dau Psuli ppi toho
+59	prepychy1362_0059	R	10	1278	439	973	84		cza su legt mau Panzstni tohoto levane Pan Wayslaw Nein
+59	prepychy1362_0059	R	11	1271	482	978	89		Schnidbersky Purrabi, Pan Waczlaw Poluczek Obryri¬
+59	prepychy1362_0059	R	12	1255	523	1000	123		1orota Wamieukowa, lydmila Czyzkowa Panstu mlzrtytu
+59	prepychy1362_0059	R	13	2017	576	125	95		Zo tye
+59	prepychy1362_0059	R	14	1255	581	659	93		Tehoždne Pohžtieno gest ditie gmenem
+59	prepychy1362_0059	R	15	1365	634	134	83		matky
+59	prepychy1362_0059	R	16	1639	639	226	60		Awotrowe
+59	prepychy1362_0059	R	17	2043	668	129	65		Marten
+59	prepychy1362_0059	R	18	1858	710	386	92		6.x. d 30 machmiy
+59	prepychy1362_0059	R	19	1522	763	213	95		Ao. 1689
+59	prepychy1362_0059	R	20	1257	807	997	95		Jantařj Pokytano gest ditie gmenem Krystzy au Johye Paw¬
+59	prepychy1362_0059	R	21	1263	880	969	67		la Seidra, z matky Barbory, Smolu Kistian Schussler
+59	prepychy1362_0059	R	22	1251	927	990	73		lazebnik dobrusky, P. Wayslaw Polucžzek wobroczni, tonz girh
+59	prepychy1362_0059	R	23	1250	974	1000	54		gichay oppogensty Dorota Kuczerka, lydmila Bystneroia
+59	prepychy1362_0059	R	24	1246	1014	959	70		10. Jan: Po kytiena gest Ritie gmenem Borzna 39t ge
+59	prepychy1362_0059	R	25	1244	1068	988	56		ezyka Polagka z matky klaterzyc Smotra Kateryna
+59	prepychy1362_0059	R	26	1242	1104	1016	76		Panska Rzeznicze, Alzbeta Rblyka, Matyss yassel prowaz
+59	prepychy1362_0059	R	27	2076	1152	147	56		0: 4.d
+59	prepychy1362_0059	R	28	2108	1285	82	75		66
+60	prepychy1362_0060	L	1	174	90	1045	78		34. Jan. Pokyžtieno gest ditie Ymenem Jan Jotye Nardia¬
+60	prepychy1362_0060	L	2	213	144	1008	80		lepstyho z Mistecžka Fradku Zmatky Daroty Amoty
+60	prepychy1362_0060	L	3	208	199	1011	68		Mardin gerney, dan Nos, dona Schworzowa wssychniet
+60	prepychy1362_0060	L	4	494	291	235	71		Februarius
+60	prepychy1362_0060	L	5	172	311	1039	85		15. Febr. Pokytieno gest ditie zmenem Matieg, Zotrze Matege
+60	prepychy1362_0060	L	6	223	376	987	64		kaubala zatky Kateržny Maotrowe, Pan Yan Plasske
+60	prepychy1362_0060	L	7	874	415	93	39		Jorota
+60	prepychy1362_0060	L	8	208	419	996	69		Pan Wayslaw Bytnar Sladek, Pani Magdalena Yrchazla
+60	prepychy1362_0060	L	9	500	465	229	61		Maxky
+60	prepychy1362_0060	L	10	174	501	1034	65		z W Warky Vokytieno gest ditie gmenem alzběta Zotrze Waczlawa
+60	prepychy1362_0060	L	11	232	550	969	43		mauka, matky Sutyany, Amotra levanš magdalena Ba-
+60	prepychy1362_0060	L	12	232	586	969	57		nižka w mieste, alzbita ssmydowa, Jak Motrasseh
+60	prepychy1362_0060	L	13	234	618	497	78		wssychni zoppozna
+60	prepychy1362_0060	L	14	757	619	136	55		d: 6.7
+60	prepychy1362_0060	L	15	181	660	1028	82		3: Marti Pokaztie no gest Titie gmenen Jan Alepi z Obrzi¬
+60	prepychy1362_0060	L	16	234	714	967	81		Jana Kostmana, Matky alibiety, Mmotr Jan Ku¬
+60	prepychy1362_0060	L	17	246	763	802	61		czer Dupodni Livan, Wang Potugek Sowk P
+60	prepychy1362_0060	L	18	1115	773	89	64		ziige.
+60	prepychy1362_0060	L	19	190	805	1016	81		16 Marti. Pokytieno gest ditie Anna, zotcze Jana Zagiast¬
+60	prepychy1362_0060	L	20	258	864	947	65		mnatky Doroky, Motra Rozyna Swobodka, Kateržj
+60	prepychy1362_0060	L	21	258	897	946	58		na Machowa, Matieg Jassek prowaznik wsse zopogin
+60	prepychy1362_0060	L	22	904	938	81	47		8.
+60	prepychy1362_0060	L	23	187	943	1009	99		26: Matij Pokosieno gest ditie alzbieta, zotcze Ynorzicha Wanecžka
+60	prepychy1362_0060	L	24	258	997	953	54		matky Rozyny, Aamotra Dorota Markauska, Magdale na Cytwy¬
+60	prepychy1362_0060	L	25	251	1028	911	70		težkowa Rozstoragtku, Jan Girchay, Wauslaw Oskner
+60	prepychy1362_0060	L	26	596	1080	606	74		T alž buta Jotcze Jana Cžtwtecžky ten
+60	prepychy1362_0060	L	27	189	1092	376	101		8: Marj Pokykeno gest
+60	prepychy1362_0060	L	28	269	1128	932	60		gzass Rorberriter zmatky Magdalenj, Kmotra Koryna Kzassniy,
+60	prepychy1362_0060	L	29	254	1166	952	61		bersna dczera P. Purgraatho riha anna brtnerka, P. Waczlaw
+60	prepychy1362_0060	L	30	260	1224	903	71		byd wey tn gak Sladek oppoczenty. wssychni zoppozna
+60	prepychy1362_0060	L	31	483	1251	104	84		te gst
+60	prepychy1362_0060	L	32	267	1254	195	82		4 trvan
+60	prepychy1362_0060	L	33	605	1278	90	67		ry6
+60	prepychy1362_0060	R	1	2065	61	125	47		dah-
+60	prepychy1362_0060	R	2	2053	99	162	60		Fol: 55.
+60	prepychy1362_0060	R	3	1284	108	963	94		2. Marzi Pokleno gest Anie ymenem Jan Zotrze aKdolffa
+60	prepychy1362_0060	R	4	1293	182	982	87		brezty ginal hawlada z matly Doroty Knotr Kran P. Wazla
+60	prepychy1362_0060	R	5	1292	210	957	74		Potacek gisay obwyni, Waczlam Streyczek, Frydrzy Latalsa
+60	prepychy1362_0060	R	6	1280	249	989	92		Koyna ttrin Symidbertu Nelena Marhowssu opozieussi dar
+60	prepychy1362_0060	R	7	1555	289	137	65		Julins.
+60	prepychy1362_0060	R	8	1258	321	980	88		2. July Pokžtieno gest ditie Ymenem Magdalena Z otcze
+60	prepychy1362_0060	R	9	1316	376	912	65		P. Jana Wancžna z Matky Doroty Amotry Lrau
+60	prepychy1362_0060	R	10	1316	420	948	74		yrozena Pani Marye Kateržina srylyppowa Lestanka
+60	prepychy1362_0060	R	11	1316	463	916	78		Panna Rozynka Rein schmidberska, Maalena Vyr¬
+60	prepychy1362_0060	R	12	1316	517	923	62		chaysa, Pan Rudoesf Hanuczna obwyni, Waclaw
+60	prepychy1362_0060	R	13	1313	554	891	72		Mknar Sladek wRchtu oppoczenssti, a 67.
+60	prepychy1362_0060	R	14	1519	593	184	59		Augustus
+60	prepychy1362_0060	R	15	1265	613	981	75		11: Augusti Pocytteno gest ditie Ymene Waczlaw Zotrze
+60	prepychy1362_0060	R	16	1296	671	953	62		Gyržika waczka matky Johanny, Smotr levauc Pana
+60	prepychy1362_0060	R	17	1295	713	965	69		Waczslaw Leopocd Neinschmy Obersly Pusgrati, P. Weclaw
+60	prepychy1362_0060	R	18	1295	753	965	75		Poticžek Dachodni P. Rudocsf Hanugna obtoyni Doro¬
+60	prepychy1362_0060	R	19	1292	795	929	70		za Wyrchayka, Salomena Plasskom prziassu, a 6 f.
+60	prepychy1362_0060	R	20	1265	838	982	74		+. auge. Pokytieno aest ditie Zmenen alž bieta To tge Mikolsse.
+60	prepychy1362_0060	R	21	1262	894	1016	62		treyczka matky Kateczyny Kmotrowe Dortka Wyndrowa, Magdalona
+60	prepychy1362_0060	R	22	1405	923	812	58		barnižka Pan Rudolsk Hanayna Obwym 6ix a.
+60	prepychy1362_0060	R	23	1403	960	159	47		a Mad Gynal
+60	prepychy1362_0060	R	24	1555	960	174	73		septem ber
+60	prepychy1362_0060	R	25	1264	992	1005	87		Jeptembr. Po tžtitko gest ditie gmenem Waczlaw Cotcze Matiege ssa
+60	prepychy1362_0060	R	26	1292	1041	972	68		mka Matby dorty Knotrowa Pan Jan Man Ktyliprj toho ga¬
+60	prepychy1362_0060	R	27	1288	1087	981	49		u Haztmau Oppocany, Levanc: druhy Pan Wayslaw Aopold sejn
+60	prepychy1362_0060	R	28	1270	1128	951	67		Spnedbersky deha gasu Purzrabi Panstwe oppoczenskeho
+60	prepychy1362_0060	R	29	1280	1162	868	90		Amrha Dowla Vyrchacžka wkychni zopxogjna
+60	prepychy1362_0060	R	30	1771	1210	101	74		prati
+60	prepychy1362_0060	R	31	1426	1214	280	74		Eeenz ller Jara N
+60	prepychy1362_0060	R	32	2098	1293	89	82		67
+61	prepychy1362_0061	L	1	178	95	1030	104		o. Lyti Pokžtieno gest ditie Mmenam Anna Marze Zotge zyžyka Prstynka
+61	prepychy1362_0061	L	2	226	155	965	65		motky Kateryky, Mmotra Anna Marze byk narka tevaus, Nate
+61	prepychy1362_0061	L	3	231	201	959	74		Czina Rzoznice Panska, Magdalena sswegcarka, Pan Jan Plassta
+61	prepychy1362_0061	L	4	247	230	939	66		pržjmator; Jan Zoldau mladek Sladku wssychni Opsoz a: 6. g.
+61	prepychy1362_0061	L	5	158	270	1022	65		Alest, Pokytieno gest ditie Ymenem Pezyna Zotcze Smichala Artze Bar¬
+61	prepychy1362_0061	L	6	201	310	1006	58		pri wige dolegkho, Matky Anny Amotrapanna Potuczkowa levanediho
+61	prepychy1362_0061	L	7	199	338	1003	68		Mi Alžbieta Gila Mlynacžlu Pansku P. Waczslawke sMizbersky tenža
+61	prepychy1362_0061	L	8	251	377	727	83		Purzkaat, o ppoczensstj wssychni A: 6. R.
+61	prepychy1362_0061	L	9	164	380	1025	108		27. teytub, Pokytteno gest ditie ymenen al Pieta z gtcze Krystostfan¬
+61	prepychy1362_0061	L	10	150	438	1060	101		awsstanarze Matly Ony e Amokra leran Wa Czera Promazuhkom
+61	prepychy1362_0061	L	11	218	464	971	96		Dorota Holotka, akžbuta bila, Matieg dadicz rybek Panskey, Ma¬
+61	prepychy1362_0061	L	12	238	509	906	87		Myrzik Mach obe Sprocensky w Rchni zoppayna, btxa.
+61	prepychy1362_0061	L	13	151	543	276	87		4 Matiege Jafa
+61	prepychy1362_0061	L	14	151	555	1029	120		1. octobre Pokybeno gest Nne omenen Jan Pranisseh Jotye
+61	prepychy1362_0061	L	15	589	567	153	56		october
+61	prepychy1362_0061	L	16	201	621	961	102		Tobiasse chudyho Matky Marya Gmatr terane Pan
+61	prepychy1362_0061	L	17	200	661	998	104		Wayslaw Kopol Main siamydbersky, Pan Rudolss Hanugna,
+61	prepychy1362_0061	L	18	192	704	999	119		Jan bilg, Pani Heztmanena Katzym Pllipsi Pany
+61	prepychy1362_0061	L	19	205	750	911	103		anna Potucžkowa Manželka P. Dupodniho gmty. o
+61	prepychy1362_0061	L	20	175	786	1022	120		25. Octobj. Pokytieno gest ditie gmenem Jak Zotcze Gyržyka
+61	prepychy1362_0061	L	21	225	847	943	106		Bartaka gynak Pod skazniho Amotr Lerane Jan Wamecžek,
+61	prepychy1362_0061	L	22	218	888	980	105		Jan Yzecharž Amotra Salomena Adeyka oec Zoppey na
+61	prepychy1362_0061	L	23	172	931	1014	120		28. Octoby. Polytieno gest ditie ymeneu Dorota Jotcze Zakuba
+61	prepychy1362_0061	L	24	220	968	985	113		Kabke Nowale, matky Katržyny Amotralavane Dorota
+61	prepychy1362_0061	L	25	231	1011	959	103		rzemnyaska alžbieta Wila, Rudocsne Naniegna S.pa.
+61	prepychy1362_0061	L	26	168	1049	1012	127		30: odwy Pokytieno gest ditie gmene Antomu Carolus z Stye
+61	prepychy1362_0061	L	27	237	1107	953	115		Jana Reinherze znysj slezne, Obmr bne zMatly Ne¬
+61	prepychy1362_0061	L	28	235	1132	960	111		leny Lederyn A. Lebau P. Waczslaw Kop. Nrin Spoldnry
+61	prepychy1362_0061	L	29	234	1174	948	153		P Ridosk hamcgna, Pani ama Ptizkow 1 6f.
+61	prepychy1362_0061	R	1	2046	66	121	56		Fol: 56.
+61	prepychy1362_0061	R	2	1562	75	222	57		Novimber
+61	prepychy1362_0061	R	3	1244	99	992	107		3. Nooe Poblytieno gest diti ymeneu Pranzalbrychot cze waslama
+61	prepychy1362_0061	R	4	1276	143	946	84		Hoffman Kowane podmastskiho z matky Dorot, Amotrlevane
+61	prepychy1362_0061	R	5	1270	168	971	106		d P. Waczslam Ceop. Kinsenmybersty, P. Jan wancyck Pani
+61	prepychy1362_0061	R	6	1282	227	609	79		Annna Potucžkoma Dupodni. a.
+61	prepychy1362_0061	R	7	1241	270	1039	121		3: po lytano gest Ditie zmena alžbita 30t ge Jana Regska Matky
+61	prepychy1362_0061	R	8	1315	288	203	64		seghel sfran
+61	prepychy1362_0061	R	9	1283	321	970	110		Amytra levar Magdalena wanecžzkoma, magdale na Jando
+61	prepychy1362_0061	R	10	1290	354	909	106		wa, Gyrzk Cerneg wssychni za Semahnyc. A 6. f.
+61	prepychy1362_0061	R	11	1285	402	960	102		W: breuseh alupiť pocuniau hauc. K. P. Franya Hanusna
+61	prepychy1362_0061	R	12	1867	422	336	70		Bassiswant epeuk
+61	prepychy1362_0061	R	13	1245	460	1013	104		S: Pokutieno gest ditie gmenem myholass Totcze nykolasse
+61	prepychy1362_0061	R	14	1245	518	966	92		wwzasstidryho, Matky Mareny. N. Jan Veremiass Lewau
+61	prepychy1362_0061	R	15	1316	537	958	117		Panel nenrider Hospadsty, Salomena Klasskowa 6.p a
+61	prepychy1362_0061	R	16	1253	611	1043	99		42. Poklytie no gest ditie gmenem mykolass Jotze Wayslana Mala¬
+61	prepychy1362_0061	R	17	1301	658	995	78		ta matky anny Kmotr levane P. Jan Wlassta, Nendny Sspa¬
+61	prepychy1362_0061	R	18	1295	684	937	94		lk Josanna Verenzasska, wsychne oppozženssj 6. f.
+61	prepychy1362_0061	R	19	1255	719	1015	134		14. Pollynieno gest ditie gmeneu Jan zotge Matige Grunky
+61	prepychy1362_0061	R	20	1327	786	973	82		matky doroty Amoty, P. Waczslaw Potrgeluhodni opsa¬
+61	prepychy1362_0061	R	21	1327	810	977	99		P. Waczslaw Kop: Nein sehwy dberskj Purgrati, Dowta Heremassky
+61	prepychy1362_0061	R	22	1261	843	1047	124		23. Poaydano gest ditie gmen Katežyna Zotze Sana Andero
+61	prepychy1362_0061	R	23	1332	853	468	83		wssychni Zopsogzna. d. 6. f.
+61	prepychy1362_0061	R	24	1265	915	1036	104		ta Matky Mayeny, Kmotralevan Dorota Ragmanona Zyrchayku
+61	prepychy1362_0061	R	25	1303	956	951	101		Mazdalena Sarwižka Marzlona, Matie Dasske powžila
+61	prepychy1362_0061	R	26	1612	1005	450	81		Ac. 1690: Januariie
+61	prepychy1362_0061	R	27	1270	1047	996	80		12. Sanuarj Pokyžtěno gest dite gmanem Frantisseh z Oseze
+61	prepychy1362_0061	R	28	1282	1114	990	66		Waczlawa Stregczka z Mathy alžbiety Kmotr terans P. Jan
+61	prepychy1362_0061	R	29	1290	1148	999	82		biley mlzney. Jan Nachmau girhay, a nna Schorowa wsschu
+61	prepychy1362_0061	R	30	1290	1190	410	95		90pcoyna d. 6.7
+62	prepychy1362_0062	L	1	557	44	268	86		Jannaris 1690.
+62	prepychy1362_0062	L	2	174	93	1003	90		17. dan: Pohytieno gest ditie gmenem Mateg Jotcze Matěge Walsse
+62	prepychy1362_0062	L	3	231	161	941	65		Matly Doroty Amotr leváne Waylam mahas, Weylaw Frila
+62	prepychy1362_0062	L	4	228	202	892	51		dorota ssyndelarowa z dobrykonge geszch ni oporenskj A. 6x.
+62	prepychy1362_0062	L	5	166	257	1002	62		14. Jan Polyneno gest ditie gmenem Pawel zotcze Jana dobržala
+62	prepychy1362_0062	L	6	226	296	921	49		Matk Kateržyny Awote Leranc P. Waczla w Finsch nidbe rssy
+62	prepychy1362_0062	L	7	226	332	900	49		P. Radlpk Hanupna, dorota Heremia sa d: 67.
+62	prepychy1362_0062	L	8	166	372	1023	67		16. marty. Pokžte na gest ditie zmeneu anna marye 3 Otce sfrydrycha
+62	prepychy1362_0062	L	9	223	411	967	70		Daryui sa Matky Katenžny, Amotra Aebane Baruska stjt Synid
+62	prepychy1362_0062	L	10	226	462	964	52		běrshka, alž bičta lanuynowa, Palomena Wtlasskora, Jun zere
+62	prepychy1362_0062	L	11	227	488	636	78		miask, Krystosf Meysner 64 a.
+62	prepychy1362_0062	L	12	153	511	1000	114		6. Mart Pakyheno gest disa zmenen Josepti sgnahur z Otye.
+62	prepychy1362_0062	L	13	226	577	960	72		puozewlo Pana Pana Parla Synatia Plylipyi, ten zak pan-
+62	prepychy1362_0062	L	14	214	629	964	82		smi oppoczenskaho znyzeneso laysmara z matli urozene Pani
+62	prepychy1362_0062	L	15	173	662	1030	129		Marze Pateryn Boyy a Wrylannj. Anet Swant kozrez
+62	prepychy1362_0062	L	16	224	694	966	104		pan Adam Prydryh Auderzt z. audretz Haztmau kt.
+62	prepychy1362_0062	L	17	211	743	983	99		Rychnonsky, tež vrozenj P. Tranz Rychler Pelyar miska
+62	prepychy1362_0062	L	18	213	786	977	95		a Spolu Radnj Mesta Kalone hradcze nad late, v W zena
+62	prepychy1362_0062	L	19	217	842	986	96		Pani Cydmila Pisgerowa sez zsrady Hraloma miesstu
+62	prepychy1362_0062	L	20	228	882	971	98		nichu baptisacit k. P. S4myst soeret Jelt keli goto
+62	prepychy1362_0062	L	21	170	941	1024	103		6. Marti Pohytano gst ditie gmeneu seps Zotye Matěge
+62	prepychy1362_0062	L	22	214	986	989	88		Besse zmatky drotj Ootr bvant Wannet Ctrettyka
+62	prepychy1362_0062	L	23	232	1021	940	90		Rosberither Par Radocko Hamupna t. Pisay Obrocni
+62	prepychy1362_0062	L	24	249	1057	797	85		Amna Spalkowa wSeni opporenskio.
+62	prepychy1362_0062	L	25	167	1098	988	119		20. Mart. Pekyheno gest dihe magdalena Zobge Wicsiba nie mey ka
+62	prepychy1362_0062	L	26	241	1143	931	96		Matky Magdaleny Knotralebau Magdalena Wancžkona
+62	prepychy1362_0062	L	27	239	1179	895	125		Anna Kaniczka, Giryk Herneg, k Semecenicz A. 6.
+62	prepychy1362_0062	L	28	741	1214	470	90		N. Hergin Schmidt Hesithta b
+62	prepychy1362_0062	R	1	2049	75	154	82		fol: 57.
+62	prepychy1362_0062	R	2	1624	79	270	73		A prilir. 1690.
+62	prepychy1362_0062	R	3	1262	113	990	110		0. Apnli pohrsuno gest ditie gmenem barbora, otyze Jana
+62	prepychy1362_0062	R	4	1291	179	989	96		piegisnera Matly leste pozyny Kmotralevane P. Marze Catrna
+62	prepychy1362_0062	R	5	1295	217	968	70		uliypowa Hegtmanka Vdanna Potužkoma Dupodnicze Pan
+62	prepychy1362_0062	R	6	1298	241	848	74		Wazlaw bowoed Nejnskwjdbersly Purgrabi.
+62	prepychy1362_0062	R	7	1256	287	1011	98		23. aprilir po hytieno gest dite gmenen alzbieta 70tze Lutasse
+62	prepychy1362_0062	R	8	1294	348	975	83		Hawranka Matky Porotj Amotra Levan Palibita Lanugy
+62	prepychy1362_0062	R	9	1288	384	974	70		wa Panna Poturžkowa, Mapdalena Cztwrteckowa A
+62	prepychy1362_0062	R	10	1300	419	969	79		P. Waulaw Majn Symi dberskye Wylym bytner 2 s. Kry.
+62	prepychy1362_0062	R	11	1247	458	1018	87		75. aprie, Potžneno gest dině ymeneu Ludest Jote Jana An¬
+62	prepychy1362_0062	R	12	1249	497	1026	76		cale Math Marye Amatrzlevane P. Jan Vilipsi segtmau Pausu
+62	prepychy1362_0062	R	13	1249	545	1019	65		Woczensky Ne Waczlaw Potucžek P Waullaw Heinrnidbarsky, P. alž
+62	prepychy1362_0062	R	14	1252	566	836	92		bera fahupnowa obroznge dorstá waneytosta
+62	prepychy1362_0062	R	15	1639	620	132	57		Majus
+62	prepychy1362_0062	R	16	1243	633	1043	94		4 may Pocyticno gest Nině gmenen Helena. Zotge Wagsla
+62	prepychy1362_0062	R	17	1286	689	973	62		wa brodskyho matky Salomeny Meekra Levau Pani Lydnyc
+62	prepychy1362_0062	R	18	1277	733	1012	70		Jansch midberska, Rornka Kunfartoma P. Rudogst Fanupam
+62	prepychy1362_0062	R	19	1244	766	1014	103		4. may Poklytieno gest diti gmenau waczlaw 1otcze rzyrina
+62	prepychy1362_0062	R	20	1304	820	980	58		subarza winane Matly anny Marze Ametr Krane Pan
+62	prepychy1362_0062	R	21	1288	859	1001	61		Mayslaw Honbynedbersky Potuczek Dupodně, P. Wanskym
+62	prepychy1362_0062	R	22	1292	900	986	69		he wywudbetsky, P. Waylaw byk nar Sladek, P. alzbe ty
+62	prepychy1362_0062	R	23	1283	934	968	64		Canignona, Mazdalana Cztwrdeykoma Rozkoreytarke
+62	prepychy1362_0062	R	24	1279	978	951	79		ehož Pokybeno get Ane Jatemyna 1egiime nata zmatk.
+62	prepychy1362_0062	R	25	1235	1026	1012	64		12 may pohřheno gest kte gmenem Dorok Jotge WagstomPakgyne
+62	prepychy1362_0062	R	26	1265	1048	1007	74		matly Salomeny Motra Levanc P. Doroda Wankykowa P. lydni
+62	prepychy1362_0062	R	27	1268	1103	1016	75		laffein khmi Sbezska, Magdalena Cztwrtenkoma Rozsoreyterka
+62	prepychy1362_0062	R	28	1249	1143	766	94		Jan Rachmen Bzehej, Ooanner Hareni ass
+62	prepychy1362_0062	R	29	2073	1147	87	64		bpa:
+62	prepychy1362_0062	R	30	2112	1262	89	80		14.
 64	prepychy1362_0064	L	1	160	96	993	99		16. dtie Pobynenoget Rtie gmenem Gorota Zatrze Jana
 64	prepychy1362_0064	L	2	214	165	940	63		Nowala zpyestych matky Kateryny Amotra Levano
 64	prepychy1362_0064	L	3	199	191	972	85		do wta Klecžkowa, Magdalena rzehaczka, Waczslawno
