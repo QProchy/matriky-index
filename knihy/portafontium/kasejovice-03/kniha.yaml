@@ -19,7 +19,7 @@ precteno_cele:
   - snimky: "58R, 59–105, 106"
     typ: N
     cetl: claude-opus-5-6/high 2026-12-30
-    poznamka: všechny křty 1677–1689
+    poznamka: všechny křty 1677–1689; 6 z nich čteno znovu claude-opus-5-6/xhigh
   - snimky: "107R, 108"
     typ: N
     cetl: claude-opus-5-6/high 2026-12-30
@@ -27,7 +27,7 @@ precteno_cele:
   - snimky: "110R, 111–126"
     typ: O
     cetl: claude-opus-5-6/high 2026-12-30
-    poznamka: všechny oddavky 1677–1689
+    poznamka: všechny oddavky 1677–1689; 3 z nich čteny znovu claude-opus-5-6/xhigh
   - snimky: "128R, 129–136, 137, 138R, 139, 140L, 141R, 142"
     typ: Z
     cetl: claude-opus-5-6/high 2026-12-30
