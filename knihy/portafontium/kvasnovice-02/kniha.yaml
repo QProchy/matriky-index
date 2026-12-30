@@ -3,7 +3,7 @@ kniha: "kvasnovice-02"
 nazev: "Kvasňovice 02"
 farnost: "Kvasňovice"
 roky: "1766–1793"
-obsah: "N 1766–1793 (snímky 3–138, 239–243), Z (139–202; soubor 1770 na portálu chybí), O (203–238); latinsky"
+obsah: "N 1766–1793 (snímky 3–138, 239–243), Z (139–202; soubor 1770 na portálu chybí, stránkování 70–75 na snímcích 175–177 ale jde bez mezery), O (203–238); latinsky"
 url: "https://www.portafontium.eu/register/soap-pn/kvasnovice-02"
 import:
   prefix: "kvasnovice-02"
