@@ -17,8 +17,9 @@ import sys
 import tempfile
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path[:0] = [str(Path(__file__).resolve().parent), str(Path(__file__).resolve().parent / "scan")]
 import indexy_jinde as ij  # noqa: E402
+import slusne  # noqa: E402
 import statistiky_zapisu as sz  # noqa: E402
 import tsv  # noqa: E402
 import web  # noqa: E402
@@ -469,15 +470,15 @@ with tempfile.TemporaryDirectory() as tmp:
                 + f'<a class="btn{" disabled" if posledni else ""}" href="/SeznamMatrik?pageIndex={n + 1}">Next</a>')
 
     def stazeni(jmeno, strany):
-        dotazy, puvodni_urlopen = [], ij.slusne.urlopen
-        ij.slusne.urlopen = lambda url: dotazy.append(url) or io.BytesIO(strany[len(dotazy) - 1].encode())
+        dotazy, puvodni_urlopen = [], slusne.urlopen
+        slusne.urlopen = lambda url: dotazy.append(url) or io.BytesIO(strany[len(dotazy) - 1].encode())
         try:
             ij.stahni(d / jmeno)
             chyba = ""
         except ValueError as e:
             chyba = str(e)
         finally:
-            ij.slusne.urlopen = puvodni_urlopen
+            slusne.urlopen = puvodni_urlopen
         return [u.rsplit("=", 1)[1] for u in dotazy], len(list((d / jmeno).iterdir())), chyba
 
     over(stazeni("cele", [strana(1), strana(2), strana(3, posledni=True), strana(4)]) == (["1", "2", "3"], 3, ""),

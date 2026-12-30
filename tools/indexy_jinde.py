@@ -27,8 +27,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import parse_qsl, quote, urlsplit
 
-sys.path[:0] = [str(Path(__file__).resolve().parent), str(Path(__file__).resolve().parent / "scan")]
-import slusne  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import tsv  # noqa: E402
 
 REPO = Path(__file__).resolve().parent.parent
@@ -90,6 +89,9 @@ def cti_stranu(text):
 def stahni(slozka):
     """Uloží do prázdné složky všechny strany seznamu. Konec pozná podle vypnutého odkazu na další stranu, ne podle
     prázdné strany: tou by se mohla tvářit i chybová stránka uprostřed."""
+    # Až tady: kontrola.py a web.py modul načítají i tam, kde tools/scan není.
+    sys.path.append(str(Path(__file__).resolve().parent / "scan"))
+    import slusne
     slozka.mkdir(parents=True, exist_ok=True)
     if any(slozka.iterdir()):
         raise ValueError(f"složka {slozka} není prázdná")
@@ -368,7 +370,7 @@ def main():
             ap.error("--stahni chce jednu složku")
         try:
             stahni(a.strany[0])
-        except (ValueError, OSError, slusne.Zablokovano) as e:
+        except (ValueError, OSError, RuntimeError) as e:  # RuntimeError: server zablokovaný ve slusne.py
             sys.exit(f"Nic nezapsáno, seznam se nestáhl: {e}")
     soubory = [s for p in a.strany for s in (sorted(x for x in p.iterdir() if x.is_file()) if p.is_dir() else [p])]
     try:
