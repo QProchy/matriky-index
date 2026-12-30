@@ -4,3 +4,8 @@ nazev: "Rokycany 32, Matrika zemřelých Index zemřelých"
 url: "https://www.portafontium.eu/register/soap-pn/rokycany-32"
 obsah: "snímek = číslo snímku na portálu"
 poznamka: "zápisy přečtené při práci na rodokmenu; jen vybrané zápisy, ne celá kniha"
+precteno_cele:
+  - snimky: "3–12, 43–47, 49, 51, 54–58, 84–96, 160, 163, 197–203"
+    typ: Z
+    cetl: chalda + claude-opus-5-6/medium 2026-12-30
+    poznamka: "zemřelí z vesnic 1815–1852: Litohlavy, Kamenný Újezd, Kocanda, Klabava (jen pravá strana sn. 96), Borek a Raková; ostatní snímky zápisů celé přečtené nejsou, rejstřík je na sn. 204–221"
