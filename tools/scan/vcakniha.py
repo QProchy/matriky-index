@@ -2,18 +2,18 @@
 
 Čte zip knihy po částech (rzip.py) a ukládá zmenšené šedotónové JPEG <prefix>_NNNN.jpg (výchozí šířka 2400 px,
 kvalita 60, asi 0,7 MB). Kód a signaturu knihy najdeš v ARON (název souboru snímku „CZ_215000010_00190_<kód>_…_sign-<sign>“).
+Snímky v původní kvalitě zůstávají v mezipaměti slusne.py.
 Hotové soubory přeskočí, takže jde přerušit a pustit znovu. Víc procesů (0/4, 1/4, …) si dělí sdílený limit slusne.py,
 stahování tím nezrychlí nad limit.
 """
 import io
 import os
 import sys
-import zipfile
 
 from PIL import Image
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from rzip import RangeFile  # noqa: E402
+from rzip import ZipKnihy  # noqa: E402
 
 code, sign, out, prefix = sys.argv[1:5]
 width = int(sys.argv[5]) if len(sys.argv) > 5 else 2400
@@ -23,7 +23,7 @@ url = f"https://storage.vychodoceskearchivy.cz/matriky/{code[0]}/CZ_215000010_00
 os.makedirs(out, exist_ok=True)
 for attempt in range(5):
     try:
-        z = zipfile.ZipFile(io.BufferedReader(RangeFile(url), buffer_size=1 << 16))
+        z = ZipKnihy(url)
         names = sorted(z.namelist())
         for k, name in enumerate(names, 1):
             p = os.path.join(out, f"{prefix}_{k:04d}.jpg")

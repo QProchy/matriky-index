@@ -13,7 +13,6 @@ import io
 import re
 import subprocess
 import sys
-import zipfile
 from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # konzole Windows neumí češtinu v cp1252
 
@@ -116,9 +115,9 @@ if archiv == "vca":
     print(f"VČA: kód {kod}, signatura {sign}", flush=True)
     sys.path.insert(0, str(INDEX / "tools/scan"))
     from PIL import Image
-    from rzip import RangeFile
+    from rzip import ZipKnihy
     zurl = f"https://storage.vychodoceskearchivy.cz/matriky/{kod[0]}/CZ_215000010_00190_{kod}_sign-{sign}.zip"
-    z = zipfile.ZipFile(io.BufferedReader(RangeFile(zurl), buffer_size=1 << 16))
+    z = ZipKnihy(zurl)
     jmena = sorted(z.namelist())
     for k in rozsah(a.snimky, len(jmena)):
         p = out / f"{k:04d}.jpg"

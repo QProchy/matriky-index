@@ -51,10 +51,14 @@ def fetch(xy):
     x, y = xy
     idx = before + y * nx + x
     u = f"{pp}TileGroup{idx // 256}/{z}-{x}-{y}.jpg"
-    r = slusne.get(u, "obrazek", headers=H, timeout=60)
-    if r.status_code != 200:
-        return xy, None
-    return xy, Image.open(io.BytesIO(r.content)).convert("RGB")
+    data = slusne.z_mezipameti(u)
+    if data is None:
+        r = slusne.get(u, "obrazek", headers=H, timeout=60)
+        if r.status_code != 200:
+            return xy, None
+        data = r.content
+        slusne.do_mezipameti(u, data)
+    return xy, Image.open(io.BytesIO(data)).convert("RGB")
 
 img = Image.new("RGB", (len(xs) * TS, len(ys) * TS), "white")
 miss = 0

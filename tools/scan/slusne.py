@@ -19,7 +19,8 @@ rychlých dotazů blokují IP adresu, proto musí každé stahování jít přes
 
 Obrázky (druh "obrazek", celý soubor bez Range) stažené přes urlopen se ukládají do mezipaměti společné pro všechny
 skripty a sezení (~/.cache/rodokmen-snimky, jinde SLUSNE_MEZIPAMET); stejná adresa se podruhé ze serveru nestahuje.
-SLUSNE_BEZ_MEZIPAMETI=1 ji vypne.
+Kdo stahuje jinak (zip po částech v rzip.py, HTTP/2 v mza.py), volá z_mezipameti() a do_mezipameti() sám. Mezipaměť se
+sama nemaže. SLUSNE_BEZ_MEZIPAMETI=1 ji vypne.
 """
 import hashlib
 import io
@@ -131,6 +132,35 @@ def hlas(url, status):
         _zapis(host, st)
 
 
+def _soubor(klic, pripona=""):
+    return MEZIPAMET / _host(klic) / (hashlib.sha1(klic.encode("utf-8")).hexdigest() + pripona)
+
+
+def _bez_mezipameti():
+    return os.environ.get("SLUSNE_BEZ_MEZIPAMETI") == "1"
+
+
+def z_mezipameti(klic, pripona=""):
+    """Uložená data, nebo None. Klíč je adresa obrázku, u souboru ze zipu <adresa zipu>#<jméno souboru>."""
+    if _bez_mezipameti():
+        return None
+    try:
+        return _soubor(klic, pripona).read_bytes()
+    except FileNotFoundError:
+        return None
+
+
+def do_mezipameti(klic, data, pripona=""):
+    """Uloží stažený obrázek; s příponou jiná data (seznam souborů zipu)."""
+    if _bez_mezipameti() or not (pripona or data.startswith(OBRAZEK)):
+        return
+    soubor = _soubor(klic, pripona)
+    soubor.parent.mkdir(parents=True, exist_ok=True)
+    docasny = soubor.with_name(f"{soubor.name}.{os.getpid()}.tmp")
+    docasny.write_bytes(data)
+    docasny.replace(soubor)
+
+
 class _Ulozeny(io.BytesIO):
     """Odpověď z mezipaměti; volající z ní čtou jen read(), status a with jako u urllib."""
     status = 200
@@ -146,11 +176,10 @@ def urlopen(req, druh="stranka", timeout=120, opener=None):
         req = urllib.request.Request(req)
     if not req.has_header("User-agent"):
         req.add_header("User-Agent", UA)
-    ulozit = (druh == "obrazek" and req.get_method() == "GET" and not req.has_header("Range")
-              and os.environ.get("SLUSNE_BEZ_MEZIPAMETI") != "1")
-    soubor = MEZIPAMET / _host(req) / hashlib.sha1(req.full_url.encode("utf-8")).hexdigest()
-    if ulozit and soubor.exists():
-        return _Ulozeny(soubor.read_bytes())
+    ulozit = druh == "obrazek" and req.get_method() == "GET" and not req.has_header("Range") and not _bez_mezipameti()
+    ulozeny = z_mezipameti(req.full_url) if ulozit else None
+    if ulozeny is not None:
+        return _Ulozeny(ulozeny)
     pockej(req, druh)
     try:
         r = (opener.open if opener else urllib.request.urlopen)(req, timeout=timeout)
@@ -164,11 +193,7 @@ def urlopen(req, druh="stranka", timeout=120, opener=None):
     if not ulozit or r.status != 200:
         return r
     data = r.read()
-    if data.startswith(OBRAZEK):
-        soubor.parent.mkdir(parents=True, exist_ok=True)
-        docasny = soubor.with_name(soubor.name + f".{os.getpid()}.tmp")
-        docasny.write_bytes(data)
-        docasny.replace(soubor)
+    do_mezipameti(req.full_url, data)
     return _Ulozeny(data)
 
 
@@ -207,7 +232,7 @@ def main():
             _zapis(sys.argv[2], st)
         print("zablokováno", sys.argv[2], "na", sys.argv[3], "h")
     elif sys.argv[1:2] == ["mezipamet"]:
-        soubory = [p for p in MEZIPAMET.glob("*/*") if p.is_file() and not p.name.endswith(".tmp")]
+        soubory = [p for p in MEZIPAMET.glob("*/*") if p.is_file() and not p.suffix]
         if sys.argv[2:3] == ["smaz"] and len(sys.argv) > 3:
             hranice = time.time() - float(sys.argv[3]) * 86400
             stare = [p for p in soubory if p.stat().st_mtime < hranice]

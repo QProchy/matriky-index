@@ -1,17 +1,15 @@
 """zget.py <code> <sign> <outdir> <n|a-b> ... — stáhne snímky z matriky SOA Zámrsk a uloží i zmenšené náhledy _s.jpg."""
-import io
 import os
 import sys
-import zipfile
 
 from PIL import Image
 
 sys.path.insert(0, os.path.dirname(__file__))
-from rzip import RangeFile  # noqa: E402
+from rzip import ZipKnihy  # noqa: E402
 
 code, sign, out = sys.argv[1], sys.argv[2], sys.argv[3]
 url = f"https://storage.vychodoceskearchivy.cz/matriky/{code[0]}/CZ_215000010_00190_{code}_sign-{sign}.zip"
-z = zipfile.ZipFile(io.BufferedReader(RangeFile(url), buffer_size=1 << 16))
+z = ZipKnihy(url)
 names = sorted(z.namelist())
 os.makedirs(out, exist_ok=True)
 if sys.argv[4:] == ["count"]:
