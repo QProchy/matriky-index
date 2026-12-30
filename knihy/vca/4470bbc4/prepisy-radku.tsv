@@ -126,3 +126,67 @@ snimek	soubor	strana	x	y	sirka	vyska	sirka_obrazku	vyska_obrazku	text	jistota	uc
 22	4470bbc4_0022	L	365	543	749	78	2400	1690	Pokrzt Jirzik O. Daniel Rychert M. Magdalena	nejistá	kontrola	r1	Petr Panuška + claude-opus-5-5/high 2026-12-18	Rychert nejisté; nahoře useknutý spodek nadpisu Septembr, nepřepsán
 22	4470bbc4_0022	L	365	660	562	60	2400	1690	Waczlaw Merwart tiz z Rychnowka.	jistá	kontrola	r1	Petr Panuška + claude-opus-5-5/high 2026-12-18	
 22	4470bbc4_0022	L	370	685	729	77	2400	1690	Pokrzt Waczlaw O. Jan Matka Dorota	jistá	kontrola	r1	Petr Panuška + claude-opus-5-5/high 2026-12-18	mezera za Jan
+54	4470bbc4_0054	R	1219	89	807	80	2400	1690	11 dito Pokrzt: Katerzl: O. Jan Waniat M. Anna K.	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	Waniat: poslední písmeno t, možná k
+54	4470bbc4_0054	R	1215	134	811	82	2400	1690	z Ssest: alzbeta Manzl: Waczl: Wylymcze S. dorota	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	dvojtečka za Ssest splývá s linkou
+54	4470bbc4_0054	R	1306	167	749	93	2400	1690	Manzl Matege Merwarta a Martin Runsstuk	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	
+54	4470bbc4_0054	R	1243	208	322	75	2400	1690	14 dito Wsseczky z Ssest:	nejistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	poslední slovo pod kaňkou; 14 dito leží níž než zbytek řádku
+54	4470bbc4_0054	R	1200	267	860	60	2400	1690	z Ssest: Pokrzt: Katerzl: O. Waczl: Lhotskeg M. Alzběta	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	Alzběta: znaménko nad e splývá s linkou
+54	4470bbc4_0054	R	1325	514	725	75	2400	1690	Pokrzt: anna O. Mateg Czerneg M. Mariana K. Anna	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	Cz podle tvaru, podobá se H
+54	4470bbc4_0054	R	1330	549	701	73	2400	1690	Manzl: Yyrzyka Boržka S. Katerzl: Manzl: Yyrzyka	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	počáteční písmeno Jiříka přepsáno jako Y
+54	4470bbc4_0054	R	1325	583	615	67	2400	1690	Ssrama a Martin Tlaskal Wsseczky z gesetz.	nejistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	konec: gesetz nebo gesentz
+54	4470bbc4_0054	R	1320	616	735	73	2400	1690	Pokrzt: Maryana O. Mateg Hoffman M. dorota K.	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	
+54	4470bbc4_0054	R	1320	659	730	73	2400	1690	dorota Mazl: Matege Kupky z Ssest: S. Waczl: Nowak	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	Mazl: bez n; k v Nowak přes linku
+54	4470bbc4_0054	R	1311	735	710	65	2400	1690	Pokrzt: Jana O. Waczl: Bortlyk M. dorota K. Jan	nejistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	Jana O.: konec jména a O přepisované přes sebe
+54	4470bbc4_0054	R	1316	775	715	72	2400	1690	Hromadka z Mescze. S. Waczl: Syn Yyrzyka Ssrama	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	Mescze: mezi s a cz může být t
+54	4470bbc4_0054	R	1311	809	672	76	2400	1690	alzběta Manzl: Waczl: Kaßnara ty 2 z Geset:	nejistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	Geset: nad e tečka, možná Gesit:
+54	4470bbc4_0054	R	1311	851	753	78	2400	1690	Pokrzt: Katerzl: O. Lukass. Ssa M. dorota K. Magdl: Manzl	nejistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	příjmení Ssa nejisté (Sypa?); poslední l u okraje
+59	4470bbc4_0059	L	365	122	758	58	2400	1690	Pokrzt. Jan. O. Marek. Sskutka, M. Kater	nejistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	konec řádku bledne, za r zbytek dalšího písmene
+59	4470bbc4_0059	L	360	166	763	53	2400	1690	K. Martin. Nowotneg. S. Waczlaw. Maczek	nejistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	konec posledního slova slitý, k nejisté
+59	4470bbc4_0059	L	355	206	773	62	2400	1690	Zuzana. Manzl: Jana. Czegky. wsseczky. z slaw:	nejistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	konec řádku vybledlý
+59	4470bbc4_0059	L	360	253	754	63	2400	1690	Pokrzt. dorota, O. Jyrzyk. Rozum, M. Kater	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	za r na okraji slabý tah
+59	4470bbc4_0059	L	355	296	740	63	2400	1690	K Anna. Manzl: Ticze z Plesu. S. dorota	nejistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	Ticze: první písmeno T, K nebo L
+59	4470bbc4_0059	L	360	339	787	79	2400	1690	Manzl: Mikolass Girsaka, a. Martin, Wassko	nejistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	poslední slovo slité, čtení nejisté
+59	4470bbc4_0059	L	254	418	908	95	2400	1690	23 dito Pokrzt: Katerzl: O. Jan Ssyndelarž M. dorota K. Mikolassa	nejistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	23 nebo 25; konec Mikolassa přes linku nejasný
+59	4470bbc4_0059	L	360	478	783	73	2400	1690	Yyrsaka Manzl: Katerzl: S dorota Manzl: Yyrzyka Janske	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	Yyrsaka: koncové a slité s dalším slovem
+59	4470bbc4_0059	L	355	522	581	63	2400	1690	ho a Jan Mladssy Lycheg wssechni z Rich:	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	
+59	4470bbc4_0059	L	370	625	734	66	2400	1690	Pokrzt: Waczl: O. Mateg Ssestak M. anna K.	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	
+59	4470bbc4_0059	L	264	668	864	67	2400	1690	z Slawet: Rudolff Syn Jana Czegky z Slawět: S. Yyrzyk Rozum	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	Czegky: nad e tečka nebo háček
+59	4470bbc4_0059	L	374	748	749	57	2400	1690	Pokrzt: Magdl: O. Pawel Mezleczkeg M. anna K.	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	
+59	4470bbc4_0059	L	370	789	758	60	2400	1690	K. Magdl: Dworžka ze Zwole S. dorota Manzl: Jana	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	
+59	4470bbc4_0059	L	365	833	725	59	2400	1690	Janka a Waczl: Wylymecz ty 2 ze Ssestowitz.	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	
+59	4470bbc4_0059	L	370	876	739	69	2400	1690	Pokrzt: Jakub Nikliczek z aupicze M. Rozyna K.	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	
+59	4470bbc4_0059	L	370	916	725	67	2400	1690	Jan Bassek S. Yyrzyk Rozum a Mateg Negedleg	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	
+63	4470bbc4_0063	L	379	116	768	68	2400	1690	Pokrzt: Waczl: O. Waczl: Ssram M. Magdl: K Yyrzyk	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	
+63	4470bbc4_0063	L	278	151	826	57	2400	1690	z Geset: Mazek z Lhoty S. Yyrzyk trunecžek z Lhoty anna	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	Geset: e může být n
+63	4470bbc4_0063	L	374	186	601	55	2400	1690	Manzl: Matege Sspatenczky z Geset:	nejistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	Sspatenczky: cz mezi n a k nejisté
+63	4470bbc4_0063	L	278	225	869	59	2400	1690	22 dito Pokrzt: Jan O. Pawel Basse M. dorota K. Jan Merwart	nejistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	Basse: konec nejasný; Merwart dole u okraje výřezu
+63	4470bbc4_0063	L	278	257	841	62	2400	1690	z Ssest: ze Zwole S. Martin Runsstuk a Katerzl: Manzl:	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	
+63	4470bbc4_0063	L	374	294	452	47	2400	1690	Matege Nemecžka Ty 2 ze Ssest:	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	
+63	4470bbc4_0063	L	274	324	859	48	2400	1690	It: dito Pokrzt: Martin O. Waczl: Runsstuk M. Katerzl: K.	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	
+63	4470bbc4_0063	L	379	362	749	67	2400	1690	Jan Hoffman S. Katerzl: Manzl: Waczl: Ssegbala	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	
+63	4470bbc4_0063	L	384	444	739	73	2400	1690	Pokrzt: Katerzl: O. Mateg Runsstuk M. Katerzl: K.	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	
+63	4470bbc4_0063	L	384	490	763	74	2400	1690	anna Manzl: Jana Wlasska S. Yyrzyk Regchelt	nejistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	Regchelt: stěsnané u okraje, e před l nejisté
+63	4470bbc4_0063	L	374	528	754	75	2400	1690	Ty 2 z Rych: a Anna Manzl: Waczl: Kužela ze Zwole.	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	
+63	4470bbc4_0063	L	374	650	764	84	2400	1690	Kopeczkeg z Nowehodworu Ssaffarž S. Jakub Slan	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	
+63	4470bbc4_0063	L	374	700	725	67	2400	1690	skeg z Geset: Alzbeta Manzl: Jana Zawory z	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	Geset: e může být n; poslední z bledé
+63	4470bbc4_0063	L	379	782	749	61	2400	1690	Pokrzt: Anna O. Waczl: Hampel M. Ludimila K.	jistá	trenink	r8	jo-pan + claude-opus-5-6/high 2026-12-30	Ludimila: první i může být y
+56	4470bbc4_0056	R	1325	118	711	68	2400	1690	Pokrzt: dorota O. Waczl: Wylymecz M. alzbeta K.	jistá	kontrola	r8	jo-pan + claude-opus-5-6/high 2026-12-30	
+56	4470bbc4_0056	R	1325	157	715	73	2400	1690	dorota Manzl: Matege Kupky S. dorota Manzl:	jistá	kontrola	r8	jo-pan + claude-opus-5-6/high 2026-12-30	
+56	4470bbc4_0056	R	1349	199	687	79	2400	1690	Matege Merwarta a Adam Ssediweg Wsseczky	nejistá	kontrola	r8	jo-pan + claude-opus-5-6/high 2026-12-30	mezi Merwarta a Adam kaňka nebo oprava
+56	4470bbc4_0056	R	1335	257	686	74	2400	1690	Pokrzt: Mateg O. Jan Franz M. Anna K. Yyrzyk	jistá	kontrola	r8	jo-pan + claude-opus-5-6/high 2026-12-30	
+56	4470bbc4_0056	R	1335	301	725	78	2400	1690	Pergstegn S. Jan Rausek Ty 2 z Slawet: a Ludymila	nejistá	kontrola	r8	jo-pan + claude-opus-5-6/high 2026-12-30	Rausek: možná Raysek nebo Raussek; Pergstegn: r může být n
+56	4470bbc4_0056	R	1340	340	456	67	2400	1690	Manzl: Matege Krzeczka z Roh:	nejistá	kontrola	r8	jo-pan + claude-opus-5-6/high 2026-12-30	Krzeczka: písmena rze nejasná
+56	4470bbc4_0056	R	1340	379	710	80	2400	1690	Pokrzt: dorota O. Mikolass Ssaffarž M. Magdl: K.	jistá	kontrola	r8	jo-pan + claude-opus-5-6/high 2026-12-30	
+56	4470bbc4_0056	R	1340	426	710	77	2400	1690	Ludymila Manzl: Matege Krzeczka Mariana Manzl	nejistá	kontrola	r8	jo-pan + claude-opus-5-6/high 2026-12-30	Krzeczka nejasné, prosvítá rub; konec u okraje
+56	4470bbc4_0056	R	1335	471	715	74	2400	1690	Jana Kaßnara a Jan Franz Wsseczky z Roheni	nejistá	kontrola	r8	jo-pan + claude-opus-5-6/high 2026-12-30	konec řádku u okraje nejasný
+56	4470bbc4_0056	R	1340	505	672	74	2400	1690	Pokrzt: Anna O. Jan Kunart M. Katerzl:	nejistá	kontrola	r8	jo-pan + claude-opus-5-6/high 2026-12-30	na pravém okraji zřejmě začátek dalšího K
+61	4470bbc4_0061	L	235	116	884	61	2400	1690	22. dito Pokrzt: Jirzyk. O. Mateg Czerneg. M. Maria	jistá	kontrola	r8	jo-pan + claude-opus-5-6/high 2026-12-30	Jirzyk: y může být i
+61	4470bbc4_0061	L	370	162	758	72	2400	1690	K. Girzik. Borzek. S. Martin Tlaskal, Katerz	nejistá	kontrola	r8	jo-pan + claude-opus-5-6/high 2026-12-30	Girzik: G nebo J; konec Katerz u okraje
+61	4470bbc4_0061	L	374	208	745	59	2400	1690	Manzl: Jirzika Ssrama. Wsseczky. z gesenitz	nejistá	kontrola	r8	jo-pan + claude-opus-5-6/high 2026-12-30	poslední slovo slité u okraje a překryté
+61	4470bbc4_0061	L	379	252	740	64	2400	1690	Pokrzt: Mateg. O. Martin Rundtsstuk	nejistá	kontrola	r8	jo-pan + claude-opus-5-6/high 2026-12-30	konec příjmení překrytý tahem z horního řádku
+61	4470bbc4_0061	L	365	302	763	62	2400	1690	M. Anna. K. Mateg. Nemeczek. S. Jan Krisst	nejistá	kontrola	r8	jo-pan + claude-opus-5-6/high 2026-12-30	konec příjmení slitý u okraje
+61	4470bbc4_0061	L	370	345	753	58	2400	1690	Alzbeta. Manzl: Waczl: wilymcze. wssecz	nejistá	kontrola	r8	jo-pan + claude-opus-5-6/high 2026-12-30	poslední slovo slité u okraje
+61	4470bbc4_0061	L	245	411	874	73	2400	1690	29 dito Pokrzt: Jan. O. Jirzik Czerneg. M. Magdl:	jistá	kontrola	r8	jo-pan + claude-opus-5-6/high 2026-12-30	
+61	4470bbc4_0061	L	250	453	873	78	2400	1690	z Podwes: K. Jan hromatka. z Mescze. S. Jakub. slancze	nejistá	kontrola	r8	jo-pan + claude-opus-5-6/high 2026-12-30	poslední slovo nejisté (slansky?); první z u okraje
+61	4470bbc4_0061	L	374	496	740	69	2400	1690	z gesenitz. Mariana. Manzl: Jana. Kopeczk	nejistá	kontrola	r8	jo-pan + claude-opus-5-6/high 2026-12-30	konec posledního slova rozmazaný
+61	4470bbc4_0061	L	283	621	826	65	2400	1690	2 dito Pokrzt: dorota O. Yyrzyk Bartak M. Maria	nejistá	kontrola	r8	jo-pan + claude-opus-5-6/high 2026-12-30	číslice na okraji 2 nebo 7
