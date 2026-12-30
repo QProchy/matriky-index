@@ -1,0 +1,14 @@
+archiv: "soalitomerice"
+kniha: "1261cfe24ad--7dfb"
+nazev: "O Trmice (Türmitz) 1890–1906, sign. 168/58, inv. č. 10321"
+druh: "matrika"
+signatura: "168/58"
+farnost: "Trmice"
+roky: "1890–1906"
+obsah: "oddaní, německy; snímek = pořadí snímku na portálu; zápis jde přes obě strany, vedený je pod L"
+url: "https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:-1b1ffbd2:1261cfe24ad:-7dfb"
+poznamka: "celé snímky; ne celá kniha"
+precteno_cele:
+  - snimky: "60–68"
+    typ: O
+    cetl: "claude-opus-5-6/medium 2026-12-30 (z rodokmenu)"
