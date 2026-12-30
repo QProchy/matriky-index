@@ -1370,7 +1370,7 @@ function poGrafech(Z) {
 
 const TYP_STATISTIKY = { N: "narození, křty", O: "sňatky", Z: "úmrtí, pohřby", S: "soupisy, sčítání", P: "převody gruntů", K: "katastrální mapy", J: "jiné" };
 
-async function statistiky() {
+async function statistiky(oddil) {
   app.innerHTML = `<div class="panel">Načítám statistiky…</div>`;
   const nove = { cache: "no-cache" };
   const [S, G] = await Promise.all([fetch("data/statistiky.json", nove).then(r => r.json()),
@@ -1422,7 +1422,7 @@ async function statistiky() {
         z.modely_effort.map(([m, c]) => [esc(m), soucet(c), ...z.efforty.map(e => c[e] || "")]))}
       <p class="small muted">Effort říká, jak dlouho model nad zápisem přemýšlí (low až max): vyšší čte pečlivěji
         a stojí víc tokenů. „Jiný model“ jsou Gemini, DeepSeek a podobné.</p></details></div>
-    <div class="panel"><details class="tabulky"><summary>Strojové čtení a pokusy o doladění modelu</summary>
+    <div class="panel"><details class="tabulky" id="strojove-cteni"><summary>Strojové čtení a pokusy o doladění modelu</summary>
       <p class="small">Kniha může mít víc čtení různými nástroji (<a href="${gh}">co který nástroj je</a>). První tabulka sčítá
         všechna čtení, takže stranu přečtenou dvakrát počítá dvakrát. Druhá počítá každou stranu jednou, podle jejího
         hlavního čtení: toho s nejvyšší změřenou přesností, bez měření doladěný model, startovní model, Transkribus,
@@ -1495,6 +1495,8 @@ async function statistiky() {
     return `týden od ${od}: <b>${num(zapisu)}</b> zápisů${radku ? `, ${num(radku)} přepsaných řádků` : ""}`;
   });
   if (Z) poGrafech(Z);
+  const cil = oddil && document.getElementById(oddil);
+  if (cil) { cil.open = true; cil.scrollIntoView(); }
 }
 
 // Kde čtenář na stránce byl (posun, rozbalené oddíly, filtr knih nebo zápisů), si pamatuje její záznam v historii:
@@ -1538,7 +1540,7 @@ function zobraz(h) {
   if (h === "mapa" || h.startsWith("mapa?")) return precteno(h.slice(5));
   if (h === "knihy") return precteno("", true);
   if (h === "radky") return location.replace("cist.html#radky");
-  if (h === "statistiky") return statistiky();
+  if (h === "statistiky" || h.startsWith("statistiky/")) return statistiky(h.slice(11));  // #statistiky/strojove-cteni
   if (h.startsWith("misto/")) return sDaty(() => nactiMisto(h.slice(6)), () => misto(h.slice(6)));
   if (h.startsWith("kniha/")) {
     // ?cteni=<soubor> vybere strojové čtení, např. doladěný model ze stránky výsledku přepisu (cist.html)

@@ -8,6 +8,11 @@ Index nepoužívá jeden nástroj. Kniha může mít víc **čtení**, každé v
 s jeho polohou na snímku) a `stranky-<čtení>.tsv`; v `kniha.yaml` je u každého nástroj, model a datum. Žádné čtení
 se nepřepisuje ani nemaže, další se přidá vedle.
 
+**Aktuální čísla ze všech knih** jsou na webu, v kapitole
+[Strojové čtení a pokusy o doladění modelu](https://pe-pan.github.io/matriky-index/#statistiky/strojove-cteni): počty čtení,
+knih, stran a řádků podle nástroje, pokrytí a tabulka všech pokusů o doladění, i neúspěšných, s přesností každého modelu.
+Počítají se z dat při každém sestavení webu. Tady je k nim výklad: pojmy, nástroje, shrnutí podle písma a doporučení.
+
 ## Pojmy
 
 | pojem | význam |
@@ -35,7 +40,7 @@ se nepřepisuje ani nemaže, další se přidá vedle.
 | [TrOCR pro kurent](https://huggingface.co/dh-unibe/trocr-kurrent) | Universität Bern (dh-unibe) | doladěný na ruku písaře na německém kurentu 19. století, kde PP-OCRv6 nestačí | `ocr-trocr-<kniha>-<ruka>.tsv`; zkušební čtení bez doladění `ocr-trocr-kurrent*.tsv` |
 | Claude | Anthropic | nečte plošně: přepisuje řádky pro doladění, čte celé zápisy a zásahy ve strojovém textu (`precteno.tsv`) | – |
 
-Kolik knih a stran má které čtení, ukazují [statistiky](https://pe-pan.github.io/matriky-index/#statistiky).
+Kolik knih a stran má které čtení, ukazují [statistiky](https://pe-pan.github.io/matriky-index/#statistiky/strojove-cteni).
 
 ## Jak funguje doladěný model
 
@@ -64,7 +69,7 @@ startovním modelem ten. Postup krok za krokem popisuje [CTENI-KNIHY.md](../CTEN
 ## Výsledky pokusů
 
 Stav k 19. 12. 2026. Pokusy o doladění od prosince 2026, i neúspěšné, jsou v `doladeni.tsv` knih a v tabulce na
-stránce [statistik](https://pe-pan.github.io/matriky-index/#statistiky); starší (Litomyšl 1314, Malý Bor 02, Opočno
+stránce [statistik](https://pe-pan.github.io/matriky-index/#statistiky/strojove-cteni); starší (Litomyšl 1314, Malý Bor 02, Opočno
 120-1) jen tady. Tady je shrnutí podle písma.
 
 **Výhrady:** kontrolních řádků bývá 7–41, nejčastěji 14–20, jeden bod přesnosti je pár znaků a čísla jsou orientační (chyba několik
