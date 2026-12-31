@@ -2,13 +2,13 @@
 
 Stav k 31. 12. 2026 (generuje `python tools/prehled.py`).
 
-- **6497 knih** (matrika 6267, sčítání lidu 116, pozemková kniha 47, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
+- **6499 knih** (matrika 6269, sčítání lidu 116, pozemková kniha 47, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
 - **40 071 stran** převedených strojově (PERO OCR), **7 678 057 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **483 890 zápisů přečtených očima**: narození 204278, sňatky 76748, úmrtí 156545, převody gruntů 1700, soupisy 6054, katastrální mapy 42, jiné 38523
+- **493 363 zápisů přečtených očima**: narození 204624, sňatky 76748, úmrtí 157047, převody gruntů 1700, soupisy 6054, katastrální mapy 42, jiné 47148
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
-## SOA Plzeň – Porta fontium (814)
+## SOA Plzeň – Porta fontium (816)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
 |---|---|---|--:|--:|---|
@@ -607,7 +607,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Rokycany 23, Matrika oddaných Index oddaných](https://www.portafontium.eu/register/soap-pn/rokycany-23) | matrika |  |  |  | 3 (O 3) |
 | [Rokycany 27, Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/rokycany-27) | matrika |  |  |  | 1 (Z 1) |
 | [Rokycany 31, Matrika zemřelých Index zemřelých](https://www.portafontium.eu/register/soap-pn/rokycany-31) | matrika |  |  |  | 2 (Z 2) |
-| [Rokycany 32, Matrika zemřelých Index zemřelých](https://www.portafontium.eu/register/soap-pn/rokycany-32) | matrika |  |  |  | 12 (Z 12) |
+| [Rokycany 32, Matrika zemřelých Index zemřelých](https://www.portafontium.eu/register/soap-pn/rokycany-32) | matrika |  |  |  | 514 (Z 514) |
 | [Rokycany 36, Matrika narozených Index narozených](https://www.portafontium.eu/register/soap-pn/rokycany-36) | matrika |  |  |  | 1 (N 1) |
 | [Rokycany 38, Matrika narozených Index narozených](https://www.portafontium.eu/register/soap-pn/rokycany-38) | matrika |  |  |  | 3 (N 3) |
 | [Rokycany 40, Matrika zemřelých Index zemřelých](https://www.portafontium.eu/register/soap-pn/rokycany-40) | matrika |  |  |  | 6 (Z 6) |
@@ -637,7 +637,9 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Starý Plzenec 04, Matrika narozených, oddaných a zemřelých](https://www.portafontium.eu/register/soap-pn/stary-plzenec-04) | matrika |  |  |  | 2 (N 2) |
 | [Starý Plzenec 05, Matrika narozených, oddaných a zemřelých](https://www.portafontium.eu/register/soap-pn/stary-plzenec-05) | matrika |  |  |  | 2 (N 1 Z 1) |
 | [Starý Plzenec 07 (N 1782–1814)](https://www.portafontium.eu/register/soap-pn/stary-plzenec-07) | matrika | 1782–1814 |  |  | 2 (N 2) |
+| [Starý Plzenec 13, Matrika narozených](https://www.portafontium.eu/register/soap-pn/stary-plzenec-13) | matrika | 1809–1857 |  |  | 346 (N 346) |
 | [Starý Plzenec 45](https://www.portafontium.eu/register/soap-pn/stary-plzenec-45) | matrika | 1708–1945 |  |  | 46 (O 46) |
+| [Starý Plzenec 46](https://www.portafontium.eu/register/soap-pn/stary-plzenec-46) | matrika | 1708–1944 |  |  | 8625 (J 8625) |
 | [Stod 02](https://www.portafontium.eu/register/soap-pn/stod-02) | matrika | 1724–1750 |  |  | 182 (O 182) |
 | [Stod 03, Matrika narozených Index narozených](https://www.portafontium.eu/register/soap-pn/stod-03) | matrika |  |  |  | 2 (N 2) |
 | [Stod 04, Matrika oddaných](https://www.portafontium.eu/register/soap-pn/stod-04) | matrika |  |  |  | 2 (O 2) |
