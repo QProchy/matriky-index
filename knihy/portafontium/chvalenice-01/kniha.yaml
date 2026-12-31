@@ -2,5 +2,10 @@ archiv: "portafontium"
 kniha: "chvalenice-01"
 nazev: "Chválenice 01, Matrika narozených"
 url: "https://www.portafontium.eu/register/soap-pn/chvalenice-01"
-obsah: "snímek = číslo snímku na portálu"
-poznamka: "zápisy přečtené při práci na rodokmenu; jen vybrané zápisy, ne celá kniha"
+roky: "1717–1745"
+obsah: "křty 1717–1732 (snímky 3–162), oddíl nemanželských dětí 1717–1745 (snímky 162–170); snímek = číslo snímku na portálu"
+poznamka: "některé nemanželské děti jsou zapsané dvakrát, v hlavním oddíle i v oddíle nemanželských; otce pak jmenuje jen hlavní oddíl"
+precteno_cele:
+  - snimky: "3–170"
+    typ: N
+    cetl: chalda + claude-opus-5-6/medium 2026-12-31
