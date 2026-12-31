@@ -2,9 +2,9 @@
 
 Stav k 31. 12. 2026 (generuje `python tools/prehled.py`).
 
-- **6495 knih** (matrika 6265, sčítání lidu 116, pozemková kniha 47, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
+- **6496 knih** (matrika 6266, sčítání lidu 116, pozemková kniha 47, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
 - **40 071 stran** převedených strojově (PERO OCR), **7 678 057 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **481 964 zápisů přečtených očima**: narození 203823, sňatky 76094, úmrtí 155728, převody gruntů 1700, soupisy 6054, katastrální mapy 42, jiné 38523
+- **483 542 zápisů přečtených očima**: narození 204278, sňatky 76400, úmrtí 156545, převody gruntů 1700, soupisy 6054, katastrální mapy 42, jiné 38523
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -5655,7 +5655,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Josefský katastr 1787–1789, Babolky (obec Chlum, panství Letovice, Jihlavský kraj) – DGS 105918481, 121 snímků](https://www.familysearch.org/search/film/105918481) | pozemková kniha | 1787–1789 |  |  | 1 (K 1) |
 | [Babolky, stabilní katastr 1826 (D10, B00036) – protokoly parcel, DGS 106430968, 51 snímků](https://www.familysearch.org/search/film/106430968) | pozemková kniha | 1826 |  |  | 1 (K 1) |
 
-## Zemský archiv v Opavě (820)
+## Zemský archiv v Opavě (821)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
 |---|---|---|--:|--:|---|
@@ -5805,6 +5805,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [O Trojanovice (farnost Frenštát p. R.) 1867–1896, sign. P IV 42, inv. č. 1431](https://digi.archives.cz/da/permalink/be85f9a0-f13c-102f-8255-0050568c0263) | matrika |  |  |  | 1 (O 1) |
 | [N, Z, O Albrechtičky, Sedlnice, Mošnov, Nová Horka 1750–1784, sign. P XII 7](https://digi.archives.cz/da/permalink?xid=be862664-f13c-102f-8255-0050568c0263) | matrika | 1750–1784 |  |  | 15 (O 15) |
 | [N Kateřinice 1831–1874, sign. P XIV 8](https://digi.archives.cz/da/permalink?xid=be863712-f13c-102f-8255-0050568c0263) | matrika | 1831–1874 |  |  | 32 (N 32) |
+| [O Kateřinice 1785–1863, sign. P XIV 9](https://digi.archives.cz/da/permalink?xid=be863780-f13c-102f-8255-0050568c0263) | matrika | 1785–1863 |  |  | 146 (O 146) |
 | [N Koloredov 1791–1842, ř.-kat. farní úřad Místek, sign. M I 22, inv. č. 1596](https://digi.archives.cz/da/permalink?xid=be864bda-f13c-102f-8255-0050568c0263) | matrika | 1791–1842 |  |  | 10 (N 10) |
 | [N Koloredov 1843–1868, ř.-kat. farní úřad Místek, sign. M I 23, inv. č. 1597](https://digi.archives.cz/da/permalink?xid=be864c52-f13c-102f-8255-0050568c0263) | matrika | 1843–1868 |  |  | 4 (N 4) |
 | [O Koloredov 1850–1899, ř.-kat. farní úřad Místek, sign. M I 26, inv. č. 1600](https://digi.archives.cz/da/permalink?xid=be864da6-f13c-102f-8255-0050568c0263) | matrika |  |  |  | 1 (O 1) |
@@ -5828,7 +5829,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [N Vítkovice 1784–1842, sign. MO VII 1, inv. č. 1920](https://digi.archives.cz/da/permalink/be86ee50-f13c-102f-8255-0050568c0263) | matrika | 1784–1842 |  |  | 1 (N 1) |
 | [O Vítkovice 1784–1852, sign. MO VII 5](https://digi.archives.cz/da/permalink/be86f026-f13c-102f-8255-0050568c0263) | matrika | 1784–1852 |  |  | 1 (O 1) |
 | [Z Nový Jičín 1861–1896, sign. NJ I 36, inv. č. 2006](https://digi.archives.cz/da/permalink?xid=be871876-f13c-102f-8255-0050568c0263) | matrika | 1861–1896 |  |  | 15 (Z 15) |
-| [N Hukovice 1784–1841, sign. NJ IV 1](https://digi.archives.cz/da/permalink?xid=be87246a-f13c-102f-8255-0050568c0263) | matrika | 1784–1841 |  |  | 83 (N 83) |
+| [N Hukovice 1784–1841, sign. NJ IV 1](https://digi.archives.cz/da/permalink?xid=be87246a-f13c-102f-8255-0050568c0263) | matrika | 1784–1841 |  |  | 229 (N 229) |
 | [N Hukovice 1842–1880, sign. NJ IV 2](https://digi.archives.cz/da/permalink?xid=be8724d8-f13c-102f-8255-0050568c0263) | matrika | 1842–1880 |  |  | 11 (N 11) |
 | [Z Hukovice 1784–1873, sign. NJ IV 3, inv. č. 2031, s rejstříkem](https://digi.archives.cz/da/permalink?xid=be872546-f13c-102f-8255-0050568c0263) | matrika |  |  |  | 475 (Z 475) |
 | [O Hukovice 1784–1897, sign. NJ IV 4, inv. č. 2032](https://digi.archives.cz/da/permalink?xid=be8725be-f13c-102f-8255-0050568c0263) | matrika |  |  |  | 37 (O 37) |
@@ -5885,7 +5886,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [O Zubří 1807–1868, sign. VM XIII 5, inv. č. 2360](https://digi.archives.cz/da/permalink?xid=be87ccb2-f13c-102f-8255-0050568c0263) | matrika | 1807–1868 |  |  | 126 (O 126) |
 | [Z Zubří 1807–1865, sign. VM XIII 6, inv. č. 2361](https://digi.archives.cz/da/permalink?xid=be87cd34-f13c-102f-8255-0050568c0263) | matrika | 1807–1865 |  |  | 967 (Z 967) |
 | [Z Zubří 1866–1891, sign. VM XIII 10, inv. č. 2365](https://digi.archives.cz/da/permalink?xid=be87cf00-f13c-102f-8255-0050568c0263) | matrika |  |  |  | 56 (Z 56) |
-| [Zubří (fara), I-N, I-O, I-Z Zubří, Vidče 1820–1915, sign. VM XIII 11, inv. č. 2366](https://digi.archives.cz/da/permalink/be87cf6e-f13c-102f-8255-0050568c0263) | matrika | 1820–1915 |  |  | 1711 (Z 1711) |
+| [Zubří (fara), I-N, I-O, I-Z Zubří, Vidče 1820–1915, sign. VM XIII 11, inv. č. 2366](https://digi.archives.cz/da/permalink/be87cf6e-f13c-102f-8255-0050568c0263) | matrika | 1820–1915 |  |  | 2997 (N 309 O 160 Z 2528) |
 | [N + I-N Hovězí 1875–1897, ř.-kat. fara Hovězí, latinský opis („pro usibus ecclesiasticis“), sign. Vs IV 11, inv. č. 2422](https://digi.archives.cz/da/permalink/be87ecd8-f13c-102f-8255-0050568c0263) | matrika | 1875–1897 |  |  | 2 (N 2) |
 | [NOZ Liptál (katolická fara) 1760–1784, sign. Vs V 2 (Liptál, Lhota u Vsetína, Rokytnice, Seninka); křty 1764 = sn. 19–21, 1775 = sn. 60–61, od ~1771 i oddíl Seninka](https://digi.archives.cz/da/permalink/be87f08e-f13c-102f-8255-0050568c0263) | matrika | 1760–1784 |  |  | 2 (N 2) |
 | [Z Liptál (katolická fara) 1784–1829, sign. Vs V 9 (oddíly Liptál, Lhota u Vsetína, Seninka; zapsáni i evangelíci); rejstřík Vs V 10 (po písmenech, chronologicky; K = sn. 23–24). Oddíl Seninka: str. 8–](https://digi.archives.cz/da/permalink/be87f3cc-f13c-102f-8255-0050568c0263) | matrika | 1784–1829 |  |  | 3 (Z 3) |
