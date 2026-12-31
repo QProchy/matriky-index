@@ -5,7 +5,7 @@ roky: "1622–1661"
 obsah: "N Litomyšl a okolí 1622–6.1661, tabulka (den, dítě, otec, matka, místo, kmotři), měsíc v prvním sloupci, rok v záhlaví nebo na okraji strany; sn. 370 = pag. 650/651 (V 1652), 407 = 724/725 (XI–XII 1656); stránka vpravo ≈ 2 × snímek − 89; rejstřík ve sign. 1334–1336; kód zipu JJGE7NGO, 450 snímků; snímek = pořadí snímku v ARON"
 snimku: 450
 url: "https://aron.vychodoceskearchivy.cz/apu/3add3a6b-1699-48a0-8b7e-c644cb3919db"
-poznamka: "X 1657 – VI 1661 (sn. 415–450) prohlédnuto celé ve sloupcích dítě, otec, matka, místo; vypsány jen vybrané zápisy"
+poznamka: "X 1657 – VI 1661 (sn. 415–450) prohlédnuto celé ve sloupcích dítě, otec, matka, místo; vypsány jen vybrané zápisy; křty z Chmelíka 1626–1652 dohledány přes strojový text (kniha 1622–1657 neprošla očima celá), zápisů z Chmelíka tedy může být víc (claude-opus-5-6/high, 2026-12-31)"
 import:
   prefix: "lit1295"
   delitel: 1
