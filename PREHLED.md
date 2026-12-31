@@ -2,9 +2,9 @@
 
 Stav k 31. 12. 2026 (generuje `python tools/prehled.py`).
 
-- **6513 knih** (matrika 6274, sčítání lidu 116, pozemková kniha 56, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
+- **6514 knih** (matrika 6275, sčítání lidu 116, pozemková kniha 56, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
 - **40 121 stran** převedených strojově (PERO OCR), **7 680 826 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **494 621 zápisů přečtených očima**: narození 205475, sňatky 76779, úmrtí 157382, převody gruntů 1721, soupisy 6054, katastrální mapy 42, jiné 47168
+- **494 623 zápisů přečtených očima**: narození 205475, sňatky 76781, úmrtí 157382, převody gruntů 1721, soupisy 6054, katastrální mapy 42, jiné 47168
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -838,7 +838,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Žinkovy 12](https://www.portafontium.eu/register/soap-pn/zinkovy-12) | matrika | 1740–1784 |  |  | 9 (J 9) |
 | [Zvíkovec 07, Matrika oddaných Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/zvikovec-07) | matrika | 1687–1765 |  |  | 1 (O 1) |
 
-## SOA Zámrsk – Východočeské archivy (ARON) (1693)
+## SOA Zámrsk – Východočeské archivy (ARON) (1694)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
 |---|---|---|--:|--:|---|
@@ -1145,7 +1145,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sbírka matrik Východočeského kraje, sign.: 57-5370 (poř.č. 3983), 1678-1734 – římskokatolická matrika NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, farnost Chomutice (Chomutice, Chomutičky, Nevratice, Obora) a filiální obvod Ohnišťany (Ohnišťany, Staré Smrkovice, Šaplava) + filiální obvod Sobčice (Ostroměř, Podh](https://aron.vychodoceskearchivy.cz/apu/2efcee32-2c70-4960-a5b7-56d34b9ce8ce) | matrika | 1678–1734 |  |  | 5 (N 5) |
 | [Sbírka matrik Východočeského kraje, sign.: R 16-8 (poř.č. 13425), 11.1790-1832](https://aron.vychodoceskearchivy.cz/apu/2f1883eb-632c-405b-8e26-8e1e672320b9) | matrika | 1790–1832 |  |  | 1 (O 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 115-21 (poř.č. 8025), 1851-1870 – římskokatolická matrika ODDANÝCH, římskokatolický index ODDANÝCH, Chudonice (2.1851-10.1870), Bydžovská Lhotka (2.1852-2.1870), Libeň + Měník (2.1851-11.1870), Vysočany (2.1851-5.1869), Zábědov (5.1851-11.1870), Zachrašťany (do 11.1870), Zadražany (3.1851-11.1870)](https://aron.vychodoceskearchivy.cz/apu/2f28a95f-26e2-4235-b772-9f553ecf9692) | matrika | 1851–1870 |  |  | 2 (O 2) |
-| [Sbírka matrik Východočeského kraje, sign.: 1213 (poř.č. 1365), 1745-1772](https://aron.vychodoceskearchivy.cz/apu/2f92623e-2b04-49bb-9f62-94833c7b14d9) | matrika | 1745–1772 |  |  | 12 (N 7 Z 5) |
+| [Sbírka matrik Východočeského kraje, sign.: 1213 (poř.č. 1365), 1745-1772](https://aron.vychodoceskearchivy.cz/apu/2f92623e-2b04-49bb-9f62-94833c7b14d9) | matrika | 1745–1772 |  |  | 13 (N 7 O 1 Z 5) |
 | [Sbírka matrik Východočeského kraje, sign.: 20-4072 (poř.č. 1100), 1877-1900](https://aron.vychodoceskearchivy.cz/apu/2fc3e1d4-a2c7-4ef4-9844-147c1f10803c) | matrika |  |  |  | 17 (N 17) |
 | [Sbírka matrik Východočeského kraje, sign.: 6-3 (poř.č. 236), 1768-1784](https://aron.vychodoceskearchivy.cz/apu/2fccc1c0-a07c-4c5f-a507-82be2e57bb2e) | matrika | 1768–1784 |  |  | 17 (N 5 O 6 Z 6) |
 | [Sbírka matrik Východočeského kraje, sign.: 5168 (poř.č. 9628), 1768-1785](https://aron.vychodoceskearchivy.cz/apu/2fdbb680-d5fd-4a40-86ef-4c01971c6989) | matrika | 1768–1785 |  |  | 2 (N 2) |
@@ -2414,6 +2414,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Nový Hradec Králové N 1895–1920, sign. 116-6713](https://aron.vychodoceskearchivy.cz/apu/efa0e018-ee28-445b-bf84-aabccc15c0e1) | matrika | 1895–1920 |  |  | 1 (N 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 1278 – Janov N + rejstřík 1830–1856 (kód JKAZGWGL)](https://aron.vychodoceskearchivy.cz/apu/efb08a08-724b-42d9-8c23-2688ec0c0b18) | matrika | 1830–1856 |  |  | 8 (J 1 N 7) |
 | [Sbírka matrik Východočeského kraje, sign.: 1838 (poř.č. 9335), 1823-1836](https://aron.vychodoceskearchivy.cz/apu/eff36f11-712e-4329-8d1c-58bed81ff302) | matrika | 1823–1836 |  |  | 1 (N 1) |
+| [Sbírka matrik Východočeského kraje, sign.: 1344 (poř.č. 7286), 1682-1752](https://aron.vychodoceskearchivy.cz/apu/f0101ef5-ef65-4c9d-acb5-1c1fba6475a6) | matrika | 1682–1752 |  |  | 1 (O 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 42A-4835 (poř.č. 1453), 2.1812-10.1894](https://aron.vychodoceskearchivy.cz/apu/f05400c4-3d23-44db-aa20-48196a880d47) | matrika |  |  |  | 3 (N 3) |
 | [Sbírka matrik Východočeského kraje, sign.: 190-7 (poř.č. 12983), 1788-1807 – římskokatolická matrika NAROZENÝCH, římskokatolický index NAROZENÝCH, Chroustov, Dubečno (do 1.1807), Dvořiště (od 2.1788), Osek (do 11.1806), Židovice (do 11.1807)](https://aron.vychodoceskearchivy.cz/apu/f071a45a-817d-4028-8493-ecce0fb0f389) | matrika | 1788–1807 |  |  | 5 (N 5) |
 | [Sbírka matrik Východočeského kraje, sign.: 14-3863 (poř.č. 713), 1828-1880](https://aron.vychodoceskearchivy.cz/apu/f0b2c416-ff31-4026-9016-9dfed7b5e726) | matrika | 1828–1880 |  |  | 1 (N 1) |
