@@ -1,0 +1,23 @@
+archiv: "zaopava"
+kniha: "be87cf6e"
+nazev: "Zubří (fara), I-N, I-O, I-Z Zubří, Vidče 1820–1915, sign. VM XIII 11, inv. č. 2366"
+druh: "matrika"
+signatura: "VM XIII 11"
+farnost: "Zubří (Zubří, Vidče)"
+roky: "1820–1915"
+obsah: "rejstříky narozených, oddaných a zemřelých, německy, později česky; čtyři bloky na snímku, sloupce rok, jméno, strana v knize Zubří, strana v knize Vidče; po písmenech a v nich po letech; zemřelí K sn. 162–168 (1820–1917), M od sn. 172; od roku 1866 je v Zubří nová kniha s novým číslováním stran; snímek = pořadové číslo snímku v prohlížeči Digitální badatelny ZA Opava"
+url: "https://digi.archives.cz/da/permalink/be87cf6e-f13c-102f-8255-0050568c0263"
+poznamka: "rejstřík uvádí jen rok, jméno a stranu; úplně přečteny snímky 162–168 a 172–174; L/R = levá/pravá strana"
+precteno_cele:
+  - snimky: "162–163"
+    typ: Z
+    cetl: "claude-opus-5-6/medium 2026-12-31 (z rodokmenu)"
+  - snimky: "164–166"
+    typ: Z
+    cetl: "claude-opus-5-6/medium 2026-12-31 (z rodokmenu)"
+  - snimky: "167–168"
+    typ: Z
+    cetl: "claude-opus-5-6/medium 2026-12-31 (z rodokmenu)"
+  - snimky: "172–174"
+    typ: Z
+    cetl: "claude-opus-5-6/medium 2026-12-31 (z rodokmenu)"
