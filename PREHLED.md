@@ -1,10 +1,10 @@
 # Přehled indexu
 
-Stav k 30. 12. 2026 (generuje `python tools/prehled.py`).
+Stav k 31. 12. 2026 (generuje `python tools/prehled.py`).
 
-- **6486 knih** (matrika 6261, sčítání lidu 111, pozemková kniha 47, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
+- **6493 knih** (matrika 6263, sčítání lidu 116, pozemková kniha 47, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
 - **40 071 stran** převedených strojově (PERO OCR), **7 678 057 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **478 178 zápisů přečtených očima**: narození 201830, sňatky 76032, úmrtí 154008, převody gruntů 1700, soupisy 6043, katastrální mapy 42, jiné 38523
+- **478 209 zápisů přečtených očima**: narození 201837, sňatky 76036, úmrtí 154017, převody gruntů 1700, soupisy 6054, katastrální mapy 42, jiné 38523
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -4116,7 +4116,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [DEJ N7 O4 Z3 1800–1840 – fara Dejvice, Lysolaje](https://katalog.ahmp.cz/pragapublica/permalink?xid=FD11D92A50274F529AC18A0202EB7AD4) | matrika | 1800–1840 |  |  | 1 (N 1) |
 | [Praha Holešovice, kostel sv. Antonína, HOL O4, kniha oddaných 1908–1911](https://katalog.ahmp.cz/pragapublica/permalink?xid=FEB65928A8164A179838C257B63211E9) | matrika | 1908–1911 |  |  | 1 (O 1) |
 
-## Moravský zemský archiv – Acta Publica (1179)
+## Moravský zemský archiv – Acta Publica (1181)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
 |---|---|---|--:|--:|---|
@@ -4811,8 +4811,8 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Z Želetice 1784–1822, kniha č. 6076 (kód B06747; po obcích: Želetice sn. 19–57 + index 58–73, Nenkovice 73–134, Stavěšice 135–187, Strážovice 188–244, Dražůvky 245–273 + index 274–288; Dražůvky 1810–1](https://www.mza.cz/actapublica/matrika/detail/5425) | matrika | 1784–1822 |  |  | 1 (Z 1) |
 | [Matriky, kniha č. 15539 (fara Doubravník), 1785-1857](https://www.mza.cz/actapublica/matrika/detail/5446) | matrika |  |  |  | 1 (O 1) |
 | [N, O, Z Bohuslavice u Konice 1658–1706, kniha 8737](https://www.mza.cz/actapublica/matrika/detail/5477) | matrika | 1658–1706 |  |  | 52 (N 28 O 13 Z 11) |
-| [N, O, Z Bohuslavice u Konice 1707–1745, kniha 8738](https://www.mza.cz/actapublica/matrika/detail/5478) | matrika | 1707–1745 |  |  | 33 (N 17 O 9 Z 7) |
-| [N, O, Z Bohuslavice u Konice 1746–1803, kniha 8739](https://www.mza.cz/actapublica/matrika/detail/5479) | matrika | 1746–1803 |  |  | 25 (N 5 O 7 Z 13) |
+| [N, O, Z Bohuslavice u Konice 1707–1745, kniha 8738](https://www.mza.cz/actapublica/matrika/detail/5478) | matrika | 1707–1745 |  |  | 35 (N 17 O 9 Z 9) |
+| [N, O, Z Bohuslavice u Konice 1746–1803, kniha 8739](https://www.mza.cz/actapublica/matrika/detail/5479) | matrika | 1746–1803 |  |  | 30 (N 5 O 7 Z 18) |
 | [N Bohuslavice u Konice 1786–1812, kniha 8740 (M 861, sv. IV)](https://www.mza.cz/actapublica/matrika/detail/5480) | matrika | 1786–1812 |  |  | 6 (N 6) |
 | [N Bohuslavice u Konice 1811–1828, kniha 8741](https://www.mza.cz/actapublica/matrika/detail/5481) | matrika | 1811–1828 |  |  | 5 (N 5) |
 | [N Bohuslavice u Konice 1828–1845, kniha 8742](https://www.mza.cz/actapublica/matrika/detail/5482) | matrika | 1828–1845 |  |  | 3 (N 3) |
@@ -4820,14 +4820,16 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [O Bohuslavice u Konice 1786–1827, kniha 8748](https://www.mza.cz/actapublica/matrika/detail/5485) | matrika | 1786–1827 |  |  | 6 (O 6) |
 | [O Bohuslavice u Konice 1828–1853, kniha 8749](https://www.mza.cz/actapublica/matrika/detail/5486) | matrika | 1828–1853 |  |  | 4 (O 4) |
 | [O Bohuslavice u Konice 1854–1887, kniha 8750](https://www.mza.cz/actapublica/matrika/detail/5487) | matrika | 1854–1887 |  |  | 5 (O 5) |
-| [Z Bohuslavice u Konice 1786–1827, kniha 8753](https://www.mza.cz/actapublica/matrika/detail/5488) | matrika | 1786–1827 |  |  | 8 (Z 8) |
+| [Z Bohuslavice u Konice 1786–1827, kniha 8753](https://www.mza.cz/actapublica/matrika/detail/5488) | matrika | 1786–1827 |  |  | 10 (Z 10) |
 | [Z Bohuslavice u Konice 1828–1857, kniha 8754](https://www.mza.cz/actapublica/matrika/detail/5489) | matrika | 1828–1857 |  |  | 7 (Z 7) |
 | [Z Bohuslavice u Konice 1858–1887, kniha 8755](https://www.mza.cz/actapublica/matrika/detail/5490) | matrika | 1858–1887 |  |  | 2 (Z 2) |
 | [N Brodek u Prostějova 1849–1875 (fara Brodek u Prostějova, kniha 8786)](https://www.mza.cz/actapublica/matrika/detail/5512) | matrika | 1849–1875 |  |  | 1 (N 1) |
 | [Sbírka matrik, kniha 8857 (Drahany), N 1706–1772, O 1705–1772, Z 1704–1772](https://www.mza.cz/actapublica/matrika/detail/5555) | matrika | 1704–1772 |  |  | 5 (N 5) |
-| [Drahany N 1773–1819, Acta Publica id 5556 (obce Bousín, Drahany, Niva/Hartmanice, Otinoves, Rostěnice, Nebstich …)](https://www.mza.cz/actapublica/matrika/detail/5556) | matrika |  |  |  | 2 (N 2) |
+| [Drahany N 1773–1819, Acta Publica id 5556 (obce Bousín, Drahany, Niva/Hartmanice, Otinoves, Rostěnice, Nebstich …)](https://www.mza.cz/actapublica/matrika/detail/5556) | matrika |  |  |  | 5 (N 5) |
+| [N Drahany 1820–1846, kniha 8859](https://www.mza.cz/actapublica/matrika/detail/5557) | matrika | 1820–1846 |  |  | 2 (N 2) |
 | [N Drahany 1847–1875, kniha 8860 (Tom. IV)](https://www.mza.cz/actapublica/matrika/detail/5558) | matrika | 1847–1875 |  |  | 2 (N 2) |
 | [N Drahany 1874–1891, kniha 8863](https://www.mza.cz/actapublica/matrika/detail/5561) | matrika | 1874–1891 |  |  | 2 (N 2) |
+| [O Drahany 1773–1849, kniha 8872](https://www.mza.cz/actapublica/matrika/detail/5563) | matrika | 1773–1849 |  |  | 3 (O 3) |
 | [O Drahany 1850–1882, kniha 8873 (Tom. III)](https://www.mza.cz/actapublica/matrika/detail/5564) | matrika | 1850–1882 |  |  | 2 (O 2) |
 | [O Drahany 1883–1906, kniha 8874 (Tom. V)](https://www.mza.cz/actapublica/matrika/detail/5565) | matrika | 1883–1906 |  |  | 1 (O 1) |
 | [Drahany, kniha 8877 (orig. M 1408), zemřelí 1773–1835 (svazek II)](https://www.mza.cz/actapublica/matrika/detail/5572) | matrika | 1773–1835 |  |  | 1 (Z 1) |
@@ -5166,7 +5168,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Z Tuřany 1865–1905, kniha č. 17742 (325 sn., po obcích; Chrlice str. 156–157 = sn. 80, str. 182 = sn. 93 (1877), str. 198–199 = sn. 101 (1884), str. 205 = sn. 104 (1886); Nenovice 1871 = sn. 209–210, ](https://www.mza.cz/actapublica/matrika/detail/8393) | matrika | 1774–1905 |  |  | 5 (Z 5) |
 | [N Brno-Žebětín 1784–1828, kniha č. 17757 (123 sn., dvoustrana = snímek, tištěné tabulky „Geburtsbuch von Schebetein“, bez rejstříku; sn. 56 = 1809, sn. 57 = 1810, sn. 58 = 1811, str. 93 = sn. 59 (III–](https://www.mza.cz/actapublica/matrika/detail/8402) | matrika | 1775–1828 |  |  | 1 (N 1) |
 | [E 67, kniha 12536, oddaní 1836–1913 (s rejstříkem)](https://www.mza.cz/actapublica/matrika/detail/841) | matrika | 1253–1913 |  |  | 1 (O 1) |
-| [N, O, Z Třešť 1767–1779 (fara Třešť, kniha 7013)](https://www.mza.cz/actapublica/matrika/detail/8473) | matrika | 1767–1779 |  |  | 2 (N 2) |
+| [N, O, Z Třešť 1767–1779 (fara Třešť, kniha 7013)](https://www.mza.cz/actapublica/matrika/detail/8473) | matrika | 1767–1779 |  |  | 5 (N 4 O 1) |
 | [N Třešť 1796–1806 (fara Třešť, kniha 7015)](https://www.mza.cz/actapublica/matrika/detail/8475) | matrika | 1796–1806 |  |  | 2 (N 2) |
 | [O Třešť 1780–1827 (fara Třešť, kniha 7029)](https://www.mza.cz/actapublica/matrika/detail/8483) | matrika | 1780–1827 |  |  | 1 (O 1) |
 | [O Třešť 1828–1858 (fara Třešť, kniha 7030)](https://www.mza.cz/actapublica/matrika/detail/8484) | matrika | 1828–1858 |  |  | 1 (O 1) |
@@ -5317,7 +5319,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [596](http://digi.nacr.cz/prihlasky2/index.php?action=link&ref=czarch:CZ-100000010:874&karton=596&folium=258) | policejní přihlášky |  |  |  | 4 (S 4) |
 | [Konskripce pražského policejního ředitelství 1850–1914, karton 735 (Národní archiv, Policejní ředitelství Praha I)](https://digi.nacr.cz/prihlasky2/index.php?action=link&ref=czarch:CZ-100000010:874&karton=735&folium=84) | policejní přihlášky |  |  |  | 4 (S 4) |
 
-## FamilySearch – digitalizované fondy českých archivů (326)
+## FamilySearch – digitalizované fondy českých archivů (331)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
 |---|---|---|--:|--:|---|
@@ -5632,9 +5634,14 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sčítání lidu 1921, obec Chlum, osada Babolky (okr. Boskovice) – DGS 102302026, 36 snímků](https://www.familysearch.org/search/film/102302026) | sčítání lidu | 1921 |  |  | 1 (S 1) |
 | [Sčítání lidu 1890, obec Chlum, osada Babolky (okr. Boskovice) – DGS 102312333, 63 snímků](https://www.familysearch.org/search/film/102312333) | sčítání lidu | 1890 |  |  | 1 (S 1) |
 | [Sčítání lidu 1910, Podivice, okres Vyškov, sada VY0521 – DGS 102471687](https://www.familysearch.org/search/film/102471687) | sčítání lidu | 1910 |  |  | 1 (S 1) |
-| [Sčítání lidu 1869, Podivice, okres Vyškov – DGS 102471932](https://www.familysearch.org/search/film/102471932) | sčítání lidu | 1869 |  |  | 3 (S 3) |
+| [Sčítání lidu 1869, Podivice, okres Vyškov – DGS 102471932](https://www.familysearch.org/search/film/102471932) | sčítání lidu | 1869 |  |  | 4 (S 4) |
 | [Sčítání lidu 1880, Podivice, okres Vyškov – DGS 102471933](https://www.familysearch.org/search/film/102471933) | sčítání lidu | 1880 |  |  | 2 (S 2) |
 | [Sčítání lidu 1900, Podivice, okres Vyškov – DGS 102471934](https://www.familysearch.org/search/film/102471934) | sčítání lidu | 1900 |  |  | 1 (S 1) |
+| [Sčítání lidu 1869, Březina (obec Nebštich), okres Vyškov – DGS 102484164](https://www.familysearch.org/search/film/102484164) | sčítání lidu | 1869 |  |  | 3 (S 3) |
+| [Sčítání lidu 1880, Březina (obec Nebštich), okres Vyškov – DGS 102484168](https://www.familysearch.org/search/film/102484168) | sčítání lidu | 1880 |  |  | 3 (S 3) |
+| [Sčítání lidu 1890, Březina (obec Nebštich), okres Vyškov – DGS 102484170](https://www.familysearch.org/search/film/102484170) | sčítání lidu | 1890 |  |  | 1 (S 1) |
+| [Sčítání lidu 1900, Březina (obec Nové Sady), okres Vyškov – DGS 102484174](https://www.familysearch.org/search/film/102484174) | sčítání lidu | 1900 |  |  | 2 (S 2) |
+| [Sčítání lidu 1910, Březina (obec Nové Sady), okres Vyškov – DGS 102515966](https://www.familysearch.org/search/film/102515966) | sčítání lidu | 1910 |  |  | 1 (S 1) |
 | [Urbář panství Mšec (Kornhaus) 1681, DGS 102539826](https://www.familysearch.org/search/film/102539826) | matrika |  |  |  | 1 (S 1) |
 | [Urbariální fase panství Milotice a Svatobořice (sign. 25/H) 1775–1777 (MZA D 5) – FamilySearch, film DGS 104236862](https://www.familysearch.org/search/film/104236862) | soupis poddaných | 1775–1777 |  |  | 215 (S 215) |
 | [Urbariální fase panství Napajedla (sign. H/43) 1775–1777 (MZA D 5) – FamilySearch, film DGS 104236868](https://www.familysearch.org/search/film/104236868) | soupis poddaných | 1775–1777 |  |  | 394 (S 394) |
