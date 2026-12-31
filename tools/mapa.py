@@ -3,8 +3,8 @@
     python tools/mapa.py <složka data/ z klonu mapa-matrik> [--souhrn souhrn.md]
 
 Každý řádek N/O/Z v precteno.tsv říká, že na snímku je zápis toho druhu z toho roku – bod mapy bez jmen. Bod
-z řádků, které četl správce indexu (cetl bez jména nebo pe-pan), má by "pe-pan", ostatní by "matriky-index"; kdo
-četl, zůstává v indexu ve sloupci cetl. Změněné knihy se zapíšou přímo do složky mapy: dřívější body "pe-pan"
+z řádků, které četl správce indexu, má by "pe-pan", ostatní by "matriky-index"; kdo četl, zůstává v indexu ve sloupci
+cetl a v ciselniky/ctenari.tsv. Změněné knihy se zapíšou přímo do složky mapy: dřívější body "pe-pan"
 a "matriky-index" se nahradí přepočtenými a body ostatních přispěvatelů mapy zůstanou. Nový bod se nepřidá, když
 jiný přispěvatel už zapsal stejný snímek, druh a rok; bod, který v mapě z indexu je, se kvůli cizímu neodebírá
 (PR s úbytkem bodů kontrola mapy sama nesloučí).
@@ -23,7 +23,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from cteni import kdo_cetl  # noqa: E402
+from cteni import cetl_se_jmenem, kdo_cetl  # noqa: E402
 import tsv  # noqa: E402
 
 REPO = Path(__file__).resolve().parent.parent
@@ -211,7 +211,7 @@ def svazky_z_indexu():
             s, ry = snimek(r[0]), roky(r[1])
             if not s or not ry:
                 continue
-            kdo = kdo_cetl(r[7])
+            kdo = kdo_cetl(cetl_se_jmenem(f"{archiv}/{d.name}", r[7]))
             b = sv["body"].setdefault((s, r[2]), {"roky": [], "mesice": set(), "nasi": False})
             b["roky"] += ry
             b["nasi"] |= kdo in NASI
@@ -281,7 +281,7 @@ def main():
     hlava = [f"Body z indexu matrik ({INDEX_WEB}), stav k {dnes}: {len(zmeny)} knih "
              f"({sum(1 for z in zmeny if z[3])} nových), +{sum(z[4] for z in zmeny)} / −{sum(z[5] for z in zmeny)} bodů.",
              "", "Body jsou bez jmen: snímek, druh a rok zápisu přečteného v indexu. `by: pe-pan` četl správce indexu, "
-             "`by: matriky-index` ostatní přispěvatelé; kdo četl, je v indexu ve sloupci `cetl`. Převádí "
+             "`by: matriky-index` ostatní přispěvatelé; kdo četl, je v indexu ve sloupci `cetl` a v `ciselniky/ctenari.tsv`. Převádí "
              "`tools/mapa.py` v pe-pan/matriky-index.", "",
              "| kniha | v indexu | body | čtenáři v indexu |", "|---|---|---|---|"]
     tabulka = []

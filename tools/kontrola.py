@@ -24,7 +24,7 @@ import yaml
 
 # Kontrola běží s -I (nástroje z main na datech pull requestu); sdílené funkce bere ze své vlastní složky.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from cteni import MODEL_EFFORT, PRODUKT, _tvar, ctenar, kdo_cetl, lide_v_cetl, muzske_jmeno  # noqa: E402
+from cteni import CTENARI, MODEL_EFFORT, PRODUKT, _tvar, bez_jmena, ctenar, kdo_cetl, lide_v_cetl, muzske_jmeno  # noqa: E402
 import indexy_jinde  # noqa: E402
 import tsv  # noqa: E402
 
@@ -914,7 +914,7 @@ def posouzeni_pr(zaklad, zmeny, pridane, h):
         h.posud("velky-pr", "pull request", f"{celkem} nových řádků (víc než {VELKY_PR})")
     if not zapisy_pr:
         return
-    znami = set()
+    znami = {r["ctenar"] for r in tsv.slovniky(CTENARI)} if CTENARI.exists() else set()
     for p in KNIHY.glob("*/*/precteno.tsv"):
         nove = pridane.get(rel(p), set())
         znami.update(j for i, r in enumerate(tsv.radky(p)[1:], start=2) if i not in nove and len(r) >= 8
@@ -971,6 +971,29 @@ def posouzeni_pr(zaklad, zmeny, pridane, h):
         h.posud("nizka-jistota", "pull request", f"{nizka} z {len(zapisy_pr)} nových zápisů má nízkou jistotu")
 
 
+def kontrola_ctenaru(h):
+    """Číselník čtenářů zápisů bez jména (tools/ctenari.py); formát v docs/FORMAT.md."""
+    if not CTENARI.exists():
+        return
+    videno = set()
+    for n, r in enumerate(tsv.radky(CTENARI), start=1):
+        kde = f"{CTENARI.relative_to(ROOT).as_posix()}:{n}"
+        if n == 1:
+            if r != ["kniha", "cetl", "ctenar"]:
+                h.chyba(kde, "hlavička má být kniha cetl ctenar")
+        elif len(r) != 3 or not r[2].strip():
+            h.chyba(kde, "řádek má mít knihu, hodnotu cetl a čtenáře")
+        elif not (KNIHY / r[0]).is_dir():
+            h.varuj(kde, f"kniha {r[0]} v indexu není; řádek vyřadí tools/ctenari.py")
+        elif not bez_jmena(r[1]):
+            h.chyba(kde, f"„{r[1]}“ už jméno má, číselník je jen pro řádky bez jména")
+        elif bez_jmena(r[2]):
+            h.chyba(kde, f"„{r[2]}“ není jméno čtenáře")
+        elif tuple(r[:2]) in videno:
+            h.chyba(kde, "stejná kniha a hodnota cetl jsou v číselníku dvakrát")
+        videno.add(tuple(r[:2]))
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
@@ -991,9 +1014,12 @@ def main():
                 kontrola_knihy(d, h, prisne=True, pridane=pridane, nova=d in nove)
         if any(c == INDEXY_JINDE or (s == "D" and c.endswith("/kniha.yaml")) for s, c in zmeny):
             kontrola_indexu_jinde(h)
+        if any(c == CTENARI.relative_to(ROOT).as_posix() for _, c in zmeny):
+            kontrola_ctenaru(h)
         posouzeni_pr(a.zmeny, zmeny, pridane, h)
     else:
         kontrola_indexu_jinde(h)
+        kontrola_ctenaru(h)
         for d in sorted(p for p in KNIHY.glob("*/*") if p.is_dir() and p.parent.name != "testy"):
             kontrola_knihy(d, h, prisne=False)
     for v in h.varovani:

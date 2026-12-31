@@ -1,0 +1,1739 @@
+kniha	cetl	ctenar
+ahmp/0091d624	claude-opus-5-5/medium 2026-11-20	lukesst
+ahmp/00ad3324	claude-opus-5-6/medium 2026-12-23	lukesst
+ahmp/0382c0d5	claude-opus-5-5/medium 2026-11-19	lukesst
+ahmp/05f653c7	claude-opus-5-6/medium 2026-12-23	lukesst
+ahmp/074fd78e	claude-opus-5-5/medium 2026-11-25	Neuvedeno
+ahmp/0eab3910	claude-opus-5-6/medium 2026-12-24	lukesst
+ahmp/1d644199	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+ahmp/2337b822	claude-opus-5-5/neuvedeno 2026-11-10	Neuvedeno
+ahmp/28cd6f8c	claude-opus-5-5/neuvedeno 2026-11-10	Neuvedeno
+ahmp/2a5e9861	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+ahmp/2b37bd06	claude-opus-5-6/medium 2026-12-29	lukesst
+ahmp/2b37bd06	claude-opus-5-6/medium 2026-12-30	lukesst
+ahmp/2b81d949	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+ahmp/33319f2f	claude-opus-5-5/high 2026-10-29	Neuvedeno
+ahmp/361b5dce	claude-opus-5-5/high 2026-11-16	Neuvedeno
+ahmp/393a8f00	claude-opus-5-5/high 2026-10-28	Neuvedeno
+ahmp/393a8f00	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+ahmp/393a8f00	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+ahmp/39bb2b32	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+ahmp/3fed3465	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+ahmp/480a53ea	claude-opus-5-5/high 2026-10-29	Neuvedeno
+ahmp/480a53ea	claude-opus-5-5/neuvedeno 2026-11-10	Neuvedeno
+ahmp/4840cd0e	claude-opus-5-5/high 2026-11-16	Neuvedeno
+ahmp/5179a1ed	claude-opus-5-5/medium 2026-11-21	lukesst
+ahmp/5531f56e	claude-opus-5-6/medium 2026-12-24	lukesst
+ahmp/5a5c5ff7	claude-opus-5-6/medium 2026-12-23	lukesst
+ahmp/5c0b81e4	claude-opus-5-6/medium 2026-12-24	lukesst
+ahmp/5ee9e810	claude-opus-5-6/medium 2026-12-23	lukesst
+ahmp/694ad4d4	claude-opus-5-5/medium 2026-11-19	lukesst
+ahmp/6bc92465	claude-opus-5-6/medium 2026-12-25	lukesst
+ahmp/705cb957	claude-opus-5-6/medium 2026-12-24	lukesst
+ahmp/74123821	claude-opus-5-6/medium 2026-12-23	lukesst
+ahmp/74dc0e10	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+ahmp/780e5e2a	claude-opus-5-5/medium 2026-11-09	lukesst
+ahmp/780e5e2a	claude-opus-5-5/medium 2026-11-10	lukesst
+ahmp/780e5e2a	claude-opus-5-5/medium 2026-11-11	lukesst
+ahmp/780e5e2a	claude-opus-5-5/neuvedeno 2026-11-09	lukesst
+ahmp/79f72d73	claude-opus-5-6/medium 2026-12-22	lukesst
+ahmp/79f72d73	claude-opus-5-6/medium 2026-12-23	lukesst
+ahmp/7bbccba9	claude-opus-5-5/high 2026-11-08	Neuvedeno
+ahmp/7bbccba9	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+ahmp/7c6e3c22	claude-opus-5-5/medium 2026-10-23	Neuvedeno
+ahmp/7c6e3c22	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+ahmp/7c845a3b	claude-opus-5-5/medium 2026-11-13	lukesst
+ahmp/7d4e969d	claude-opus-5-5/medium 2026-11-19	lukesst
+ahmp/7d4e969d	claude-opus-5-5/medium 2026-11-20	lukesst
+ahmp/801329fa	claude-opus-5-6/medium 2026-12-24	lukesst
+ahmp/82809588	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+ahmp/8767a1a9	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+ahmp/8bc21d75	claude-opus-5-5/medium 2026-11-19	lukesst
+ahmp/93fb0217	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+ahmp/9607a25a	claude-opus-5-6/medium 2026-12-23	lukesst
+ahmp/9adad5ae	claude-opus-5-5/medium 2026-12-08	lukesst
+ahmp/9adad5ae	claude-opus-5-6/medium 2026-12-22	lukesst
+ahmp/a4ba09db	claude-opus-5-6/medium 2026-12-24	lukesst
+ahmp/b0927ca4	claude-opus-5-5/medium 2026-11-19	lukesst
+ahmp/b423e1cc	claude-opus-5-5/medium 2026-11-20	lukesst
+ahmp/b423e1cc	claude-opus-5-5/medium 2026-11-21	lukesst
+ahmp/b72d9f4d	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+ahmp/b75898ab	claude-opus-5-5/high 2026-11-02	Neuvedeno
+ahmp/bda0eb4a	claude-opus-5-5/high 2026-11-16	Neuvedeno
+ahmp/cffe53ea	claude-opus-5-5/medium 2026-11-22	lukesst
+ahmp/cffe53ea	claude-opus-5-6/medium 2026-12-23	lukesst
+ahmp/cffe53ea	claude-opus-5-6/medium 2026-12-25	lukesst
+ahmp/d3aadb63	claude-opus-5-5/high 2026-11-16	Neuvedeno
+ahmp/d3aadb63	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+ahmp/da341710	claude-opus-5-5/medium 2026-11-21	lukesst
+ahmp/da341710	claude-opus-5-5/medium 2026-11-22	lukesst
+ahmp/daddbce4	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+ahmp/ddcd4bcd	claude-opus-5-5/high 2026-10-28	Neuvedeno
+ahmp/ddcd4bcd	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+ahmp/de8ab9c6	claude-opus-5-5/medium 2026-12-08	lukesst
+ahmp/de8ab9c6	claude-opus-5-6/medium 2026-12-22	lukesst
+ahmp/dfa52d3d	claude-opus-5-5/medium 2026-11-18	lukesst
+ahmp/dfa52d3d	claude-opus-5-5/medium 2026-11-19	lukesst
+ahmp/dfa52d3d	claude-opus-5-5/medium 2026-11-20	lukesst
+ahmp/dfc8108a	claude-opus-5-5/medium 2026-11-12	lukesst
+ahmp/dfc8108a	claude-opus-5-5/medium 2026-11-13	lukesst
+ahmp/ea533677	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+ahmp/ea9043bc	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+ahmp/ed4e1ffa	claude-opus-5-5/high 2026-11-16	Neuvedeno
+ahmp/ed4e1ffa	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+ahmp/f0763083	claude-opus-5-5/medium 2026-11-13	lukesst
+ahmp/f0763083	claude-opus-5-5/medium 2026-11-15	lukesst
+ahmp/f0763083	claude-opus-5-6/medium 2026-12-25	lukesst
+ahmp/f0763083	claude-opus-5-6/medium 2026-12-26	lukesst
+ahmp/f47e3505	claude-opus-5-6/medium 2026-12-23	lukesst
+familysearch/005389289	claude-sonnet-5-5/high 2026-12-17 (z rodokmenu)	Neuvedeno
+familysearch/005389321	claude-sonnet-5-5/high 2026-12-17 (z rodokmenu)	Neuvedeno
+familysearch/005390200	claude-sonnet-5-5/high 2026-12-17 (z rodokmenu)	Neuvedeno
+familysearch/005392485	claude-sonnet-5-5/high 2026-12-17 (z rodokmenu)	Neuvedeno
+familysearch/005498280	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+familysearch/005498280	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+mza/10017	claude-opus-5-5/high 2026-12-09	Neuvedeno
+mza/10083	claude-opus-5-5/high 2026-11-15	Neuvedeno
+mza/10137	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+mza/10185	claude-opus-5-5/medium 2026-10-21 (z rodokmenu)	Mapa matrik
+mza/10352	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+mza/10472	claude-opus-5-5/high 2026-12-03	Neuvedeno
+mza/10564	claude-opus-5-5/medium 2026-10-20 (z rodokmenu)	Mapa matrik
+mza/10564	claude-opus-5-5/medium 2026-10-28 (z rodokmenu)	Mapa matrik
+mza/10676	claude-opus-5-5/high 2026-12-06	Neuvedeno
+mza/10799	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/10852	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/10878	claude-opus-5-5/medium 2026-10-21 (z rodokmenu)	Mapa matrik
+mza/11061	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+mza/11604	claude-opus-5-5/high 2026-11-08	Neuvedeno
+mza/11604	claude-opus-5-5/high 2026-11-09	Neuvedeno
+mza/11807	claude-opus-5-6/high (z rodokmenu, oprava čtení 2026-12-24)	Mapa matrik
+mza/11807	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+mza/11824	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+mza/1183	claude-opus-5-5/medium 2026-10-21 (z rodokmenu)	Mapa matrik
+mza/11859	claude-opus-5-5/high 2026-12-22	Neuvedeno
+mza/11935	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/121	claude-opus-5-5/high 2026-12-03	Neuvedeno
+mza/1244	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+mza/1246	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+mza/12694	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/12877	claude-opus-5-5/high 2026-11-10	Neuvedeno
+mza/12877	claude-opus-5-5/high 2026-11-13	Neuvedeno
+mza/130	claude-opus-5-5/medium 2026-10-21 (z rodokmenu)	Mapa matrik
+mza/130	claude-opus-5-5/medium 2026-10-22 (z rodokmenu)	Mapa matrik
+mza/13134	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/13231	claude-opus-5-5/medium 2026-10-21 (z rodokmenu)	Mapa matrik
+mza/134	claude-opus-5-6/high 2026-12-29	Neuvedeno
+mza/1347	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/1349	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/13724	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/139	claude-opus-5-5/high 2026-12-03	Neuvedeno
+mza/14496	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+mza/14703	claude-opus-5-5/high 2026-11-19	Neuvedeno
+mza/15040	claude-opus-5-5/high 2026-11-09	Neuvedeno
+mza/15040	claude-opus-5-5/high 2026-11-10	Neuvedeno
+mza/15040	claude-opus-5-5/high 2026-11-11	Neuvedeno
+mza/15040	claude-opus-5-5/high 2026-11-15	Neuvedeno
+mza/15116	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+mza/17357	claude-sonnet-5-6/medium 2026-12-22 (z rodokmenu)	Neuvedeno
+mza/17413	claude-sonnet-5-6/medium 2026-12-22 (z rodokmenu)	Neuvedeno
+mza/1950	claude-opus-5-5/medium 2026-10-22 (z rodokmenu)	Mapa matrik
+mza/1952	claude-opus-5-5/medium 2026-10-22 (z rodokmenu)	Mapa matrik
+mza/1957	claude-opus-5-5/medium 2026-10-21 (z rodokmenu)	Mapa matrik
+mza/1959	claude-opus-5-5/medium 2026-10-22 (z rodokmenu)	Mapa matrik
+mza/1960	claude-opus-5-5/medium 2026-10-21 (z rodokmenu)	Mapa matrik
+mza/242	claude-opus-5-5/high 2026-11-20	Neuvedeno
+mza/2593	claude-opus-5-5/high 2026-12-03	Neuvedeno
+mza/2598	claude-opus-5-5/high 2026-12-03	Neuvedeno
+mza/4358	claude-opus-5-5/high 2026-12-04	Neuvedeno
+mza/4358	claude-opus-5-5/high 2026-12-05	Neuvedeno
+mza/4360	claude-opus-5-5/high 2026-12-03	Neuvedeno
+mza/4360	claude-opus-5-5/high 2026-12-05	Neuvedeno
+mza/4360	claude-opus-5-5/high 2026-12-08	Neuvedeno
+mza/4360	claude-opus-5-6/high 2026-12-31	Neuvedeno
+mza/4361	claude-opus-5-5/high 2026-12-05	Neuvedeno
+mza/4374	claude-opus-5-5/high 2026-12-07	Neuvedeno
+mza/4377	claude-opus-5-5/high 2026-12-07	Neuvedeno
+mza/4377	claude-opus-5-5/high 2026-12-08	Neuvedeno
+mza/4417	claude-opus-5-5/medium 2026-10-21 (z rodokmenu)	Mapa matrik
+mza/4431	claude-opus-5-6/high 2026-12-29	Neuvedeno
+mza/4435	claude-opus-5-6/high 2026-12-29	Neuvedeno
+mza/4445	claude-opus-5-6/high 2026-12-29	Neuvedeno
+mza/4632	claude-opus-5-5/high 2026-12-04	Neuvedeno
+mza/4662	claude-opus-5-5/high 2026-11-22	Neuvedeno
+mza/4884	claude-opus-5-5/high 2026-12-16	Neuvedeno
+mza/5074	claude-opus-5-5/high 2026-11-18	Neuvedeno
+mza/5074	claude-opus-5-5/high 2026-12-13	Neuvedeno
+mza/5074	claude-opus-5-5/high 2026-12-21	Neuvedeno
+mza/5075	claude-opus-5-5/high 2026-11-17	Neuvedeno
+mza/5075	claude-opus-5-5/high 2026-12-12	Neuvedeno
+mza/5075	claude-opus-5-5/high 2026-12-21	Neuvedeno
+mza/5075	claude-opus-5-6/high 2026-12-29	Neuvedeno
+mza/5075	claude-opus-5-6/high 2026-12-30	Neuvedeno
+mza/5077	claude-opus-5-5/high 2026-11-14	Neuvedeno
+mza/5077	claude-opus-5-5/high 2026-11-15	Neuvedeno
+mza/5077	claude-opus-5-5/high 2026-11-19	Neuvedeno
+mza/5077	claude-opus-5-5/high 2026-11-21	Neuvedeno
+mza/5079	claude-opus-5-5/high 2026-11-10	Neuvedeno
+mza/5079	claude-opus-5-5/high 2026-11-12	Neuvedeno
+mza/5079	claude-opus-5-5/high 2026-11-24	Neuvedeno
+mza/5080	claude-opus-5-5/high 2026-11-19	Neuvedeno
+mza/5082	claude-opus-5-5/high 2026-11-17	Neuvedeno
+mza/5082	claude-opus-5-5/high 2026-12-12	Neuvedeno
+mza/5082	claude-opus-5-5/high 2026-12-21	Neuvedeno
+mza/5082	claude-opus-5-6/high 2026-12-29	Neuvedeno
+mza/5082	claude-opus-5-6/high 2026-12-30	Neuvedeno
+mza/5083	claude-opus-5-5/high 2026-11-15	Neuvedeno
+mza/5083	claude-opus-5-5/high 2026-11-22	Neuvedeno
+mza/5083	claude-opus-5-5/high 2026-11-23	Neuvedeno
+mza/5083	claude-opus-5-5/high 2026-11-24	Neuvedeno
+mza/5083	claude-opus-5-5/high 2026-12-12	Neuvedeno
+mza/5083	claude-opus-5-5/high 2026-12-21	Neuvedeno
+mza/5083	claude-opus-5-6/high 2026-12-29	Neuvedeno
+mza/5086	claude-opus-5-5/high 2026-11-14	Neuvedeno
+mza/5086	claude-opus-5-5/high 2026-11-21	Neuvedeno
+mza/5090	claude-opus-5-5/high 2026-11-18	Neuvedeno
+mza/5090	claude-opus-5-5/high 2026-12-12	Neuvedeno
+mza/5090	claude-opus-5-5/high 2026-12-21	Neuvedeno
+mza/5109	claude-opus-5-5/high 2026-12-18	Neuvedeno
+mza/5109	claude-opus-5-5/high 2026-12-21	Neuvedeno
+mza/5109	claude-opus-5-6/high 2026-12-30	Neuvedeno
+mza/5110	claude-opus-5-5/high 2026-12-18	Neuvedeno
+mza/5110	claude-opus-5-5/high 2026-12-21	Neuvedeno
+mza/5110	claude-opus-5-6/high 2026-12-29	Neuvedeno
+mza/5110	claude-opus-5-6/high 2026-12-30	Neuvedeno
+mza/5111	claude-opus-5-5/high 2026-11-16	Neuvedeno
+mza/5111	claude-opus-5-5/high 2026-11-20	Neuvedeno
+mza/5111	claude-opus-5-5/high 2026-12-11	Neuvedeno
+mza/5111	claude-opus-5-5/high 2026-12-21	Neuvedeno
+mza/5111	claude-opus-5-6/high 2026-12-29	Neuvedeno
+mza/5111	claude-opus-5-6/high 2026-12-30	Neuvedeno
+mza/5113	claude-opus-5-5/high 2026-11-19	Neuvedeno
+mza/5115	claude-opus-5-5/high 2026-11-18	Neuvedeno
+mza/5115	claude-opus-5-5/high 2026-12-11	Neuvedeno
+mza/5115	claude-opus-5-5/high 2026-12-21	Neuvedeno
+mza/5135	claude-opus-5-5/high 2026-12-21	Neuvedeno
+mza/5135	claude-opus-5-5/high 2026-12-22	Neuvedeno
+mza/5135	claude-opus-5-6/high 2026-12-27	Neuvedeno
+mza/5135	claude-opus-5-6/high 2026-12-28	Neuvedeno
+mza/5136	claude-opus-5-5/high 2026-12-02	Neuvedeno
+mza/5136	claude-opus-5-5/high 2026-12-20	Neuvedeno
+mza/5136	claude-opus-5-6/high 2026-12-27	Neuvedeno
+mza/5139	claude-opus-5-5/high 2026-12-20	Neuvedeno
+mza/5139	claude-opus-5-5/high 2026-12-21	Neuvedeno
+mza/5139	claude-opus-5-6/high 2026-12-27	Neuvedeno
+mza/5139	claude-opus-5-6/high 2026-12-28	Neuvedeno
+mza/5140	claude-opus-5-5/high 2026-12-21	Neuvedeno
+mza/5140	claude-opus-5-6/high 2026-12-27	Neuvedeno
+mza/5140	claude-opus-5-6/high 2026-12-28	Neuvedeno
+mza/5142	claude-opus-5-6/high 2026-12-26	Neuvedeno
+mza/5143	claude-opus-5-5/high 2026-12-01	Neuvedeno
+mza/5145	claude-opus-5-5/high 2026-11-30	Neuvedeno
+mza/5146	claude-opus-5-5/high 2026-12-02	Neuvedeno
+mza/5146	claude-opus-5-6/high 2026-12-26	Neuvedeno
+mza/5147	claude-opus-5-5/high 2026-11-30	Neuvedeno
+mza/5148	claude-opus-5-6/high 2026-12-28	Neuvedeno
+mza/5149	claude-opus-5-6/high 2026-12-26	Neuvedeno
+mza/5149	claude-opus-5-6/high 2026-12-27	Neuvedeno
+mza/5149	claude-opus-5-6/high 2026-12-28	Neuvedeno
+mza/5318	claude-opus-5-6/high 2026-12-29	Neuvedeno
+mza/5319	claude-opus-5-6/high 2026-12-29	Neuvedeno
+mza/5325	claude-opus-5-6/high 2026-12-29	Neuvedeno
+mza/5346	claude-opus-5-6/high 2026-12-29	Neuvedeno
+mza/5354	claude-opus-5-5/high 2026-12-10	Neuvedeno
+mza/5354	claude-opus-5-5/high 2026-12-16	Neuvedeno
+mza/5354	claude-opus-5-5/high 2026-12-17	Neuvedeno
+mza/5354	claude-opus-5-5/high 2026-12-18	Neuvedeno
+mza/5357	claude-opus-5-5/high 2026-12-20	Neuvedeno
+mza/5357	claude-opus-5-5/high 2026-12-21	Neuvedeno
+mza/5357	claude-opus-5-5/high 2026-12-23	Neuvedeno
+mza/5357	claude-opus-5-5/high 2026-12-24	Neuvedeno
+mza/5357	claude-opus-5-5/high 2026-12-26	Neuvedeno
+mza/5358	claude-opus-5-5/high 2026-11-26	Neuvedeno
+mza/5358	claude-opus-5-5/high 2026-12-19	Neuvedeno
+mza/536	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+mza/5407	claude-opus-5-5/high 2026-12-09	Neuvedeno
+mza/5418	claude-opus-5-5/high 2026-12-15	Neuvedeno
+mza/5419	claude-opus-5-5/high 2026-12-09	Neuvedeno
+mza/5419	claude-opus-5-5/high 2026-12-13	Neuvedeno
+mza/5419	claude-opus-5-5/high 2026-12-21	Neuvedeno
+mza/5420	claude-opus-5-5/high 2026-12-01	Neuvedeno
+mza/5420	claude-opus-5-6/high 2026-12-30	Neuvedeno
+mza/5422	claude-opus-5-5/high 2026-12-15	Neuvedeno
+mza/5424	claude-opus-5-5/high 2026-12-01	Neuvedeno
+mza/5424	claude-opus-5-6/high 2026-12-30	Neuvedeno
+mza/5425	claude-opus-5-5/high 2026-12-15	Neuvedeno
+mza/5555	claude-opus-5-5/neuvedeno 2026-12-07	Neuvedeno
+mza/5555	claude-opus-5-5/neuvedeno 2026-12-13	Neuvedeno
+mza/5555	claude-opus-5-5/neuvedeno 2026-12-14	Neuvedeno
+mza/5622	claude-fable-5-2/medium 2026-11-14 (z rodokmenu)	Mapa matrik
+mza/5622	claude-opus-5-5/medium 2026-10-20 (z rodokmenu)	Mapa matrik
+mza/5622	claude-opus-5-5/medium 2026-10-25 (z rodokmenu)	Mapa matrik
+mza/5622	claude-opus-5-5/medium 2026-10-28 (z rodokmenu)	Mapa matrik
+mza/5622	claude-opus-5-6/high 2026-12-22 (z rodokmenu, druhé čtení)	Mapa matrik
+mza/5635	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/5636	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/5637	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/5852	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/6108	claude-opus-5-5/medium 2026-11-04	Neuvedeno
+mza/6109	claude-opus-5-5/medium 2026-11-03	Neuvedeno
+mza/6109	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+mza/6111	claude-opus-5-5/medium 2026-11-03	Neuvedeno
+mza/6111	claude-opus-5-5/medium 2026-11-04	Neuvedeno
+mza/6113	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+mza/6134	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/6165	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/6166	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/6417	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+mza/6545	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+mza/6546	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+mza/6822	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Neuvedeno
+mza/6824	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Neuvedeno
+mza/6871	claude-opus-5-6/high 2026-12-29	Neuvedeno
+mza/718	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/7348	claude-opus-5-5/medium 2026-10-20 (z rodokmenu)	Mapa matrik
+mza/7646	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+mza/766	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/7980	claude-opus-5-5/medium 2026-10-28 (z rodokmenu)	Mapa matrik
+mza/816	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/8187	claude-opus-5-5/medium 2026-10-28 (z rodokmenu)	Mapa matrik
+mza/8194	claude-opus-5-5/high 2026-11-09	Neuvedeno
+mza/8849	claude-opus-5-5/medium 2026-10-21 (z rodokmenu)	Mapa matrik
+mza/8856	claude-opus-5-5/medium 2026-10-21 (z rodokmenu)	Mapa matrik
+mza/9072	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/9295	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/9700	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/9705	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/9709	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/9710	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+mza/9986	claude-opus-5-5/medium 2026-10-21 (z rodokmenu)	Mapa matrik
+mza/9990	claude-opus-5-5/high 2026-12-03	Neuvedeno
+portafontium/budislavice-03	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/budislavice-05	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+portafontium/budislavice-05	claude-opus-5-5/medium 2026-11-16	Neuvedeno
+portafontium/chodov-09	claude-opus-5-5/medium 2026-11-14	Neuvedeno
+portafontium/chodov-17	claude-opus-5-5/medium 2026-11-03	Neuvedeno
+portafontium/chodov-17	claude-opus-5-5/medium 2026-11-21	Neuvedeno
+portafontium/chodov-22	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/chodov-30	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/chodov-34	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/chodov-39	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/chodov-40	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/chodov-47	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/chodov-47	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/chodov-61	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/chodov-63	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+portafontium/chodov-68	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+portafontium/chvalenice-01	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/chvalenice-06	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/chvalenice-07	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/chvalenice-07	claude-opus-5-5/medium 2026-11-09	Neuvedeno
+portafontium/chvalenice-09	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/chvalenice-13	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/chvalenice-13	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+portafontium/cizkov-04	claude-opus-5-5/medium 2026-11-16	Neuvedeno
+portafontium/dnesice-01	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/dnesice-02	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/dnesice-02	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/dnesice-03	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/dnesice-05	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/dnesice-06	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/dnesice-07	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/dnesice-08	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/dnesice-09	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/dnesice-09	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/dnesice-15	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/dobrany-90	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/dolany-01	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/dolany-02	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/dolany-02	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/dolany-03	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+portafontium/dolany-05	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/dolany-07	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/dolany-09	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/dolany-09	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/dolany-12	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/dolany-16	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/dolany-17	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/dolany-19	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/dolany-21	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/dolany-21	claude-opus-5-5/medium 2026-11-21	Neuvedeno
+portafontium/dolany-26	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+portafontium/dolni-bela-03	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/dolni-bela-09	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/dolni-lukavice-02	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/dolni-lukavice-04	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/dolni-lukavice-07	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/dolni-lukavice-08	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/dolni-lukavice-09	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/dolni-lukavice-09	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+portafontium/dolni-lukavice-13	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/dolni-lukavice-13	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/dolni-lukavice-16	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/dolni-lukavice-16	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/dolni-lukavice-16	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+portafontium/dolni-lukavice-17	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/dolni-lukavice-17	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/dolni-lukavice-19	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/dolni-lukavice-24	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/drahonuv-ujezd-03	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+portafontium/drahonuv-ujezd-04	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/drahonuv-ujezd-04	claude-opus-5-5/medium 2026-11-09	Neuvedeno
+portafontium/drahonuv-ujezd-07	claude-opus-5-5/medium 2026-11-09	Neuvedeno
+portafontium/drahonuv-ujezd-08	claude-opus-5-5/medium 2026-11-07	Neuvedeno
+portafontium/drahonuv-ujezd-11	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/drahonuv-ujezd-12	claude-opus-5-5/medium 2026-11-09	Neuvedeno
+portafontium/drahonuv-ujezd-34	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+portafontium/druztova-01	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/druztova-02	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/druztova-02	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/druztova-02	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+portafontium/druztova-02	claude-opus-5-5/medium 2026-11-14	Neuvedeno
+portafontium/druztova-02	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+portafontium/druztova-03	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/druztova-03	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/druztova-03	claude-opus-5-5/medium 2026-11-09	Neuvedeno
+portafontium/druztova-04	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/druztova-04	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/druztova-06	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/druztova-06	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/druztova-06	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+portafontium/druztova-09	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+portafontium/druztova-09	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+portafontium/druztova-09	claude-opus-5-5/medium 2026-11-18	Neuvedeno
+portafontium/druztova-09	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+portafontium/druztova-09	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/druztova-09	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/druztova-10	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/druztova-10	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/druztova-11	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+portafontium/druztova-11	claude-opus-5-5/medium 2026-11-21	Neuvedeno
+portafontium/druztova-12	claude-opus-5-5/medium 2026-11-09	Neuvedeno
+portafontium/druztova-13	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/druztova-13	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+portafontium/druztova-14	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/druztova-14	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/druztova-14	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/druztova-15	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/druztova-15	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/druztova-15	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/druztova-16	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+portafontium/druztova-16	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+portafontium/druztova-17	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/druztova-17	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/druztova-17	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/druztova-18	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/druztova-18	claude-opus-5-5/medium 2026-11-08	Neuvedeno
+portafontium/druztova-18	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+portafontium/druztova-20	claude-opus-5-5/medium 2026-11-09	Neuvedeno
+portafontium/druztova-20	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+portafontium/dysina-03	claude-opus-5-5/medium 2026-11-18	Neuvedeno
+portafontium/dysina-03	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+portafontium/dysina-04	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/dysina-05	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/dysina-05	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/dysina-05	claude-opus-5-5/medium 2026-11-28	Neuvedeno
+portafontium/dysina-06	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/dysina-08	claude-opus-5-5/medium 2026-11-07	Neuvedeno
+portafontium/dysina-09	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/dysina-09	claude-opus-5-5/medium 2026-11-28	Neuvedeno
+portafontium/dysina-09	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+portafontium/dysina-10	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/dysina-10	claude-opus-5-5/medium 2026-11-28	Neuvedeno
+portafontium/dysina-11	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/dysina-11	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/dysina-12	claude-opus-5-5/medium 2026-11-28	Neuvedeno
+portafontium/dysina-12	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/dysina-13	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+portafontium/dysina-13	claude-opus-5-5/medium 2026-11-21	Neuvedeno
+portafontium/dysina-14	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+portafontium/dysina-14	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+portafontium/dysina-14	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/dysina-19	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+portafontium/horsice-11	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/hroznetin-03	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+portafontium/hroznetin-09	claude-opus-5-5/medium 2026-11-04	Neuvedeno
+portafontium/hroznetin-22	claude-opus-5-5/medium 2026-11-04	Neuvedeno
+portafontium/hroznetin-29	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+portafontium/hroznetin-35	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+portafontium/hroznetin-41	claude-opus-5-5/medium 2026-11-18	Neuvedeno
+portafontium/jindrichovice-07	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/jindrichovice-12	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/jindrichovice-13	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/jindrichovice-25	claude-opus-5-5/medium 2026-11-21	Neuvedeno
+portafontium/jindrichovice-29	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/karlovy-vary-108	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+portafontium/karlovy-vary-110	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+portafontium/karlovy-vary-51	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+portafontium/karlovy-vary-87	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+portafontium/klatovy-21	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/klatovy-21	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/klatovy-37	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/klatovy-37	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+portafontium/klatovy-37	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/klatovy-39	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+portafontium/klatovy-39	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/klatovy-41	claude-opus-5-5/medium 2026-11-21	Neuvedeno
+portafontium/klatovy-41	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/klatovy-48	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/klatovy-49	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/klatovy-49	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/klatovy-54	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/klatovy-55	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/klatovy-56	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/klatovy-56	claude-opus-5-5/medium 2026-11-21	Neuvedeno
+portafontium/klatovy-56	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/klatovy-70	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/klatovy-70	claude-opus-5-5/medium 2026-11-21	Neuvedeno
+portafontium/klatovy-89	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/kozojedy-05	claude-opus-5-5/medium 2026-11-14	Neuvedeno
+portafontium/kozojedy-05	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/kozojedy-06	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/kozojedy-07	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/kozojedy-09	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+portafontium/kozojedy-26	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+portafontium/kralovice-03	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/kralovice-03	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/kralovice-04	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/kralovice-06	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/kralovice-06	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/kralovice-06	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/kralovice-20	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/kralovice-20	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/kralovice-39	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+portafontium/kralovice-39	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/kralovice-39	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+portafontium/lazne-kynzvart-17	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+portafontium/lazne-kynzvart-67	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+portafontium/lazne-kynzvart-77	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+portafontium/ledce-29	claude-opus-5-5/medium 2026-11-25	Neuvedeno
+portafontium/letiny-05	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/letiny-05	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/loket-002	claude-opus-5-5/medium 2026-11-21	Neuvedeno
+portafontium/loket-003	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/loket-005	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/loket-007	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/loket-011	claude-opus-5-5/medium 2026-11-21	Neuvedeno
+portafontium/loket-022	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/loket-049	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/loket-062	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/mirosov-06	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/mirosov-08	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/mirosov-10	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/mirosov-14	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/mirosov-17	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/mirosov-19	claude-opus-5-5/medium 2026-11-18	Neuvedeno
+portafontium/mirosov-27	claude-opus-5-5/medium 2026-11-18	Neuvedeno
+portafontium/myto-06	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+portafontium/myto-07	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+portafontium/myto-08	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+portafontium/myto-11	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+portafontium/myto-11	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/myto-15	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+portafontium/myto-17	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/myto-17	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/myto-21	claude-opus-5-5/medium 2026-11-21	Neuvedeno
+portafontium/myto-22	claude-opus-5-5/medium 2026-11-21	Neuvedeno
+portafontium/myto-22	claude-opus-5-5/medium 2026-11-25	Neuvedeno
+portafontium/myto-24	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/myto-24	claude-opus-5-5/medium 2026-11-04	Neuvedeno
+portafontium/myto-24	claude-opus-5-5/medium 2026-11-24	Neuvedeno
+portafontium/myto-26	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/myto-27	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/myto-28	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/myto-29	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+portafontium/myto-29	claude-opus-5-5/medium 2026-11-21	Neuvedeno
+portafontium/myto-30	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/myto-32	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+portafontium/myto-35	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+portafontium/neurazy-05	claude-opus-5-5/medium 2026-11-18	Neuvedeno
+portafontium/neurazy-14	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+portafontium/neurazy-14	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+portafontium/nova-role-03	claude-opus-5-5/medium 2026-11-18	Neuvedeno
+portafontium/nova-role-07	claude-opus-5-5/medium 2026-11-14	Neuvedeno
+portafontium/nova-role-07	claude-opus-5-5/medium 2026-11-25	Neuvedeno
+portafontium/nova-role-08	claude-opus-5-5/medium 2026-11-03	Neuvedeno
+portafontium/nova-role-10	claude-opus-5-5/medium 2026-11-14	Neuvedeno
+portafontium/nova-role-10	claude-opus-5-5/medium 2026-11-25	Neuvedeno
+portafontium/nova-role-12	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/nova-role-16	claude-opus-5-5/medium 2026-11-03	Neuvedeno
+portafontium/nova-role-17	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+portafontium/nova-role-17	claude-opus-5-5/medium 2026-11-18	Neuvedeno
+portafontium/nyrany-04	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+portafontium/nyrany-07	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+portafontium/obora-04	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/osek-01	claude-opus-5-5/medium 2026-11-03	Neuvedeno
+portafontium/osek-01	claude-opus-5-5/medium 2026-11-08	Neuvedeno
+portafontium/osek-02	claude-opus-5-5/medium 2026-11-08	Neuvedeno
+portafontium/osek-03	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/osek-03	claude-opus-5-5/medium 2026-11-08	Neuvedeno
+portafontium/osek-03	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/osek-04	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/osek-04	claude-opus-5-5/medium 2026-11-08	Neuvedeno
+portafontium/osek-04	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+portafontium/osek-05	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/osek-05	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/osek-05	claude-opus-5-5/medium 2026-11-08	Neuvedeno
+portafontium/osek-05	claude-opus-5-5/medium 2026-11-09	Neuvedeno
+portafontium/osek-05	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+portafontium/osek-05	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+portafontium/osek-05	claude-opus-5-5/medium 2026-11-21	Neuvedeno
+portafontium/osek-05	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/osek-06	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+portafontium/osek-06	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+portafontium/osek-06	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+portafontium/osek-06	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/osek-06	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/osek-07	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/osek-07	claude-opus-5-5/medium 2026-11-04	Neuvedeno
+portafontium/osek-07	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/osek-07	claude-opus-5-5/medium 2026-11-08	Neuvedeno
+portafontium/osek-07	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+portafontium/osek-07	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+portafontium/osek-07	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/osek-08	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/osek-08	claude-opus-5-5/medium 2026-11-09	Neuvedeno
+portafontium/osek-08	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+portafontium/osek-08	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+portafontium/osek-08	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/osek-08	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/osek-09	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/osek-09	claude-opus-5-5/medium 2026-11-03	Neuvedeno
+portafontium/osek-09	claude-opus-5-5/medium 2026-11-04	Neuvedeno
+portafontium/osek-09	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/osek-09	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+portafontium/osek-09	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/osek-10	claude-opus-5-5/medium 2026-11-04	Neuvedeno
+portafontium/osek-10	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/osek-10	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+portafontium/osek-10	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/osek-10	claude-opus-5-5/medium 2026-11-18	Neuvedeno
+portafontium/osek-10	claude-opus-5-5/medium 2026-11-21	Neuvedeno
+portafontium/osek-10	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/osek-10	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/osek-11	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/osek-11	claude-opus-5-5/medium 2026-11-04	Neuvedeno
+portafontium/osek-11	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+portafontium/osek-11	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/osek-11	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/osek-11	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/osek-12	claude-opus-5-5/medium 2026-11-04	Neuvedeno
+portafontium/osek-12	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+portafontium/osek-13	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/osek-14	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/osek-16	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/osek-16	claude-opus-5-5/medium 2026-11-03	Neuvedeno
+portafontium/osek-16	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+portafontium/osek-16	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+portafontium/osek-17	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/osek-17	claude-opus-5-5/medium 2026-11-09	Neuvedeno
+portafontium/osek-17	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+portafontium/osek-17	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+portafontium/osek-17	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/osek-17	claude-opus-5-5/medium 2026-11-18	Neuvedeno
+portafontium/osek-18	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/osek-18	claude-opus-5-5/medium 2026-11-03	Neuvedeno
+portafontium/osek-18	claude-opus-5-5/medium 2026-11-04	Neuvedeno
+portafontium/osek-19	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+portafontium/osek-19	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+portafontium/osek-19	claude-opus-5-5/medium 2026-11-21	Neuvedeno
+portafontium/osek-19	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+portafontium/osek-20	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/osek-20	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+portafontium/osek-20	claude-opus-5-5/medium 2026-11-25	Neuvedeno
+portafontium/osek-20	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+portafontium/osek-21	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/osek-21	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/osek-21	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/osek-21	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+portafontium/osek-22	claude-opus-5-5/medium 2026-11-25	Neuvedeno
+portafontium/osek-23	claude-opus-5-5/medium 2026-11-14	Neuvedeno
+portafontium/osek-23	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/osek-23	claude-opus-5-5/medium 2026-11-25	Neuvedeno
+portafontium/osek-24	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+portafontium/osek-24	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+portafontium/osek-24	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/osek-24	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/osek-29	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+portafontium/osek-29	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/plana-ps-02	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/plana-ps-03	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+portafontium/plana-ps-03	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/plana-ps-04	claude-opus-5-5/medium 2026-11-14	Neuvedeno
+portafontium/plana-ps-09	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/plana-ps-15	claude-opus-5-5/medium 2026-11-18	Neuvedeno
+portafontium/plana-ps-15	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/plana-ps-18	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/plana-ps-18	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+portafontium/plana-ps-18	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+portafontium/plana-ps-19	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/plana-ps-20	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/plana-ps-20	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+portafontium/plana-ps-21	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+portafontium/plana-ps-21	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+portafontium/plana-ps-21	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/plana-ps-23	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/plana-ps-23	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+portafontium/plana-ps-25	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/plana-ps-29	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/plana-ps-29	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/plana-ps-32	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+portafontium/plzen-011	claude-opus-5-5/medium 2026-11-09	Neuvedeno
+portafontium/plzen-017	claude-opus-5-5/medium 2026-11-13	Neuvedeno
+portafontium/plzen-018	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/plzen-018	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+portafontium/plzen-018	claude-opus-5-5/medium 2026-11-13	Neuvedeno
+portafontium/plzen-018	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+portafontium/plzen-018	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/plzen-019	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+portafontium/plzen-019	claude-opus-5-5/medium 2026-11-14	Neuvedeno
+portafontium/plzen-022	claude-opus-5-5/medium 2026-11-13	Neuvedeno
+portafontium/plzen-023	claude-opus-5-5/medium 2026-11-13	Neuvedeno
+portafontium/plzen-023	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+portafontium/plzen-023	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/plzen-024	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+portafontium/plzen-024	claude-opus-5-5/medium 2026-11-14	Neuvedeno
+portafontium/plzen-028	claude-opus-5-5/medium 2026-11-09	Neuvedeno
+portafontium/plzen-035	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+portafontium/plzen-037	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+portafontium/plzen-054	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/plzen-055	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/plzen-082	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+portafontium/plzen-089	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+portafontium/plzen-114	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+portafontium/plzen-116	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+portafontium/plzen-133	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+portafontium/plzen-okresni-urad-24	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/plzen-u-panny-marie-03	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+portafontium/plzen-u-panny-marie-06	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+portafontium/polen-04	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/polen-04	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/polen-05	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/polen-08	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/polen-09	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/polen-09	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/potvorov-05	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/potvorov-13	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/potvorov-14	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+portafontium/predslav-08	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/predslav-08	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+portafontium/prestice-25	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/prestice-48	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/prusiny-04	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/prusiny-05	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/prusiny-06	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/prusiny-07	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/prusiny-07	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/prusiny-08	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+portafontium/prusiny-36	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/radnice-ro-01	claude-opus-5-5/high (z rodokmenu, přeneseno 2026-12-25)	Mapa matrik
+portafontium/radnice-ro-04	claude-opus-5-5/high (z rodokmenu, přeneseno 2026-12-25)	Mapa matrik
+portafontium/rokycany-03	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/rokycany-04	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+portafontium/rokycany-04	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/rokycany-04	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/rokycany-05	claude-opus-5-5/medium 2026-11-09	Neuvedeno
+portafontium/rokycany-06	claude-opus-5-5/medium 2026-11-09	Neuvedeno
+portafontium/rokycany-06	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+portafontium/rokycany-06	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/rokycany-07	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+portafontium/rokycany-07	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+portafontium/rokycany-07	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/rokycany-08	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+portafontium/rokycany-10	claude-opus-5-5/medium 2026-11-07	Neuvedeno
+portafontium/rokycany-10	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+portafontium/rokycany-12	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/rokycany-12	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+portafontium/rokycany-15	claude-opus-5-5/medium 2026-11-09	Neuvedeno
+portafontium/rokycany-19	claude-opus-5-5/medium 2026-11-09	Neuvedeno
+portafontium/rokycany-19	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/rokycany-20	claude-opus-5-5/medium 2026-11-28	Neuvedeno
+portafontium/rokycany-20	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/rokycany-21	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/rokycany-21	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+portafontium/rokycany-22	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/rokycany-22	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+portafontium/rokycany-23	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/rokycany-23	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/rokycany-23	claude-opus-5-5/medium 2026-11-25	Neuvedeno
+portafontium/rokycany-27	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/rokycany-31	claude-opus-5-5/medium 2026-11-21	Neuvedeno
+portafontium/rokycany-32	claude-opus-5-5/medium 2026-11-09	Neuvedeno
+portafontium/rokycany-32	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/rokycany-32	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/rokycany-32	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+portafontium/rokycany-32	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/rokycany-36	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/rokycany-38	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/rokycany-38	claude-opus-5-5/medium 2026-11-25	Neuvedeno
+portafontium/rokycany-40	claude-opus-5-5/medium 2026-11-09	Neuvedeno
+portafontium/rokycany-40	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/rokycany-46	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/rokycany-47	claude-opus-5-5/medium 2026-11-09	Neuvedeno
+portafontium/rokycany-48	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+portafontium/rokycany-50	claude-opus-5-5/medium 2026-11-28	Neuvedeno
+portafontium/rokycany-51	claude-opus-5-5/medium 2026-11-25	Neuvedeno
+portafontium/rokycany-okresni-urad-07	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+portafontium/rybare-08	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/sedlec-020	claude-opus-5-5/medium 2026-11-03	Neuvedeno
+portafontium/sedlec-020	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/sedlec-037	claude-opus-5-5/medium 2026-11-03	Neuvedeno
+portafontium/sedlec-048	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+portafontium/sedlec-048	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/sedlec-067	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/sedlec-067	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/sedlec-109	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+portafontium/sedlec-109	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+portafontium/sokolov-08	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/sokolov-64	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+portafontium/stary-plzenec-04	claude-opus-5-5/medium 2026-11-18	Neuvedeno
+portafontium/stary-plzenec-04	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+portafontium/stary-plzenec-05	claude-opus-5-5/medium 2026-11-18	Neuvedeno
+portafontium/stod-03	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/stod-03	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/stod-04	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/stod-04	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/stod-06	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/stod-09	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+portafontium/stod-10	claude-opus-5-5/medium 2026-11-07	Neuvedeno
+portafontium/stod-10	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+portafontium/stod-10	claude-opus-5-5/medium 2026-11-18	Neuvedeno
+portafontium/stod-10	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/stod-11	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/stod-12	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/stod-14	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/stod-14	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/stod-14	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+portafontium/stod-15	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+portafontium/stod-15	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+portafontium/stod-16	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/stribro-03	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/stribro-04	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/stribro-06	claude-opus-5-5/medium 2026-11-04	Neuvedeno
+portafontium/stribro-06	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/stribro-08	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/stribro-09	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+portafontium/stribro-10	claude-opus-5-5/medium 2026-11-04	Neuvedeno
+portafontium/stribro-13	claude-opus-5-5/medium 2026-11-04	Neuvedeno
+portafontium/stribro-13	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/stribro-14	claude-opus-5-5/medium 2026-11-04	Neuvedeno
+portafontium/stribro-14	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+portafontium/stribro-15	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/stribro-16	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/stribro-17	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+portafontium/stribro-31	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/stribro-47	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/stribro-64	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+portafontium/stribro-64	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+portafontium/stupno-01	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/stupno-02	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/stupno-02	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+portafontium/stupno-02	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/stupno-05	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/stupno-07	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/stupno-08	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/stupno-10	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+portafontium/stupno-11	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/stupno-12	claude-opus-5-5/medium 2026-11-21	Neuvedeno
+portafontium/stupno-12	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+portafontium/stupno-21	claude-opus-5-5/medium 2026-11-21	Neuvedeno
+portafontium/stupno-21	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/svihov-02	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/svihov-04	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/svihov-12	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+portafontium/tri-sekery-21	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+portafontium/tri-sekery-31	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+portafontium/uherce-17	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+portafontium/uherce-18	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+portafontium/vrcen-11	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+portafontium/vrcen-15	claude-opus-5-5/medium 2026-11-16	Neuvedeno
+portafontium/vrcen-16	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+portafontium/vrcen-17	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+portafontium/vrcen-17	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+portafontium/vrcen-19	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+soalitomerice/1261cfe24ad--7dfb	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Neuvedeno
+soalitomerice/1261cfe24ad--7dfb	claude-opus-5-6/medium 2026-12-31 (z rodokmenu)	Neuvedeno
+soalitomerice/1261cfe24ad--7e0a	claude-opus-5-6/medium 2026-12-31 (z rodokmenu)	Neuvedeno
+soapraha/10431	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+soapraha/10572	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Mapa matrik
+soapraha/10578	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Mapa matrik
+soapraha/11082	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Mapa matrik
+soapraha/11083	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Mapa matrik
+soapraha/11084	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Mapa matrik
+soapraha/11091	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Mapa matrik
+soapraha/11184	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+soapraha/11323	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Mapa matrik
+soapraha/11679	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+soapraha/11700	claude-opus-5-5/high 2026-10-29	Neuvedeno
+soapraha/11705	claude-opus-5-5/high 2026-10-28	Neuvedeno
+soapraha/12570	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Mapa matrik
+soapraha/12654	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+soapraha/12656	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+soapraha/12786	claude-opus-5-5/high 2026-11-18	Neuvedeno
+soapraha/12789	claude-opus-5-5/high 2026-11-03	Neuvedeno
+soapraha/13057	claude-opus-5-5/high 2026-10-31	Neuvedeno
+soapraha/13058	claude-opus-5-5/high 2026-10-31	Neuvedeno
+soapraha/13059	claude-opus-5-5/high 2026-10-31	Neuvedeno
+soapraha/13060	claude-opus-5-5/high 2026-10-29	Neuvedeno
+soapraha/13060	claude-opus-5-5/high 2026-10-30	Neuvedeno
+soapraha/13060	claude-opus-5-5/high 2026-10-31	Neuvedeno
+soapraha/13060	claude-opus-5-5/medium 2026-11-01	Neuvedeno
+soapraha/13061	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+soapraha/13244	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+soapraha/13273	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+soapraha/13273	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+soapraha/13345	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Mapa matrik
+soapraha/13346	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Mapa matrik
+soapraha/13349	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Mapa matrik
+soapraha/14178	claude-opus-5-5/high (z dějin domu, přeneseno 2026-12-19)	Mapa matrik
+soapraha/14183	claude-opus-5-5/high 2026-11-06	Neuvedeno
+soapraha/14382	claude-opus-5-5/high 2026-11-08	Neuvedeno
+soapraha/14462	claude-opus-5-5/high (z dějin domu, přeneseno 2026-12-19)	Mapa matrik
+soapraha/15877	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+soapraha/3706	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+soapraha/3706	claude-opus-5-5/medium 2026-10-27	Neuvedeno
+soapraha/3707	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+soapraha/3709	claude-opus-5-5/medium 2026-10-23	Neuvedeno
+soapraha/3713	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+soapraha/3721	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+soapraha/3721	claude-opus-5-5/medium 2026-10-27	Neuvedeno
+soapraha/3722	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+soapraha/3853	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+soapraha/4724	claude-opus-5-5/high 2026-11-16	Neuvedeno
+soapraha/4725	claude-opus-5-5/high 2026-11-16	Neuvedeno
+soapraha/4725	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+soapraha/4743	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+soapraha/4846	claude-opus-5-5/high 2026-10-29	Neuvedeno
+soapraha/4848	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+soapraha/4849	claude-opus-5-5/high 2026-10-29	Neuvedeno
+soapraha/4851	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+soapraha/4860	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+soapraha/5149	claude-opus-5-5/high 2026-11-16	Neuvedeno
+soapraha/5522	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+soapraha/5523	claude-opus-5-5/medium 2026-11-04	Neuvedeno
+soapraha/5526	claude-opus-5-5/medium 2026-11-04	Neuvedeno
+soapraha/5624	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+soapraha/5728	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+soapraha/5734	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+soapraha/5734	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+soapraha/5980	claude-opus-5-5/high 2026-11-06	Neuvedeno
+soapraha/5987	claude-opus-5-5/neuvedeno 2026-11-13	Neuvedeno
+soapraha/6121	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+soapraha/6121	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Mapa matrik
+soapraha/6181	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+soapraha/6189	claude-opus-5-5/high 2026-11-16	Neuvedeno
+soapraha/6191	claude-opus-5-5/high 2026-10-28	Neuvedeno
+soapraha/6199	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+soapraha/6377	claude-opus-5-5/high 2026-10-28	Neuvedeno
+soapraha/6506	claude-opus-5-5/high 2026-10-29	Neuvedeno
+soapraha/6762	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Mapa matrik
+soapraha/6765	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Mapa matrik
+soapraha/7073	claude-opus-5-5/high 2026-11-16	Neuvedeno
+soapraha/7312	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+soapraha/7487	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+soapraha/7863	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+soapraha/8234	claude-opus-5-5/high 2026-11-18	Neuvedeno
+soapraha/8235	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+soapraha/8236	claude-opus-5-5/high 2026-11-19	Neuvedeno
+soapraha/8237	claude-opus-5-5/high 2026-11-16	Neuvedeno
+soapraha/8237	claude-opus-5-5/high 2026-11-19	Neuvedeno
+soapraha/8240	claude-opus-5-5/high 2026-11-03	Neuvedeno
+soapraha/8244	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+soapraha/8250	claude-opus-5-5/high 2026-11-18	Neuvedeno
+soapraha/8250	claude-opus-5-5/high 2026-11-19	Neuvedeno
+soapraha/8251	claude-opus-5-5/high 2026-11-03	Neuvedeno
+soapraha/8252	claude-opus-5-5/medium 2026-11-01	Neuvedeno
+soapraha/8257	claude-opus-5-5/high 2026-11-16	Neuvedeno
+soapraha/8257	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+soapraha/8503	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+soapraha/8515	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+soapraha/8528	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+soapraha/8530	claude-opus-5-5/high 2026-10-29	Neuvedeno
+soapraha/8532	claude-opus-5-5/high 2026-10-29	Neuvedeno
+soapraha/8532	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+soapraha/8533	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+soapraha/8534	claude-opus-5-5/high 2026-11-16	Neuvedeno
+soapraha/8534	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+soapraha/8534	claude-opus-5-5/medium 2026-10-27	Neuvedeno
+soapraha/8535	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+soapraha/8537	claude-opus-5-5/medium 2026-10-23	Neuvedeno
+soapraha/8537	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+soapraha/8615	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+soapraha/8615	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+soapraha/8623	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+soapraha/8624	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+soapraha/8640	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+soapraha/8659	claude-opus-5-5/medium 2026-11-14	Neuvedeno
+soapraha/9096	claude-opus-5-5/high (z dějin domu, přeneseno 2026-12-19)	Mapa matrik
+soapraha/9101	claude-opus-5-5/high (z dějin domu, přeneseno 2026-12-19)	Mapa matrik
+soapraha/9103	claude-opus-5-5/high (z dějin domu, přeneseno 2026-12-19)	Mapa matrik
+soapraha/9104	claude-opus-5-5/high (z dějin domu, přeneseno 2026-12-19)	Mapa matrik
+soapraha/9108	claude-opus-5-5/high (z dějin domu, přeneseno 2026-12-19)	Mapa matrik
+soapraha/9109	claude-opus-5-5/high (z dějin domu, přeneseno 2026-12-19)	Mapa matrik
+soapraha/9111	claude-opus-5-5/high (z dějin domu, přeneseno 2026-12-19)	Mapa matrik
+soapraha/9113	claude-opus-5-5/high (z dějin domu, přeneseno 2026-12-19)	Mapa matrik
+soapraha/9256	claude-opus-5-5/medium 2026-11-14	Neuvedeno
+soapraha/9256	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+soapraha/9257	claude-opus-5-5/medium 2026-11-14	Neuvedeno
+soapraha/9438	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Mapa matrik
+soapraha/9470	claude-opus-5-5/high 2026-10-28	Neuvedeno
+soapraha/9470	claude-opus-5-5/high 2026-10-29	Neuvedeno
+soapraha/9471	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+soapraha/9473	claude-opus-5-5/high 2026-10-28	Neuvedeno
+soapraha/9475	claude-opus-5-5/high 2026-10-28	Neuvedeno
+soapraha/9476	claude-opus-5-5/high 2026-11-18	Neuvedeno
+soapraha/9477	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+soapraha/9479	claude-opus-5-5/medium 2026-10-23	Neuvedeno
+soapraha/9713	claude-opus-5-5/medium 2026-11-17	Neuvedeno
+soatrebon/10374	claude-opus-5-5/high 2026-10-29	Neuvedeno
+soatrebon/10767	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/12008	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/12009	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/12130	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/12133	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/13182	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/2007	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/2009	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/2019	claude-opus-5-5/high 2026-10-30	Neuvedeno
+soatrebon/2026	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+soatrebon/2027	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+soatrebon/2028	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+soatrebon/2028	claude-opus-5-5/neuvedeno 2026-11-10	Neuvedeno
+soatrebon/2032	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+soatrebon/2034	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+soatrebon/2034	claude-opus-5-5/medium 2026-10-27	Neuvedeno
+soatrebon/2041	claude-opus-5-5/high 2026-11-17	Neuvedeno
+soatrebon/2041	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+soatrebon/2043	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+soatrebon/2044	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+soatrebon/2045	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+soatrebon/2047	claude-opus-5-5/high 2026-10-28	Neuvedeno
+soatrebon/2047	claude-opus-5-5/medium 2026-10-27	Neuvedeno
+soatrebon/2048	claude-opus-5-5/high 2026-11-03	Neuvedeno
+soatrebon/2049	claude-opus-5-5/high 2026-10-29	Neuvedeno
+soatrebon/2165	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/2166	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/2167	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/2168	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/2169	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/2176	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/2177	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/2178	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/2183	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/2188	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/2189	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/2230	claude-opus-5-5/high 2026-10-28	Neuvedeno
+soatrebon/2231	claude-opus-5-5/medium 2026-10-27	Neuvedeno
+soatrebon/2376	claude-opus-5-5/medium 2026-11-11	Mapa matrik
+soatrebon/2376	claude-opus-5-5/medium 2026-11-12	Mapa matrik
+soatrebon/2376	claude-opus-5-5/medium 2026-11-16	Mapa matrik
+soatrebon/2376	claude-opus-5-5/medium 2026-11-20	Mapa matrik
+soatrebon/2376	claude-opus-5-5/medium 2026-11-21	Mapa matrik
+soatrebon/2376	claude-opus-5-5/medium 2026-11-23	Mapa matrik
+soatrebon/2376	claude-opus-5-5/medium 2026-11-24	Mapa matrik
+soatrebon/2376	claude-opus-5-5/medium 2026-11-25	Mapa matrik
+soatrebon/2376	claude-opus-5-5/medium 2026-11-27	Mapa matrik
+soatrebon/2377	claude-opus-5-5/medium 2026-11-11	Mapa matrik
+soatrebon/2377	claude-opus-5-5/medium 2026-11-27	Mapa matrik
+soatrebon/2380	claude-opus-5-5/medium 2026-11-11	Mapa matrik
+soatrebon/2380	claude-opus-5-5/medium 2026-11-12	Mapa matrik
+soatrebon/2380	claude-opus-5-5/medium 2026-11-26	Mapa matrik
+soatrebon/2380	claude-opus-5-5/medium 2026-11-27	Mapa matrik
+soatrebon/2381	claude-opus-5-5/medium 2026-11-11	Mapa matrik
+soatrebon/2381	claude-opus-5-5/medium 2026-11-21	Mapa matrik
+soatrebon/2381	claude-opus-5-5/medium 2026-11-24	Mapa matrik
+soatrebon/2381	claude-opus-5-5/medium 2026-11-27	Mapa matrik
+soatrebon/2381	claude-opus-5-5/medium 2026-11-28	Mapa matrik
+soatrebon/2382	claude-opus-5-5/medium 2026-11-11	Mapa matrik
+soatrebon/2382	claude-opus-5-5/medium 2026-11-24	Mapa matrik
+soatrebon/2382	claude-opus-5-5/medium 2026-11-28	Mapa matrik
+soatrebon/2383	claude-opus-5-5/medium 2026-11-11	Mapa matrik
+soatrebon/2383	claude-opus-5-5/medium 2026-11-12	Mapa matrik
+soatrebon/2383	claude-opus-5-5/medium 2026-11-24	Mapa matrik
+soatrebon/2384	claude-opus-5-5/medium 2026-11-11	Mapa matrik
+soatrebon/2384	claude-opus-5-5/medium 2026-11-21	Mapa matrik
+soatrebon/2384	claude-opus-5-5/medium 2026-11-24	Mapa matrik
+soatrebon/2387	claude-opus-5-5/medium 2026-11-12	Mapa matrik
+soatrebon/2387	claude-opus-5-5/medium 2026-11-25	Mapa matrik
+soatrebon/2389	claude-opus-5-5/medium 2026-11-12	Mapa matrik
+soatrebon/2403	claude-opus-5-5/medium 2026-11-20	Mapa matrik
+soatrebon/2416	claude-opus-5-5/medium 2026-11-19	Mapa matrik
+soatrebon/2468	claude-opus-5-5/medium 2026-11-11	Mapa matrik
+soatrebon/2468	claude-opus-5-5/medium 2026-11-22	Mapa matrik
+soatrebon/2469	claude-opus-5-5/medium 2026-11-11	Mapa matrik
+soatrebon/2469	claude-opus-5-5/medium 2026-11-20	Mapa matrik
+soatrebon/2472	claude-opus-5-5/medium 2026-11-11	Mapa matrik
+soatrebon/2472	claude-opus-5-5/medium 2026-11-20	Mapa matrik
+soatrebon/2472	claude-opus-5-5/medium 2026-11-22	Mapa matrik
+soatrebon/2472	claude-opus-5-5/medium 2026-11-23 (dočtení)	Mapa matrik
+soatrebon/2472	claude-opus-5-5/medium 2026-11-25	Mapa matrik
+soatrebon/2472	claude-opus-5-5/medium 2026-11-26	Mapa matrik
+soatrebon/2473	claude-opus-5-5/medium 2026-11-11	Mapa matrik
+soatrebon/2474	claude-opus-5-5/medium 2026-11-11	Mapa matrik
+soatrebon/2474	claude-opus-5-5/medium 2026-11-26	Mapa matrik
+soatrebon/2634	claude-sonnet-5-5/medium 2026-12-25	PecaKL
+soatrebon/2743	claude-opus-5-5/medium 2026-10-23	Neuvedeno
+soatrebon/3349	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/3350	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/3351	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/3352	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/3352	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/3353	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/3354	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/3355	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/3356	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/3356	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/3357	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/3358	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/3358	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/3359	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/3361	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/3362	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/3362	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/3363	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/3363	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/3376	claude-opus-5-5/high 2026-10-29	Neuvedeno
+soatrebon/3377	claude-opus-5-5/high 2026-10-28	Neuvedeno
+soatrebon/3914	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/3919	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/3920	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/4253	claude-opus-5-5/high 2026-11-16	Neuvedeno
+soatrebon/4255	claude-opus-5-5/high 2026-10-30	Neuvedeno
+soatrebon/4262	claude-opus-5-5/high 2026-10-30	Neuvedeno
+soatrebon/4311	claude-opus-5-5/high 2026-10-29	Neuvedeno
+soatrebon/4312	claude-opus-5-5/medium 2026-10-27	Neuvedeno
+soatrebon/4313	claude-opus-5-5/medium 2026-10-23	Neuvedeno
+soatrebon/4313	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+soatrebon/4317	claude-opus-5-5/high 2026-10-28	Neuvedeno
+soatrebon/4318	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+soatrebon/4321	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+soatrebon/4365	claude-opus-5-5/medium 2026-10-23	Neuvedeno
+soatrebon/4382	claude-opus-5-5/medium 2026-10-23	Neuvedeno
+soatrebon/4423	claude-opus-5-5/medium 2026-12-20, ověřil claude-opus-5-6/medium 2026-12-23	pavel-skopek
+soatrebon/4424	claude-opus-5-5/medium 2026-12-20, ověřil claude-opus-5-6/medium 2026-12-23	pavel-skopek
+soatrebon/4433	claude-opus-5-5/medium 2026-12-20, ověřil claude-opus-5-6/medium 2026-12-23	pavel-skopek
+soatrebon/4503	claude-opus-5-5/high 2026-11-16	Neuvedeno
+soatrebon/4503	claude-opus-5-5/medium 2026-11-01	Neuvedeno
+soatrebon/4504	claude-opus-5-5/high 2026-10-29	Neuvedeno
+soatrebon/4504	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+soatrebon/4510	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+soatrebon/4510	claude-opus-5-5/neuvedeno 2026-11-10	Neuvedeno
+soatrebon/4517	claude-opus-5-5/high 2026-10-29	Neuvedeno
+soatrebon/4517	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+soatrebon/4519	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+soatrebon/4530	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+soatrebon/4600	claude-opus-5-5/high 2026-10-28	Neuvedeno
+soatrebon/4601	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+soatrebon/4607	claude-opus-5-5/high 2026-10-28	Neuvedeno
+soatrebon/4613	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+soatrebon/4646	claude-opus-5-5/medium 2026-11-29	Mapa matrik
+soatrebon/4646	claude-opus-5-5/medium 2026-12-03	Mapa matrik
+soatrebon/4892	claude-opus-5-5/high 2026-10-29	Neuvedeno
+soatrebon/4893	claude-opus-5-5/high 2026-10-29	Neuvedeno
+soatrebon/4894	claude-opus-5-5/high 2026-10-28	Neuvedeno
+soatrebon/4899	claude-opus-5-5/high 2026-10-29	Neuvedeno
+soatrebon/4983	claude-opus-5-5/medium 2026-11-20	Mapa matrik
+soatrebon/4984	claude-opus-5-5/medium 2026-11-20	Mapa matrik
+soatrebon/5144	claude-opus-5-5/medium 2026-11-11	Mapa matrik
+soatrebon/5146	claude-opus-5-5/medium 2026-11-11	Mapa matrik
+soatrebon/5146	claude-opus-5-5/medium 2026-11-26	Mapa matrik
+soatrebon/5147	claude-opus-5-5/medium 2026-11-11	Mapa matrik
+soatrebon/5147	claude-opus-5-5/medium 2026-11-26	Mapa matrik
+soatrebon/5148	claude-opus-5-5/high 2026-11-19	Neuvedeno
+soatrebon/5150	claude-opus-5-5/medium 2026-11-11	Mapa matrik
+soatrebon/5151	claude-opus-5-5/medium 2026-11-11	Mapa matrik
+soatrebon/5151	claude-opus-5-5/medium 2026-11-26	Mapa matrik
+soatrebon/5256	claude-opus-5-5/high 2026-11-03	Neuvedeno
+soatrebon/5256	claude-opus-5-5/high 2026-11-17	Neuvedeno
+soatrebon/5256	claude-opus-5-5/high 2026-11-18	Neuvedeno
+soatrebon/5256	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+soatrebon/5263	claude-opus-5-5/high 2026-11-17	Neuvedeno
+soatrebon/5263	claude-opus-5-5/medium 2026-11-01	Neuvedeno
+soatrebon/5321	claude-opus-5-5/medium 2026-11-23	Mapa matrik
+soatrebon/5394	claude-opus-5-5/high 2026-11-18	Neuvedeno
+soatrebon/5397	claude-opus-5-5/high 2026-11-17	Neuvedeno
+soatrebon/5399	claude-opus-5-5/high 2026-11-17	Neuvedeno
+soatrebon/5399	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+soatrebon/5400	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+soatrebon/5400	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+soatrebon/5409	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+soatrebon/5409	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+soatrebon/5534	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/5535	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/5537	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/5538	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/5539	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/5543	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/5551	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/5552	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/5554	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/5560	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/5561	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/5563	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/5568	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/5634	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/5635	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/5636	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/5642	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/5645	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/5647	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/5650	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/5681	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+soatrebon/5752	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+soatrebon/5758	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+soatrebon/5803	claude-opus-5-5/high 2026-10-29	Neuvedeno
+soatrebon/5847	claude-opus-5-5/high 2026-10-28	Neuvedeno
+soatrebon/6181	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/6187	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/632275	claude-opus-5-5/neuvedeno 2026-11-10	Neuvedeno
+soatrebon/633674	claude-opus-5-5/neuvedeno 2026-11-10	Neuvedeno
+soatrebon/633686	claude-opus-5-5/neuvedeno 2026-11-10	Neuvedeno
+soatrebon/633913	claude-opus-5-5/neuvedeno 2026-11-10	Neuvedeno
+soatrebon/633931	claude-opus-5-5/neuvedeno 2026-11-10	Neuvedeno
+soatrebon/637163	claude-opus-5-5/neuvedeno 2026-11-10	Neuvedeno
+soatrebon/637306	claude-opus-5-5/neuvedeno 2026-11-10	Neuvedeno
+soatrebon/6782	claude-opus-5-5/medium 2026-12-20, ověřil claude-opus-5-6/medium 2026-12-23	pavel-skopek
+soatrebon/6783	claude-opus-5-5/medium 2026-12-20, ověřil claude-opus-5-6/medium 2026-12-23	pavel-skopek
+soatrebon/7162	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/7615	claude-opus-5-5/medium 2026-11-22	Mapa matrik
+soatrebon/7616	claude-opus-5-5/medium 2026-11-24	Mapa matrik
+soatrebon/7616	claude-opus-5-5/medium 2026-11-28	Mapa matrik
+soatrebon/7616	claude-opus-5-5/medium 2026-12-03 (Třeboň 7616 plné rozlišení)	Mapa matrik
+soatrebon/7617	claude-opus-5-5/medium 2026-11-22	Mapa matrik
+soatrebon/7617	claude-opus-5-5/medium 2026-11-28	Mapa matrik
+soatrebon/7618	claude-opus-5-5/medium 2026-11-12	Mapa matrik
+soatrebon/7618	claude-opus-5-5/medium 2026-11-21	Mapa matrik
+soatrebon/7618	claude-opus-5-5/medium 2026-11-22	Mapa matrik
+soatrebon/7618	claude-opus-5-5/medium 2026-11-24	Mapa matrik
+soatrebon/7618	claude-opus-5-5/medium 2026-11-26	Mapa matrik
+soatrebon/7632	claude-opus-5-5/medium 2026-11-19	Mapa matrik
+soatrebon/7634	claude-opus-5-5/medium 2026-11-12	Mapa matrik
+soatrebon/7635	claude-opus-5-5/medium 2026-11-16	Mapa matrik
+soatrebon/7635	claude-opus-5-5/medium 2026-11-20	Mapa matrik
+soatrebon/7636	claude-opus-5-5/medium 2026-11-22	Mapa matrik
+soatrebon/7671	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/7771	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/7772	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/7773	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/7799	claude-opus-5-5/high 2026-11-03	Neuvedeno
+soatrebon/7854	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/7854	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/7855	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/7855	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/7856	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/7856	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/7857	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/7857	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/7858	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/7879	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/7879	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/7894	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/8021	claude-opus-5-5/high 2026-11-18	Neuvedeno
+soatrebon/8022	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+soatrebon/8024	claude-opus-5-5/high 2026-11-17	Neuvedeno
+soatrebon/8026	claude-opus-5-5/high 2026-11-19	Neuvedeno
+soatrebon/8026	claude-opus-5-5/medium 2026-10-23	Neuvedeno
+soatrebon/8031	claude-opus-5-5/high 2026-11-19	Neuvedeno
+soatrebon/8032	claude-opus-5-5/high 2026-11-19	Neuvedeno
+soatrebon/8033	claude-opus-5-5/high 2026-11-19	Neuvedeno
+soatrebon/8043	claude-opus-5-5/high 2026-11-18	Neuvedeno
+soatrebon/8045	claude-opus-5-5/high 2026-11-19	Neuvedeno
+soatrebon/8045	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+soatrebon/8056	claude-opus-5-5/high 2026-11-17	Neuvedeno
+soatrebon/8057	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+soatrebon/8061	claude-opus-5-5/high 2026-11-19	Neuvedeno
+soatrebon/8137	claude-opus-5-6/medium 2026-12-24	pavel-skopek
+soatrebon/8138	claude-opus-5-6/medium 2026-12-24	pavel-skopek
+soatrebon/8139	claude-opus-5-6/medium 2026-12-24	pavel-skopek
+soatrebon/8139	claude-opus-5-6/medium 2026-12-25	pavel-skopek
+soatrebon/8140	claude-opus-5-6/medium 2026-12-24	pavel-skopek
+soatrebon/8140	claude-opus-5-6/medium 2026-12-25	pavel-skopek
+soatrebon/8242	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/8243	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/8246	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/8247	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/8249	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/8773	claude-opus-5-6/medium 2026-12-24	pavel-skopek
+soatrebon/8773	claude-opus-5-6/medium 2026-12-25	pavel-skopek
+soatrebon/9092	claude-opus-5-5/medium 2026-10-23	Neuvedeno
+soatrebon/9102	claude-opus-5-5/high 2026-11-03	Neuvedeno
+soatrebon/9107	claude-opus-5-5/medium 2026-10-27	Neuvedeno
+soatrebon/9115	claude-opus-5-5/high 2026-10-28	Neuvedeno
+soatrebon/9116	claude-opus-5-5/high 2026-10-28	Neuvedeno
+soatrebon/9200	claude-opus-5-6/high 2026-12-29	Neuvedeno
+soatrebon/9343	claude-opus-5-5/medium 2026-11-11	Mapa matrik
+soatrebon/9343	claude-opus-5-5/medium 2026-11-26	Mapa matrik
+soatrebon/9804	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/9805	claude-opus-5-6/high (z dějin domu, přeneseno 2026-12-23)	Mapa matrik
+soatrebon/9805	claude-opus-5-6/high 2026-12-29	Neuvedeno
+vca/057bc09a	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+vca/05929711	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+vca/05929711	claude-opus-5-5/medium 2026-11-14	Neuvedeno
+vca/073c53b5	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+vca/073c53b5	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+vca/0788cb9f	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/086ca9e8	claude-opus-5-5/high 2026-11-18	Neuvedeno
+vca/086ca9e8	claude-opus-5-5/neuvedeno 2026-11-13	Neuvedeno
+vca/08b92a05	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+vca/091d3e7a	claude-opus-5-5/high 2026-11-19 (z rodokmenu)	Mapa matrik
+vca/091d3e7a	claude-opus-5-6/high 2026-12-22 (z rodokmenu)	Mapa matrik
+vca/091d3e7a	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/0db3b2da	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+vca/0edf6341	claude-opus-5-6/high (z rodokmenu, přeneseno 2026-12-24)	Mapa matrik
+vca/100527d6	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+vca/100527d6	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+vca/1139fa79	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+vca/1227d3d8	claude-opus-5-5/neuvedeno 2026-11-13	Neuvedeno
+vca/139956a9	claude-opus-5-5/high 2026-10-30	Neuvedeno
+vca/139956a9	claude-opus-5-5/high 2026-11-06	Neuvedeno
+vca/139956a9	claude-opus-5-5/neuvedeno 2026-11-11	Neuvedeno
+vca/13e7e081	claude-opus-5-5/high 2026-10-30	Neuvedeno
+vca/13e7e081	claude-opus-5-5/high 2026-11-20	Neuvedeno
+vca/13fd443f	claude-opus-5-5/neuvedeno 2026-11-10	Neuvedeno
+vca/14da1152	claude-opus-5-5/medium 2026-10-22 (z rodokmenu)	Mapa matrik
+vca/14da1152	claude-opus-5-6/high 2026-12-22 (z rodokmenu)	Mapa matrik
+vca/14da1152	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/15c96967	claude-opus-5-5/high 2026-11-08	Neuvedeno
+vca/17161f9c	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+vca/1ae253b4	claude-opus-5-5/high 2026-11-20 (z rodokmenu)	Mapa matrik
+vca/1b3c14da	claude-opus-5-5/high 2026-10-30	Neuvedeno
+vca/1b3c14da	claude-opus-5-5/high 2026-11-08	Neuvedeno
+vca/1d5a5d84	claude-opus-5-5/medium 2026-10-23 (z rodokmenu)	Mapa matrik
+vca/1e0a402b	claude-opus-5-5/high 2026-11-20	Neuvedeno
+vca/1eb564a0	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+vca/1f963157	claude-opus-5-5/high 2026-10-29	Neuvedeno
+vca/1f963157	claude-opus-5-5/high 2026-11-03	Neuvedeno
+vca/20865b3a	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/21951eef	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+vca/22bd40e5	claude-opus-5-5/medium 2026-10-23 (z rodokmenu)	Mapa matrik
+vca/23385249	claude-opus-5-5/high 2026-10-30	Neuvedeno
+vca/24656d28	claude-opus-5-5/high 2026-10-30	Neuvedeno
+vca/24656d28	claude-opus-5-5/high 2026-11-06	Neuvedeno
+vca/24656d28	claude-opus-5-5/neuvedeno 2026-11-11	Neuvedeno
+vca/24d83791	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/252e013e	claude-opus-5-5/high 2026-10-29	Neuvedeno
+vca/252e013e	claude-opus-5-5/high 2026-10-30	Neuvedeno
+vca/25daa222	claude-opus-5-5/medium 2026-11-09	Neuvedeno
+vca/2894f83d	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+vca/28ef48c4	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+vca/28ef48c4	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+vca/2b91d562	claude-opus-5-5/high 2026-10-29	Neuvedeno
+vca/2d51635f	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/2d52e27e	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/2d5ee7b1	claude-opus-5-5/neuvedeno 2026-11-13	Neuvedeno
+vca/2fc3e1d4	claude-opus-5-5/medium 2026-10-23 (z rodokmenu)	Mapa matrik
+vca/31523fc4	claude-opus-5-5/neuvedeno 2026-11-11	Neuvedeno
+vca/319c1781	claude-opus-5-5/high 2026-10-30	Neuvedeno
+vca/3225b7a4	claude-opus-5-5/neuvedeno 2026-11-11	Neuvedeno
+vca/32a4c2b4	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+vca/32a4c2b4	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+vca/37f9ebc7	claude-opus-5-6/high (z rodokmenu, přeneseno 2026-12-24)	Mapa matrik
+vca/37f9ebc7	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/38020cae	claude-opus-5-5/neuvedeno 2026-11-11	Neuvedeno
+vca/3982db9b	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/39af7d70	claude-opus-5-5/high 2026-11-06	Neuvedeno
+vca/3a072349	claude-opus-5-5/high 2026-10-30	Neuvedeno
+vca/3a072349	claude-opus-5-5/high 2026-11-05	Neuvedeno
+vca/3a072349	claude-opus-5-5/neuvedeno 2026-11-10	Neuvedeno
+vca/3a072349	claude-opus-5-5/neuvedeno 2026-11-11	Neuvedeno
+vca/3aefbdf5	claude-opus-5-5/high 2026-11-06	Neuvedeno
+vca/3bc09c98	claude-opus-5-5/high 2026-10-30	Neuvedeno
+vca/3cb5ea62	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/3d2ce2e6	claude-opus-5-5/medium 2026-10-22 (z rodokmenu)	Mapa matrik
+vca/3e0b035f	claude-opus-5-5/neuvedeno 2026-11-13	Neuvedeno
+vca/3e0c053b	claude-opus-5-5/high 2026-11-08	Neuvedeno
+vca/3e0c053b	claude-opus-5-5/high 2026-11-20	Neuvedeno
+vca/3e0c053b	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+vca/3e0c053b	claude-opus-5-5/neuvedeno 2026-11-10	Neuvedeno
+vca/3e0c053b	claude-opus-5-5/neuvedeno 2026-11-13	Neuvedeno
+vca/3e89a59e	claude-opus-5-5/neuvedeno 2026-11-10	Neuvedeno
+vca/3f5e524b	claude-opus-5-5/medium 2026-11-14	Neuvedeno
+vca/41725265	claude-opus-5-5/high 2026-10-30	Neuvedeno
+vca/41725265	claude-opus-5-5/high 2026-11-06	Neuvedeno
+vca/41725265	claude-opus-5-5/neuvedeno 2026-11-11	Neuvedeno
+vca/41836205	claude-opus-5-5/high 2026-11-08	Neuvedeno
+vca/418c5912	claude-opus-5-5/neuvedeno 2026-11-10	Neuvedeno
+vca/43c88b6d	claude-opus-5-5/neuvedeno 2026-11-07	Neuvedeno
+vca/44b4deab	claude-opus-5-5/high 2026-11-20 (z rodokmenu)	Mapa matrik
+vca/44b4deab	claude-opus-5-5/medium 2026-10-23 (z rodokmenu)	Mapa matrik
+vca/44b4deab	claude-opus-5-6/high 2026-12-22 (z rodokmenu)	Mapa matrik
+vca/44b4deab	claude-opus-5-6/high 2026-12-22 (z rodokmenu, druhé čtení)	Mapa matrik
+vca/46446dff	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+vca/4650bdb3	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+vca/485675c0	claude-opus-5-5/high 2026-11-08	Neuvedeno
+vca/498e1eab	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/4a6751df	claude-opus-5-5/high 2026-11-20	Neuvedeno
+vca/4b75516b	claude-opus-5-5/neuvedeno 2026-11-13	Neuvedeno
+vca/4bc3877e	claude-opus-5-5/high 2026-11-19 (z rodokmenu)	Mapa matrik
+vca/4c390291	claude-opus-5-5/high 2026-11-19 (z rodokmenu)	Mapa matrik
+vca/4c894307	claude-opus-5-5/medium 2026-11-14	Neuvedeno
+vca/4f7b2300	claude-opus-5-5/medium 2026-10-20 (z rodokmenu)	Mapa matrik
+vca/4f7b2300	claude-opus-5-5/medium 2026-10-23 (z rodokmenu)	Mapa matrik
+vca/4fb8e26c	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+vca/50baeb37	claude-opus-5-5/neuvedeno 2026-11-11	Neuvedeno
+vca/523b27e8	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+vca/537fb104	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+vca/572e91d2	claude-opus-5-5/neuvedeno 2026-11-13	Neuvedeno
+vca/5854b841	claude-opus-5-5/neuvedeno 2026-11-13	Neuvedeno
+vca/5a2137af	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+vca/5a2137af	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+vca/5d07bf50	claude-opus-5-5/neuvedeno 2026-11-11	Neuvedeno
+vca/5e0ba59a	claude-opus-5-5/medium 2026-10-21 (z rodokmenu)	Mapa matrik
+vca/614b55db	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+vca/614b55db	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+vca/614b55db	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+vca/61eed2f9	claude-opus-5-5/neuvedeno 2026-11-10	Neuvedeno
+vca/670de01e	claude-opus-5-5/neuvedeno 2026-11-10	Neuvedeno
+vca/6733720b	claude-opus-5-5/medium 2026-11-14	Neuvedeno
+vca/6733720b	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+vca/69f0a137	claude-opus-5-5/neuvedeno 2026-11-13	Neuvedeno
+vca/6a5c62f4	claude-opus-5-5/medium 2026-11-08	Neuvedeno
+vca/6acc8708	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/6b29985a	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+vca/6ebf7771	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-28)	Mapa matrik
+vca/6ebf7771	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-28), druhý zápis téhož dne na straně	Mapa matrik
+vca/6ebf7771	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-28), třetí zápis téhož dne na straně	Mapa matrik
+vca/6ee096f6	claude-opus-5-5/medium 2026-10-20 (z rodokmenu)	Mapa matrik
+vca/6f01a487	claude-opus-5-5/medium 2026-10-22 (z rodokmenu)	Mapa matrik
+vca/706c273b	claude-opus-5-5/high 2026-11-08	Neuvedeno
+vca/706c273b	claude-opus-5-5/high 2026-11-20	Neuvedeno
+vca/706c273b	claude-opus-5-5/medium 2026-11-01	Neuvedeno
+vca/706c273b	claude-opus-5-5/neuvedeno 2026-11-13	Neuvedeno
+vca/70b21fe2	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+vca/719203a4	claude-opus-5-5/high 2026-11-20 (z rodokmenu)	Mapa matrik
+vca/71f912a9	claude-opus-5-5/medium 2026-10-21 (z rodokmenu)	Mapa matrik
+vca/7222708d	claude-opus-5-5/high 2026-11-04	Neuvedeno
+vca/72942b9f	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+vca/74d05283	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+vca/75d3ebae	claude-opus-5-5/high 2026-10-30	Neuvedeno
+vca/792289db	claude-opus-5-5/medium 2026-10-23 (z rodokmenu)	Mapa matrik
+vca/79c4b5f4	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+vca/7b31fd1c	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/7d0b8d06	claude-opus-5-5/high 2026-11-08	Neuvedeno
+vca/7fdc8f9c	claude-opus-5-5/high 2026-10-30	Neuvedeno
+vca/7fdc8f9c	claude-opus-5-5/high 2026-11-08	Neuvedeno
+vca/7fdc8f9c	claude-opus-5-5/medium 2026-11-02	Neuvedeno
+vca/7fdc8f9c	claude-opus-5-5/neuvedeno 2026-11-10	Neuvedeno
+vca/814ab462	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/8182c1fa	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/82d3e955	claude-opus-5-5/high 2026-11-20 (z rodokmenu)	Mapa matrik
+vca/82d3e955	claude-opus-5-5/medium 2026-10-22 (z rodokmenu)	Mapa matrik
+vca/8344294f	claude-opus-5-5/high 2026-10-30	Neuvedeno
+vca/8344294f	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+vca/8344294f	claude-opus-5-5/neuvedeno 2026-11-13	Neuvedeno
+vca/83585462	claude-opus-5-5/medium 2026-11-29	Neuvedeno
+vca/8476ea90	claude-opus-5-5/high 2026-11-20 (z rodokmenu)	Mapa matrik
+vca/8476ea90	claude-opus-5-5/medium 2026-10-22 (z rodokmenu)	Mapa matrik
+vca/8476ea90	claude-opus-5-6/high (z rodokmenu, přeneseno 2026-12-24)	Mapa matrik
+vca/8476ea90	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/84c3837b	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/85c15598	claude-opus-5-5/medium 2026-11-08	Neuvedeno
+vca/862c96a8	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/896b1d7c	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+vca/8dfdfd48	claude-opus-5-5/neuvedeno 2026-11-13	Neuvedeno
+vca/8ed95d2d	claude-opus-5-5/medium 2026-11-08	Neuvedeno
+vca/8ed95d2d	claude-opus-5-5/medium 2026-11-14	Neuvedeno
+vca/9126d628	claude-opus-5-5/high 2026-11-05	Neuvedeno
+vca/917ccdd4	claude-opus-5-5/medium 2026-10-23 (z rodokmenu)	Mapa matrik
+vca/92582e21	claude-opus-5-5/high 2026-10-29	Neuvedeno
+vca/92a20b28	claude-opus-5-5/high 2026-11-19 (z rodokmenu)	Mapa matrik
+vca/92a484fc	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+vca/961ea9a8	claude-opus-5-5/high 2026-10-30	Neuvedeno
+vca/961ea9a8	claude-opus-5-5/high 2026-11-02	Neuvedeno
+vca/96c8a306	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+vca/96e31260	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-27)	Mapa matrik
+vca/96e31260	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-27), druhý zápis téhož dne na straně	Mapa matrik
+vca/96e31260	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-27), oprava jména kněze podle podpisu	Mapa matrik
+vca/97c3c8e3	claude-opus-5-5/medium 2026-11-08	Neuvedeno
+vca/985f7f12	claude-opus-5-6/high (z rodokmenu, přeneseno 2026-12-24)	Mapa matrik
+vca/98b58686	claude-opus-5-5/high 2026-10-30	Neuvedeno
+vca/98b58686	claude-opus-5-5/high 2026-11-03	Neuvedeno
+vca/98b58686	claude-opus-5-5/neuvedeno 2026-11-10	Neuvedeno
+vca/98fca3e3	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+vca/9b39cfe6	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/9b39cfe6	claude-sonnet-5-6/high (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/9ce8ec27	claude-opus-5-5/high 2026-10-30	Neuvedeno
+vca/9ce8ec27	claude-opus-5-5/high 2026-11-08	Neuvedeno
+vca/9ce8ec27	claude-opus-5-5/neuvedeno 2026-11-13	Neuvedeno
+vca/9d3de218	claude-opus-5-5/medium 2026-10-23 (z rodokmenu)	Mapa matrik
+vca/9dac42dd	claude-opus-5-5/neuvedeno 2026-11-10	Neuvedeno
+vca/9dac42dd	claude-opus-5-5/neuvedeno 2026-11-11	Neuvedeno
+vca/a1bc4ea6	claude-opus-5-5/neuvedeno 2026-11-13	Neuvedeno
+vca/a219bfc7	claude-opus-5-5/neuvedeno 2026-11-06	Neuvedeno
+vca/a219bfc7	claude-opus-5-5/neuvedeno 2026-11-07	Neuvedeno
+vca/a27fcadd	claude-opus-5-5/medium 2026-10-23 (z rodokmenu)	Mapa matrik
+vca/a47d6fe4	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/a5bfedb4	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+vca/a5bfedb4	claude-opus-5-5/medium 2026-11-14	Neuvedeno
+vca/a6a1c1b8	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/a6bc129b	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+vca/a7e47710	claude-opus-5-5/neuvedeno 2026-11-13	Neuvedeno
+vca/a926a7da	claude-opus-5-5/medium 2026-11-18	Neuvedeno
+vca/a926a7da	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+vca/aac5cab6	claude-opus-5-6/high (z rodokmenu, přeneseno 2026-12-24)	Mapa matrik
+vca/aac5cab6	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/ab305e21	claude-opus-5-5/high 2026-10-30	Neuvedeno
+vca/ab3d02b2	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/ac868dd5	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+vca/accdf85e	claude-opus-5-5/medium 2026-10-23 (z rodokmenu)	Mapa matrik
+vca/ad3d8dc5	claude-opus-5-5/medium 2026-11-14	Neuvedeno
+vca/ad50fb72	claude-opus-5-5/neuvedeno 2026-11-13	Neuvedeno
+vca/ad64f62f	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+vca/ad64f62f	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+vca/ad64f62f	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+vca/ae6ba982	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/b135ae94	claude-opus-5-5/neuvedeno 2026-11-13	Neuvedeno
+vca/b2400fd7	claude-opus-5-5/high 2026-11-08	Neuvedeno
+vca/b4d2f9ad	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+vca/b60da59c	claude-opus-5-5/medium 2026-11-04	Neuvedeno
+vca/b6277f9f	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+vca/b7634dcb	claude-opus-5-5/medium 2026-10-23 (z rodokmenu)	Mapa matrik
+vca/b7b4fd9d	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+vca/ba84fbe1	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Mapa matrik
+vca/bac5985d	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+vca/bac5985d	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+vca/bd32c3f6	claude-opus-5-5/high 2026-11-06	Neuvedeno
+vca/bd32c3f6	claude-opus-5-5/high 2026-11-08	Neuvedeno
+vca/bd438143	claude-opus-5-5/medium 2026-11-08	Neuvedeno
+vca/bd48710b	claude-opus-5-5/high 2026-10-30	Neuvedeno
+vca/bd48710b	claude-opus-5-5/high 2026-11-04	Neuvedeno
+vca/bf4adcae	claude-opus-5-6/high (z rodokmenu, oprava čtení 2026-12-24)	Mapa matrik
+vca/bf4adcae	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/c02439ab	claude-opus-5-5/high 2026-11-19 (z rodokmenu)	Mapa matrik
+vca/c02439ab	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/c0673c5d	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/c0696f55	claude-opus-5-5/high 2026-11-20 (z rodokmenu)	Mapa matrik
+vca/c133c812	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/c3132a6a	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+vca/c52d1e45	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+vca/c6c450e0	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Mapa matrik
+vca/c6e3fb47	claude-opus-5-5/medium 2026-11-07	Neuvedeno
+vca/c8c2b675	claude-fable-5-2/medium 2026-11-14 (z rodokmenu)	Mapa matrik
+vca/c8c2b675	claude-opus-5-5/medium 2026-10-20 (z rodokmenu)	Mapa matrik
+vca/c8c2b675	claude-opus-5-5/medium 2026-10-23 (z rodokmenu)	Mapa matrik
+vca/ca129fc1	claude-opus-5-5/high 2026-11-06	Neuvedeno
+vca/ca73c8c5	claude-opus-5-5/high 2026-10-29	Neuvedeno
+vca/cafce84e	claude-opus-5-5/neuvedeno 2026-10-27	Neuvedeno
+vca/cafce84e	claude-opus-5-5/neuvedeno 2026-11-07	Neuvedeno
+vca/cafce84e	claude-opus-5-5/neuvedeno 2026-11-23	Neuvedeno
+vca/cb0bbd21	claude-opus-5-5/medium 2026-11-14	Neuvedeno
+vca/cdbfe830	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/ce883707	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+vca/ceb7e2c9	claude-opus-5-5/medium 2026-11-15	Neuvedeno
+vca/cfc5abb8	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/d0c9f546	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+vca/d8cdf2e7	claude-opus-5-5/neuvedeno 2026-11-07	Neuvedeno
+vca/d8cdf2e7	claude-opus-5-5/neuvedeno 2026-11-08	Neuvedeno
+vca/d8cdf2e7	claude-opus-5-5/neuvedeno 2026-11-11	Neuvedeno
+vca/da7c3ddd	claude-opus-5-5/medium 2026-10-20 (z rodokmenu)	Mapa matrik
+vca/da7c3ddd	claude-opus-5-5/medium 2026-10-23 (z rodokmenu)	Mapa matrik
+vca/debfa908	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+vca/debfa908	claude-opus-5-5/medium 2026-11-20	Neuvedeno
+vca/df176236	claude-opus-5-5/medium 2026-11-22	Neuvedeno
+vca/df945bc2	claude-opus-5-5/medium 2026-10-23 (z rodokmenu)	Mapa matrik
+vca/e387ed32	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Mapa matrik
+vca/e3d0aca7	claude-opus-5-5/neuvedeno 2026-11-13	Neuvedeno
+vca/e3dccf61	claude-opus-5-5/high 2026-11-02	Neuvedeno
+vca/e3dccf61	claude-opus-5-5/neuvedeno 2026-11-10	Neuvedeno
+vca/e3dccf61	claude-opus-5-5/neuvedeno 2026-11-11	Neuvedeno
+vca/e3e0be32	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/e4693eaa	claude-opus-5-5/high 2026-11-06	Neuvedeno
+vca/e63b8ac6	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+vca/e6a16a37	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+vca/e74b95a4	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+vca/e74b95a4	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+vca/e7614284	claude-opus-5-5/high 2026-11-03	Neuvedeno
+vca/e897187a	claude-opus-5-5/medium 2026-10-23 (z rodokmenu)	Mapa matrik
+vca/e93e2be0	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-28)	Mapa matrik
+vca/e93e2be0	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-28), druhý zápis téhož dne na straně	Mapa matrik
+vca/e93e2be0	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-28), pátý zápis téhož dne na straně	Mapa matrik
+vca/e93e2be0	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-28), třetí zápis téhož dne na straně	Mapa matrik
+vca/e93e2be0	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-28), čtvrtý zápis téhož dne na straně	Mapa matrik
+vca/e94ec61d	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/e99abc46	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/eb38d542	claude-opus-5-5/medium 2026-11-06	Neuvedeno
+vca/eb38d542	claude-opus-5-5/medium 2026-11-10	Neuvedeno
+vca/eb7a0614	claude-opus-5-5/high 2026-11-06	Neuvedeno
+vca/ece8ab97	claude-opus-5-6/high (z rodokmenu, přeneseno 2026-12-24)	Mapa matrik
+vca/ece8ab97	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+vca/ee904cea	claude-opus-5-5/high 2026-11-08	Neuvedeno
+vca/ee904cea	claude-opus-5-5/high 2026-11-20	Neuvedeno
+vca/ee904cea	claude-opus-5-5/medium 2026-11-01	Neuvedeno
+vca/ee904cea	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+vca/ee904cea	claude-opus-5-5/neuvedeno 2026-11-11	Neuvedeno
+vca/ee904cea	claude-opus-5-5/neuvedeno 2026-11-13	Neuvedeno
+vca/f45e8c44	claude-fable-5-2/medium 2026-11-14 (z rodokmenu)	Mapa matrik
+vca/f45e8c44	claude-opus-5-5/medium 2026-10-22 (z rodokmenu)	Mapa matrik
+vca/f45e8c44	claude-opus-5-5/medium 2026-10-23 (z rodokmenu)	Mapa matrik
+vca/f45e8c44	claude-opus-5-6/high 2026-12-22 (z rodokmenu)	Mapa matrik
+vca/f53b0b58	claude-opus-5-5/medium 2026-11-11	Neuvedeno
+vca/f62f7ac6	claude-opus-5-5/medium 2026-11-14	Neuvedeno
+vca/f68fb0f4	claude-opus-5-5/high 2026-11-20	Neuvedeno
+vca/f68fb0f4	claude-opus-5-5/neuvedeno 2026-11-11	Neuvedeno
+vca/f753c29b	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+vca/f753c29b	claude-opus-5-5/medium 2026-11-30	Neuvedeno
+vca/f816fc1e	claude-opus-5-5/high 2026-10-28	Neuvedeno
+vca/f816fc1e	claude-opus-5-5/high 2026-10-29	Neuvedeno
+vca/f816fc1e	claude-opus-5-5/high 2026-11-04	Neuvedeno
+vca/f816fc1e	claude-opus-5-5/high 2026-11-05	Neuvedeno
+vca/f816fc1e	claude-opus-5-5/medium 2026-10-26	Neuvedeno
+vca/f8e0181a	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+vca/fa7c9344	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+vca/fa9f30f2	claude-opus-5-5/medium 2026-11-05	Neuvedeno
+vca/fa9f30f2	claude-opus-5-5/medium 2026-11-23	Neuvedeno
+vca/fb3d8741	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+vca/fcf51191	claude-opus-5-6/high (z rodokmenu, přeneseno 2026-12-24)	Mapa matrik
+vca/sign-20-4	claude-opus-5-5/high 2026-11-19 (z rodokmenu)	Mapa matrik
+zaopava/be83a952	claude-sonnet-5-6/medium 2026-12-25	PecaKL
+zaopava/be83a9ca	claude-sonnet-5-6/medium 2026-12-25	PecaKL
+zaopava/be83aa4c	claude-sonnet-5-6/medium 2026-12-25	PecaKL
+zaopava/be83ab46	claude-sonnet-5-6/medium 2026-12-25	PecaKL
+zaopava/be83ac36	claude-sonnet-5-5/medium 2026-12-18	PecaKL
+zaopava/be83b406	claude-sonnet-5-6/medium 2026-12-25	PecaKL
+zaopava/be83b47e	claude-sonnet-5-5/medium 2026-12-25	PecaKL
+zaopava/be847512	claude-sonnet-5-5/medium 2026-12-25	PecaKL
+zaopava/be85d9f2	claude-opus-5-6/medium 2026-12-22 (z rodokmenu)	Mapa matrik
+zaopava/be85d9f2	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Neuvedeno
+zaopava/be85dad8	claude-opus-5-6/medium 2026-12-22 (z rodokmenu)	Mapa matrik
+zaopava/be85dad8	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Neuvedeno
+zaopava/be85dcc2	claude-opus-5-6/medium 2026-12-22 (z rodokmenu)	Neuvedeno
+zaopava/be85dcc2	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Neuvedeno
+zaopava/be85dd9e	claude-opus-5-6/medium 2026-12-22 (z rodokmenu)	Mapa matrik
+zaopava/be85dd9e	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Neuvedeno
+zaopava/be85df60	claude-opus-5-6/medium 2026-12-22 (z rodokmenu)	Mapa matrik
+zaopava/be85df60	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Neuvedeno
+zaopava/be85e67c	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be85e956	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be85eb2c	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be85ecf8	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be85f23e	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be85f2ac	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be85f324	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be85f482	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be85f4f0	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be85f55e	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be85f9a0	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be862664	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Neuvedeno
+zaopava/be863712	claude-opus-5-6/medium 2026-12-22 (z rodokmenu)	Neuvedeno
+zaopava/be863712	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Neuvedeno
+zaopava/be863780	claude-opus-5-6/medium 2026-12-31 (z rodokmenu)	Neuvedeno
+zaopava/be871876	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Neuvedeno
+zaopava/be87246a	claude-opus-5-6/medium 2026-12-22 (z rodokmenu)	Neuvedeno
+zaopava/be87246a	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Neuvedeno
+zaopava/be87246a	claude-opus-5-6/medium 2026-12-31 (z rodokmenu)	Neuvedeno
+zaopava/be8724d8	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Neuvedeno
+zaopava/be872546	claude-opus-5-6/medium 2026-12-22 (z rodokmenu)	Mapa matrik
+zaopava/be872546	claude-opus-5-6/medium 2026-12-26 (z rodokmenu)	Neuvedeno
+zaopava/be872546	claude-opus-5-6/medium 2026-12-29 (z rodokmenu)	Neuvedeno
+zaopava/be8725be	claude-opus-5-6/medium 2026-12-22 (z rodokmenu)	Neuvedeno
+zaopava/be8725be	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Neuvedeno
+zaopava/be873180	claude-opus-5-6/medium 2026-12-22 (z rodokmenu)	Neuvedeno
+zaopava/be873180	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Neuvedeno
+zaopava/be873270	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Neuvedeno
+zaopava/be8778a2	claude-opus-5-6/medium 2026-12-31 (z rodokmenu)	Neuvedeno
+zaopava/be877f50	claude-opus-5-6/medium 2026-12-25 (z rodokmenu)	Neuvedeno
+zaopava/be877f50	claude-opus-5-6/medium 2026-12-26 (z rodokmenu)	Neuvedeno
+zaopava/be87cab4	claude-opus-5-6/medium 2026-12-22 (z rodokmenu)	Neuvedeno
+zaopava/be87cab4	claude-opus-5-6/medium 2026-12-24 (z rodokmenu)	Neuvedeno
+zaopava/be87cab4	claude-opus-5-6/medium 2026-12-25 (z rodokmenu)	Neuvedeno
+zaopava/be87cb40	claude-opus-5-6/medium 2026-12-22 (z rodokmenu)	Mapa matrik
+zaopava/be87cb40	claude-opus-5-6/medium 2026-12-23 (z rodokmenu)	Neuvedeno
+zaopava/be87cc30	claude-opus-5-6/medium 2026-12-22 (z rodokmenu)	Neuvedeno
+zaopava/be87cc30	claude-opus-5-6/medium 2026-12-23 (z rodokmenu)	Neuvedeno
+zaopava/be87ccb2	claude-opus-5-6/medium 2026-12-22 (z rodokmenu)	Mapa matrik
+zaopava/be87ccb2	claude-opus-5-6/medium 2026-12-23 (z rodokmenu)	Neuvedeno
+zaopava/be87cd34	claude-opus-5-6/medium 2026-12-23 (z rodokmenu)	Neuvedeno
+zaopava/be87cf00	claude-opus-5-6/medium 2026-12-22 (z rodokmenu)	Mapa matrik
+zaopava/be87cf00	claude-opus-5-6/medium 2026-12-23 (z rodokmenu)	Neuvedeno
+zaopava/be87cf6e	claude-opus-5-6/medium 2026-12-31 (z rodokmenu)	Neuvedeno
+zaopava/be8ac1c4	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be8ef866	claude-opus-5-6/medium 2026-12-22 (z rodokmenu)	Neuvedeno
+zaopava/be8ef866	claude-opus-5-6/medium 2026-12-29 (z rodokmenu)	Neuvedeno
+zaopava/be8f1256	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be90ec2a	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be9269c4	claude-opus-5-5/medium 2026-12-18	Neuvedeno
+zaopava/be9371e8	claude-opus-5-5/medium 2026-11-19	Neuvedeno
+zaopava/be9461e8	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be946256	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be956a66	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be956cdc	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be956d5e	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be95a620	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be963572	claude-opus-5-5/medium 2026-12-16	Neuvedeno
+zaopava/be963572	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be96366c	claude-opus-5-5/medium 2026-12-16	Neuvedeno
+zaopava/be963766	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be963932	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be964378	claude-opus-5-5/medium 2026-12-20	Neuvedeno
+zaopava/be9644f4	claude-opus-5-5/medium 2026-12-19	Neuvedeno
+zaopava/be96aa48	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be96b04c	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be96b0ba	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be96bf60	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be96bfce	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be96c032	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be97dbfc	claude-opus-5-5/medium 2026-12-18	Neuvedeno
+zaopava/be97dc88	claude-opus-5-5/medium 2026-12-16	Neuvedeno
+zaopava/be984646	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be984bf0	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be984ce0	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/be987a94	claude-opus-5-6/medium (z dějin domu, přeneseno 2026-12-22)	Mapa matrik
+zaopava/ch-iii-15	claude-opus-5-5/medium 2026-12-16	Neuvedeno
+zaopava/ch-v-26	claude-opus-5-5/medium 2026-12-21	Neuvedeno
+zaopava/et-iv-6	claude-opus-5-6/xhigh (z rodokmenu, přeneseno 2026-12-23)	Mapa matrik
+zaopava/frl-n1787	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+zaopava/p-ii-5	claude-opus-5-6/medium 2026-12-22 (z rodokmenu)	Mapa matrik
+zaopava/p-ii-5	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Neuvedeno
+zaopava/vk-iii-4	claude-opus-5-5/high 2026-11-05	Neuvedeno
+zaopava/vk-iii-4	claude-opus-5-5/high 2026-11-16	Neuvedeno
+zaopava/vk-iii-6	claude-opus-5-5/high 2026-11-18	Neuvedeno
+zaopava/vk-iv-11	claude-opus-5-5/high 2026-10-28	Neuvedeno
+zaopava/vk-iv-11	claude-opus-5-5/high 2026-10-29	Neuvedeno
+zaopava/vk-iv-11	claude-opus-5-5/high 2026-10-30	Neuvedeno
+zaopava/vk-iv-11	claude-opus-5-5/high 2026-11-03	Neuvedeno
+zaopava/vk-iv-11	claude-opus-5-5/high 2026-11-04	Neuvedeno
+zaopava/vk-iv-12	claude-opus-5-5/high 2026-10-27	Neuvedeno
+zaopava/vk-iv-12	claude-opus-5-5/high 2026-10-28	Neuvedeno
+zaopava/vk-iv-12	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+zaopava/vk-iv-13	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+zaopava/vk-iv-14	claude-opus-5-5/high 2026-10-27	Neuvedeno
+zaopava/vk-iv-14	claude-opus-5-5/medium 2026-10-23	Neuvedeno
+zaopava/vk-iv-14	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+zaopava/vk-iv-15	claude-opus-5-5/high 2026-11-08	Neuvedeno
+zaopava/vk-iv-16	claude-opus-5-5/high 2026-10-27	Neuvedeno
+zaopava/vk-iv-16	claude-opus-5-5/high 2026-11-05	Neuvedeno
+zaopava/vk-iv-16	claude-opus-5-5/high 2026-11-06	Neuvedeno
+zaopava/vk-iv-2	claude-opus-5-5/high 2026-11-08	Neuvedeno
+zaopava/vk-iv-2	claude-opus-5-5/medium 2026-11-12	Neuvedeno
+zaopava/vk-iv-20	claude-opus-5-5/high 2026-11-06	Neuvedeno
+zaopava/vk-iv-21	claude-opus-5-5/high 2026-10-27	Neuvedeno
+zaopava/vk-iv-22	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+zaopava/vk-iv-24	claude-opus-5-5/high 2026-10-27	Neuvedeno
+zaopava/vk-iv-24	claude-opus-5-5/medium 2026-10-24	Neuvedeno
+zaopava/vk-iv-3	claude-opus-5-5/high 2026-11-18	Neuvedeno
+zaopava/vk-iv-3	claude-opus-5-5/high 2026-11-20	Neuvedeno
+zaopava/vk-iv-7	claude-opus-5-5/high 2026-11-05	Neuvedeno
+zaopava/vk-iv-7	claude-opus-5-5/high 2026-11-06	Neuvedeno
+zaopava/vk-iv-7	claude-opus-5-5/high 2026-11-16	Neuvedeno
+zaopava/vk-iv-7	claude-opus-5-5/high 2026-11-18	Neuvedeno
+zaopava/vk-vii-19	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+zaopava/vk-vii-5	claude-opus-5-5/high 2026-10-27	Neuvedeno
+zaopava/vk-vii-5	claude-opus-5-5/high 2026-11-06	Neuvedeno
+zaopava/vk-vii-6	claude-opus-5-5/medium 2026-10-25	Neuvedeno
+zaopava/vm-i-15	claude-opus-5-6/medium 2026-12-22 (z rodokmenu)	Mapa matrik
+zaopava/vm-i-15	claude-opus-5-6/medium 2026-12-24 (z rodokmenu)	Neuvedeno
+zaopava/vm-i-15	claude-opus-5-6/medium 2026-12-25 (z rodokmenu)	Neuvedeno
+zaopava/vm-i-15	claude-opus-5-6/medium 2026-12-26 (z rodokmenu)	Neuvedeno
+zaopava/vm-i-16	claude-opus-5-6/medium 2026-12-22 (z rodokmenu)	Neuvedeno
+zaopava/vm-i-16	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Neuvedeno
+zaopava/vm-i-39	claude-opus-5-6/medium 2026-12-22 (z rodokmenu)	Mapa matrik
+zaopava/vm-i-39	claude-opus-5-6/medium 2026-12-25 (z rodokmenu)	Neuvedeno
+zaopava/vm-i-39	claude-opus-5-6/medium 2026-12-26 (z rodokmenu)	Neuvedeno
+zaopava/vm-i-39	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Neuvedeno
+zaopava/vm-i-5	claude-opus-5-6/medium 2026-12-26 (z rodokmenu)	Neuvedeno
+zaopava/vm-i-52	claude-opus-5-6/medium 2026-12-22 (z rodokmenu)	Neuvedeno
+zaopava/vm-i-59	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Neuvedeno
+zaopava/vm-viii-5	claude-opus-5-6/medium 2026-12-30 (z rodokmenu)	Neuvedeno
+zaopava/vs-iv-5	claude-opus-5-5/high 2026-11-05	Neuvedeno
+zaopava/vs-vi-6	claude-opus-5-5/medium 2026-11-03	Neuvedeno
+zaopava/vs-vi-8	claude-opus-5-5/medium 2026-11-03	Neuvedeno

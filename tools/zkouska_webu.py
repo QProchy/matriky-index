@@ -5,6 +5,7 @@ webech (tools/indexy_jinde.py a jejich výběr podle obce na stránkách).
 
     python tools/zkouska_webu.py
 """
+import collections
 import contextlib
 import csv
 import datetime as dt
@@ -18,6 +19,8 @@ import tempfile
 from pathlib import Path
 
 sys.path[:0] = [str(Path(__file__).resolve().parent), str(Path(__file__).resolve().parent / "scan")]
+import cteni as ct  # noqa: E402
+import ctenari  # noqa: E402
 import indexy_jinde as ij  # noqa: E402
 import slusne  # noqa: E402
 import statistiky_zapisu as sz  # noqa: E402
@@ -319,6 +322,44 @@ for cetl, kdo in (("Jan Novák + claude-opus-5-5/xhigh 2026-11-05", "Jan Novák"
                   ("pe-pan 2026-11-05", "")):
     over(web.kdo_cetl(cetl) == kdo, f"čtenář z cetl „{cetl}“ je „{kdo}“ (vyšlo „{web.kdo_cetl(cetl)}“)")
 
+# Zápis bez jména dostane čtenáře z číselníku; jméno se do řádku knihy nepíše (ctenari.py).
+over([ct.bez_jmena(c) for c in ("claude-opus-5-5/high 2026-12-23", "Jan Novák + claude-opus-5-5/high 2026-12-23",
+                                   "pe-pan 2026-11-05", "", "claude-opus-5-5/high 2026-12-23, ověřil Jan Novák")]
+     == [True, False, False, False, True], "řádek bez jména: jen model a datum")
+puvodni = ct._ctenari
+ct._ctenari = lambda: {("vca/abc", "claude-opus-5-5/high 2026-12-23"): "novak-j"}
+doplnene = [ct.cetl_se_jmenem(k, "claude-opus-5-5/high 2026-12-23") for k in ("vca/abc", "vca/jina")]
+ct._ctenari = puvodni
+over(doplnene == ["novak-j + claude-opus-5-5/high 2026-12-23", "claude-opus-5-5/high 2026-12-23"]
+     and [ct.kdo_cetl(c) for c in doplnene] == ["novak-j", ""], f"čtenář z číselníku jen u své knihy ({doplnene})")
+
+# Historie: a1 přímo do main; b1 a b2 větev účtu novak-j; c1 schránka; d1 formulář (issue 7); e1 přímý commit jeho autora.
+puvod = ctenari.puvod_commitu("\n".join((
+    "e1\tm3\tOprava", "m3\tm2 d1\tMerge pull request #3 from spravce/cteni-issue-7", "d1\tm2\tNové čtení",
+    "m2\tm1 c1\tMerge pull request #2 from ondrnovy/schranka-1", "c1\ta1\tzápisy", "m1\ta1 b2\tMerge pull request #1 from novak-j/kniha",
+    "b2\tb1\tdalší", "b1\ta1\tkniha", "a1\t\tzaklad")))
+over(puvod == {"b1": ("novak-j", "kniha"), "b2": ("novak-j", "kniha"), "c1": ("ondrnovy", "schranka-1"),
+               "d1": ("spravce", "cteni-issue-7")}, f"účet commitu podle větve pull requestu ({puvod})")
+bez = "claude-opus-5-5/high 2026-12-23"
+radek = lambda snimek, c: [snimek, "1.2.1800", "N", "", f"dítě: Jan {snimek}", "", "", c]
+dlouhy = ["1", "3.2.1800", "N", "", "dítě: Jan; otec: Matěj Dvořák; matka: Eva", "", "", bez]
+patri, ucty = ctenari.vlastnici(
+    [("a1", "Správce", "vca/a", "precteno.tsv", radek("1", bez)), ("b1", "Jan N.", "vca/b", "precteno.tsv", radek("1", bez)),
+     ("b2", "Jan N.", "vca/b", "precteno.tsv", radek("2", "Jan Novák + " + bez)), ("c1", "bot", "vca/c", "precteno.tsv", radek("1", bez)),
+     ("d1", "bot", "vca/d", "precteno.tsv", radek("1", bez)), ("e1", "Jan N.", "vca/e", "precteno.tsv", radek("1", bez)),
+     ("e1", "Jan N.", "vca/a", "precteno.tsv", radek("1", bez)), ("b1", "Jan N.", "vca/stara", "precteno.tsv", dlouhy),
+     ("a1", "Správce", "vca/f", "precteno.tsv", dlouhy)], puvod, {(f"vca/{k}", bez) for k in "abcdef"})
+ucet = lambda vlastnik, issue: ctenari.ucet_vlastnika(vlastnik, {**ucty, "Správce": "spravce"}, "spravce", {"7": issue}.get)
+kdo = {k[0]: ucet(v.most_common(1)[0][0], "ctenar7")
+       for k, v in patri.items()}
+over(kdo == {"vca/a": "spravce", "vca/b": "novak-j", "vca/c": "", "vca/d": "ctenar7", "vca/e": "novak-j",
+             "vca/f": "novak-j"}, f"čí je zápis bez jména; oprava ani přesun cizího řádku čtenáře nemění ({kdo})")
+over([ucet(("spravce", "cteni-issue-7"), i) for i in ("prepis[bot]", "")] + [ucet((None, "Neznámý"), "")] == ["", None, None],
+     "formulář na webu účet nemá; nezjištěný autor issue ani commitu se nepřipíše nikomu")
+uvedeni = {"novak-j": collections.Counter({"Jan Novák": 2, "Neuvedeno": 1})}
+over([ctenari.ctenar_uctu(*x, uvedeni) for x in (("novak-j", "kniha"), ("ctenar7", "cteni-issue-7"), ("", "schranka-1"), ("", "cteni-issue-7"))]
+     == ["Jan Novák", "Neuvedeno", "Mapa matrik", "Neuvedeno"], "zápis bez jména: jméno z číselníku, jinak skupina, nikdy účet")
+
 over(v.get("ano") == [], f"přibližně najde staré tvary a koncovky jména (nenašlo: {v.get('ano')})")
 over(v.get("ne") == [], f"přibližně nenajde jiná jména (našlo: {v.get('ne')})")
 over(v.get("presne") == [True, False], "bez „přibližně“ jen přesně, bez ohledu na diakritiku")
@@ -390,8 +431,9 @@ nove = [zapis("a", "1750", "N", "", cetl="Jan Novák 2026-12-20"), zapis("a", "1
         zapis("b", "1750", "N", "", cetl="Eva Malá + claude-opus-5-5/high 2026-12-22"),
         zapis("c", "1750", "N", "", cetl="claude-opus-5-5/high 2026-12-21"), zapis("d", "1750", "N", "", cetl="anonym 2026-12-28")]
 n = sz.novinky(nove, dt.date(2026, 12, 28), "pe-pan")
-over((n["od"], n["zapisu"], n["drive"], n["knih"], n["novi"]) == ("2026-12-22", 3, 2, 3, ["Eva Malá"]),
-     f"novinky: posledních 7 dní i s dneškem, noví přispěvatelé bez anonymů ({n})")
+over((n["od"], n["zapisu"], n["drive"], n["knih"], n["novi"]) == ("2026-12-22", 3, 2, 3, ["Eva Malá"])
+     and len(n["lide"]) == 2 and n["bez_jmena"] == [["Anonym", 1]],
+     f"novinky: posledních 7 dní i s dneškem, zápisy bez jména zvlášť, ne mezi přispěvateli ({n})")
 over(sz.okresy([{"okres": "Tábor", "r": [1, 2]}, {"okres": "", "r": [3]}], {"Tábor", "Most"}) == [["Tábor", 2], ["Most", 0]],
      "okresy: i okres bez zápisu, místo bez okresu se nepočítá")
 over(sz.hloubka([{"precteno": x} for x in (0, 1, 9, 10, 999, 1000)]) ==

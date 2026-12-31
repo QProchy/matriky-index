@@ -39,7 +39,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import statistiky_zapisu  # noqa: E402
-from cteni import MODEL_EFFORT, PRODUKT, kdo_cetl, stavy  # noqa: E402
+from cteni import MODEL_EFFORT, PRODUKT, SKUPINY, cetl_se_jmenem, kdo_cetl, stavy  # noqa: E402
 import indexy_jinde  # noqa: E402
 from mapa import kniha as kniha_mapy  # noqa: E402
 import tsv  # noqa: E402
@@ -581,12 +581,12 @@ class Mapa:
                  ", ".join(dict.fromkeys(c["nastroj"] for c in kniha["ocr_cteni"])), int(bool(hlavni.get("doladeno")))])
 
     def json(self):
-        """{ctenari: [jméno] od nejvíc zápisů, modely, body: [{lat, lon, nazev, okres, nazvy, pribl?, g: [[čtenář,
+        """{ctenari: [jméno] od nejvíc zápisů, skupiny bez jména na konci, modely, body: [{lat, lon, nazev, okres, nazvy, pribl?, g: [[čtenář,
         model, typ, desetiletí, počet, přibližně]], r: [řádek precteno.json.gz], rg: [skupina řádku v g]}], pero: [{lat,
         lon, nazev, okres, knihy: [[id, název, stran, řádků (každá strana jednou), oprav, nástroje, doladěno]]}],
         bez_polohy}. pribl = počet zápisů bodu
         s přibližnou polohou. Skupinu řádku potřebuje stránka, když zápisy filtruje podle jejich textu (příjmení)."""
-        ctenari = [c for c, _ in self.ctenari.most_common()]
+        ctenari = sorted((c for c, _ in self.ctenari.most_common()), key=SKUPINY.__contains__)
         poradi = {c: i for i, c in enumerate(ctenari)}
         body = []
         for (lat, lon), b in self.body.items():
@@ -794,7 +794,7 @@ def statistiky(knihy, precteno, vyklad):
         prepisy = d / "prepisy-radku.tsv"
         if prepisy.exists():
             for r in tsv.slovniky(prepisy):
-                prepsal = r.get("prepsal") or ""
+                prepsal = cetl_se_jmenem(k["id"], r.get("prepsal") or "")
                 prispevatele[kdo_cetl(prepsal) or SPRAVCE][1] += 1
                 rukou.add((k["id"], r.get("ruka") or ""))
                 if m := datum.search(prepsal):
@@ -836,7 +836,9 @@ def statistiky(knihy, precteno, vyklad):
                         "hlavni": sorted(([n, *v] for n, v in hlavni.items()), key=lambda x: -x[1])}},
         "doladeni": sorted(doladeni, key=lambda r: (r["datum"], r["kniha"], r["ruka"]), reverse=True),
         "odkazy_cteni": ODKAZY_CTENI,
-        "prispevatele": sorted(([n, *v] for n, v in prispevatele.items()), key=lambda x: (-x[1] - x[2], x[0])),
+        "prispevatele": sorted(([n, *v] for n, v in prispevatele.items() if n not in SKUPINY),
+                               key=lambda x: (-x[1] - x[2], x[0])),
+        "bez_jmena": [[n, *prispevatele[n]] for n in SKUPINY if n in prispevatele],
         "tydny": sorted([t, *v] for t, v in tydny.items()),
     }
 
@@ -908,6 +910,8 @@ def main():
         meta = yaml.safe_load(meta_path.read_text(encoding="utf-8")) or {}
         i = len(knihy)
         rows = [(r + [""])[:9] for r in read_tsv(d / "precteno.tsv") if len(r) >= 8]
+        for r in rows:
+            r[7] = cetl_se_jmenem(f"{archiv}/{kniha}", r[7])
         stavy_knihy = stavy(rows)
         zacatky.append(len(precteno))
         for r, (st, n) in zip(rows, stavy_knihy):

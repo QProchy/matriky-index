@@ -1,8 +1,9 @@
 """Kdo zápis četl a jak spolu souhlasí nezávislá čtení téhož zápisu (precteno.tsv).
 
 Čtení téhož zápisu jsou řádky jedné knihy se stejným snímkem, datem a typem (stejně je seskupuje web indexu).
-Nezávislé je čtení jiného člověka: rozhoduje jméno ve sloupci cetl bez modelu, data a ověření; řádky bez jména
-a „pe-pan“ četl správce indexu. Víc řádků jednoho čtenáře je jedno čtení.
+Nezávislé je čtení jiného člověka: rozhoduje jméno ve sloupci cetl bez modelu, data a ověření. Řádku bez jména ho
+doplní číselník čtenářů (cetl_se_jmenem); řádky bez jména, které v něm nejsou, a „pe-pan“ četl správce indexu. Víc řádků
+jednoho čtenáře je jedno čtení.
 
 Stav zápisu: „shoda“, když jména jednoho čtení jsou všechna i ve druhém (kratší čtení může vynechat kmotry nebo
 svědky), „rozpor“, když má každé čtení jméno, které ve druhém není. Čtení beze společného jména jsou dva různé zápisy
@@ -10,9 +11,20 @@ téhož dne (dvojčata, dvě svatby), ne rozpor. Jména se porovnávají bez dia
 (w → v, cz → c, g → j, y → i…), bez ženské přípony -ová a koncové samohlásky pádu, na prvních pět písmen, a latinské
 a německé tvary běžných křestních jmen se převedou na české (Joannes = Jan). Stav je jen vodítko: rozhodne sken.
 """
+import functools
 import itertools
 import re
 import unicodedata
+from pathlib import Path
+
+import tsv
+
+# Čtenáři zápisů, které jméno v cetl nemají (kniha, cetl, ctenar); píše ho tools/ctenari.py.
+CTENARI = Path(__file__).resolve().parent.parent / "ciselniky" / "ctenari.tsv"
+NEUVEDENO, MAPA, ANONYM = "Neuvedeno", "Mapa matrik", "Anonym"
+# Pod těmito jmény může být víc lidí: kdo se nepodepsal, kdo poslal zápisy bez jména přes sběrnou schránku Mapy matrik
+# a kdo se podepsal „Anonym“.
+SKUPINY = (NEUVEDENO, MAPA, ANONYM)
 
 # Jazykový model se v cetl píše jako id/effort (claude-sonnet-5-5/xhigh). Id modelu obsahuje číslici nebo pomlčku
 # (o3, gpt-5.2, deepseek-reasoner), aby se nespletlo s jiným textem.
@@ -36,7 +48,7 @@ def ctenar(cetl):
             t = t[:m.start()]
     t = PRODUKT.sub(" ", t)
     jmeno = " ".join(t.replace("+", " ").replace(",", " ").replace(")", " ").split())
-    return "Anonym" if jmeno.lower() == "anonym" else jmeno
+    return ANONYM if jmeno.lower() == "anonym" else jmeno
 
 
 def lide_v_cetl(cetl):
@@ -50,6 +62,22 @@ def kdo_cetl(cetl):
     pro správce indexu (řádek bez jména, který četl jen model, nebo „pe-pan“)."""
     kdo = ctenar(re.split(r"\bověřil", cetl)[0]).strip(" ;")
     return "" if kdo == "pe-pan" else kdo
+
+
+def bez_jmena(cetl):
+    """Řádek, který neříká, kdo četl: stojí v něm jen model a datum."""
+    return bool(cetl.strip()) and not ctenar(re.split(r"\bověřil", cetl)[0]).strip(" ;")
+
+
+@functools.cache
+def _ctenari():
+    return {(r["kniha"], r["cetl"]): r["ctenar"] for r in tsv.slovniky(CTENARI)} if CTENARI.exists() else {}
+
+
+def cetl_se_jmenem(kniha, cetl):
+    """Hodnota cetl (nebo prepsal) řádku knihy „archiv/kniha“, u řádku bez jména se čtenářem z číselníku na začátku."""
+    jmeno = _ctenari().get((kniha, cetl))
+    return f"{jmeno} + {cetl}" if jmeno else cetl
 
 
 def _tvar(slovo):

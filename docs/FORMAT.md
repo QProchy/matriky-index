@@ -42,13 +42,16 @@ knihy/<archiv>/<kniha>/
                   nevede, bez tréninku), čtení, otisk startovního modelu, kdo přepsal
 knihy/testy/      pokusná OCR (výřezy)
 ciselniky/        části obcí z RÚIAN (okres stejnojmenných obcí pro web), převzato z Mapy matrik; jmenné rejstříky
-                  na jiných webech (indexy-jinde.tsv, viz Signatura a indexy jinde)
+                  na jiných webech (indexy-jinde.tsv, viz Signatura a indexy jinde); čtenáři zápisů, u kterých jméno
+                  nestojí (ctenari.tsv, viz Kdo četl)
 tools/
   kontrola.py     kontrola dat (formát, povinná pole, lhůty pro žijící lidi, doklady výkladů, u pull requestu i body
                   k posouzení); běží u každého pull requestu
   hledej.py       volné hledání slova ve všech knihách (precteno, výklady, OCR s opravami; Levenshtein na začátku slova)
   tsv.py          čtení tabulek .tsv jedním pravidlem pro uvozovky (viz Uvozovky v tabulkách)
   cteni.py        kdo zápis četl a shoda nebo rozpor čtení různých čtenářů (pro kontrolu, web a hledej.py)
+  ctenari.py      čtenáři zápisů bez jména podle historie gitu (ciselniky/ctenari.tsv); po změně dat ho spouští
+                  workflow prehled.yml
   pruhy.py        čtení skenů: rejstřík po svislých pruzích, kontrast vybledlé strany, mapa knihy z horních okrajů
   mapa.py         body pro Mapu matrik ze zápisů N/O/Z (bez jmen); posílá je workflow mapa.yml po každé změně dat
   opravy.py       přidání opravy strojového čtení do opravy.tsv
@@ -267,6 +270,11 @@ a effortu (samotné „Claude“, „ChatGPT“ nebo „agent“) nebo s jinou h
 Jméno člověka stojí na začátku, před modelem a datem (`Jan Novák + claude-opus-5-5/xhigh 2026-11-05`); podle něj web
 počítá přispěvatele. Co je za prvním modelem nebo datem (`…, druhé čtení claude-opus-5-5/xhigh 2026-11-06`), je poznámka;
 výjimkou je jméno za slovem `ověřil`.
+
+Zápis, u kterého stojí jen model a datum, má čtenáře v `ciselniky/ctenari.tsv` (sloupce `kniha` jako `archiv/kniha`,
+`cetl` přesně jako v řádku a `ctenar`). Po sloučení ho tam doplní `tools/ctenari.py`: `Neuvedeno`, u zápisů ze sběrné
+schránky Mapy matrik `Mapa matrik`, nebo jméno, které přispěvatel v číselníku už má. Řádky knih se nemění. Kdo chce mít
+jméno i u dřívějších zápisů, napíše to do issue. Zápis bez jména, který v číselníku není, četl správce indexu.
 
 ## Uvozovky v tabulkách
 

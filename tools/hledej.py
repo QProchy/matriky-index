@@ -31,7 +31,7 @@ import sys
 import unicodedata
 from pathlib import Path
 
-from cteni import kdo_cetl, stav
+from cteni import cetl_se_jmenem, kdo_cetl, stav
 from opravy import apply, ocr_files, read_tsv
 
 REPO = Path(__file__).resolve().parent.parent
@@ -81,10 +81,12 @@ def book_text(folder):
     return norm(" ".join(keep))
 
 
-def skupiny_cteni(rows):
-    """Řádky precteno.tsv po zápisech (snímek, datum, typ) se stavem jejich čtení: {klíč: (řádky, stav, čtenářů)}."""
+def skupiny_cteni(rows, kniha):
+    """Řádky precteno.tsv po zápisech (snímek, datum, typ) se stavem jejich čtení: {klíč: (řádky, stav, čtenářů)}.
+    Řádky knihy „archiv/kniha“ bez jména dostanou do cetl čtenáře z číselníku."""
     skupiny = {}
     for row in rows:
+        row["cetl"] = cetl_se_jmenem(kniha, row.get("cetl") or "")
         skupiny.setdefault((row["snimek"], row["datum"], row.get("typ", "")), []).append(row)
     return {k: (g, *stav([(r.get("cetl") or "", r.get("osoby") or "") for r in g])) for k, g in skupiny.items()}
 
@@ -97,7 +99,7 @@ def rozpory(args, place):
             continue
         where = f"{folder.parent.name}/{folder.name}"
         book_place = book_text(folder) if place else ""
-        for (snimek, datum, typ), (g, st, ctenaru) in skupiny_cteni(read_tsv(folder / "precteno.tsv")).items():
+        for (snimek, datum, typ), (g, st, ctenaru) in skupiny_cteni(read_tsv(folder / "precteno.tsv"), where).items():
             if st != "rozpor":
                 continue
             if place and not (place.search(norm(" ".join(r.get("obec") or "" for r in g))) or place.search(book_place)):
@@ -186,7 +188,7 @@ def main():
         entries = {}
         villages = {}
         rows = read_tsv(folder / "precteno.tsv")
-        stavy = {k: st for k, (_, st, _) in skupiny_cteni(rows).items()}
+        stavy = {k: st for k, (_, st, _) in skupiny_cteni(rows, f"{folder.parent.name}/{folder.name}").items()}
         for row in rows:
             st = stavy[(row["snimek"], row["datum"], row.get("typ", ""))]
             text = " | ".join(row.get(k) or "" for k in ("datum", "typ", "obec", "osoby", "ostatni"))

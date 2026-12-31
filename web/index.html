@@ -1309,7 +1309,8 @@ function novinkyHtml(N) {
       <div class="stat"><b>${num(N.lide.length)}</b>přispěvatelů${N.novi.length ? `, z toho ${num(N.novi.length)} poprvé` : ""}</div>
     </div>
     ${lide.length ? `<h4>Kdo četl nejvíc</h4>${pruhy([...lide.map(([k, n]) => [jm(k), n, num(n)]),
-      ...(zbytek ? [[`<span class="muted">dalších ${num(N.lide.length - 8)}</span>`, zbytek, num(zbytek)]] : [])], "--accent")}` : ""}
+      ...(zbytek ? [[`<span class="muted">dalších ${num(N.lide.length - 8)}</span>`, zbytek, num(zbytek)]] : []),
+      ...N.bez_jmena.map(([k, n]) => [`<span class="muted">${esc(k)}</span>`, n, num(n)])], "--accent")}` : ""}
     ${N.novi.length ? `<p class="small">Poprvé přispěli: <b>${jm(N.novi.join(", "))}</b>. Vítejte!</p>` : ""}
     <p class="small muted">Od ${esc(N.od)}, podle data čtení, které je u zápisu uvedené.</p>
     <details class="tabulky" id="naposledy"><summary>Naposledy přečtené zápisy</summary><div>Načítám…</div></details></div>`;
@@ -1524,8 +1525,9 @@ async function statistiky(oddil) {
         <td class="num">${cislo(r.naskok)}</td></tr>`).join("")}
       </tbody></table></div></details></div>
     <div class="panel"><div class="dve">
-      <div><h3>Přispěvatelé</h3><p class="small muted">Děkujeme. Jméno, jak ho přispěvatel uvedl ve sloupci <code>cetl</code> nebo u přepsaných řádků.</p>
-        ${tab(["", "zápisů", "přepsaných řádků"], S.prispevatele.map(r => [r[0] === "pe-pan" ? "pe-pan (správce)" : jm(r[0]), r[1], r[2]]))}</div>
+      <div><h3>Přispěvatelé</h3><p class="small muted">Děkujeme. Jméno, jak ho přispěvatel uvedl ve sloupci <code>cetl</code> nebo u přepsaných řádků. Na konci jsou zápisy bez jména: Neuvedeno (čtenář se nepodepsal), Mapa matrik (přišly bez jména z její sběrné schránky) a Anonym (tak se čtenáři podepsali).</p>
+        ${tab(["", "zápisů", "přepsaných řádků"], [...S.prispevatele.map(r => [r[0] === "pe-pan" ? "pe-pan (správce)" : jm(r[0]), r[1], r[2]]),
+          ...S.bez_jmena.map(r => [`<span class="muted">${esc(r[0])}</span>`, r[1], r[2]])])}</div>
       <div><h3>Archivy</h3>${tab(["", "knih", "zápisů", "stran strojového textu"], S.archivy.map(r => [esc(r[0]), r[1], r[2], r[3]]))}
         <h3>Další</h3>${tab(["", ""], [["knih s přečtenými zápisy", S.knihy.s_zapisy], ["knih se strojovým textem", S.knihy.se_strojovym],
           ["knih s modelem doladěným na ruku", S.knihy.s_doladenym], ["knih s rejstříkem na jiném webu", S.knihy.jinde], ["oprav strojového čtení", S.oprav],

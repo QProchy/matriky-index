@@ -33,7 +33,8 @@ jméno, může stačit jmenný rejstřík na jiném webu: [seznam podle obcí](h
 - `precteno.tsv` – zápisy přečtené očima, jeden řádek na zápis, doslovně, nejistá místa s `[?]`; formát v
   [docs/FORMAT.md](docs/FORMAT.md#prectenotsv--zápisy-přečtené-očima). Do `cetl` napište, kdo četl a kdy, např.
   `Jan Novák 2026-11-05`; s jazykovým modelem i jeho id a effort, např.
-  `Jan Novák + claude-opus-5-5/xhigh 2026-11-05` (viz [Kdo četl](docs/FORMAT.md#kdo-četl)). Když můžete, přidejte
+  `Jan Novák + claude-opus-5-5/xhigh 2026-11-05` (viz [Kdo četl](docs/FORMAT.md#kdo-četl)). Když jméno nenapíšete,
+  uvede index `Neuvedeno`. Když můžete, přidejte
   do sloupce `text` celý zápis doslovně s koncem každého řádku značeným `|`: pomůže doladit model na ruku písaře
   a přečíst zbytek knihy ([CTENI-KNIHY.md](CTENI-KNIHY.md)). U čtení jazykovým modelem je `text` povinný.
 - `ocr-pero.tsv`, `stranky.tsv` – strojový text z PERO; postup v [PERO.md](PERO.md). Strojový text z jiného
@@ -132,4 +133,4 @@ zablokovala.
 
 Odesláním pull requestu nebo formuláře souhlasíte, že vaše data budou zveřejněna pod licencí
 [CC BY 4.0](LICENSE-DATA.md) jako zbytek indexu a příspěvky do `tools/` pod licencí [MIT](LICENSE). Autorství zůstává
-vidět ve sloupci `cetl` a v historii gitu.
+vidět ve sloupci `cetl`, v `ciselniky/ctenari.tsv` a v historii gitu.

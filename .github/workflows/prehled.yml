@@ -1,12 +1,15 @@
-# PREHLED.md se generuje jen tady, z dat v main; pull requesty ho nemění, jinak by se po každém sloučení hádaly.
+# PREHLED.md a ciselniky/ctenari.tsv (čtenáři zápisů bez jména) se generují jen tady, z dat v main; pull requesty je
+# nemění, jinak by se po každém sloučení hádaly.
 name: Přehled
 on:
   push:
     branches: [main]
-    paths: ["knihy/**", "tools/prehled.py"]
+    paths: ["knihy/**", "tools/prehled.py", "tools/ctenari.py"]
   workflow_dispatch:
 permissions:
   contents: write
+  issues: read
+  actions: write
 concurrency:
   group: prehled
   cancel-in-progress: false
@@ -14,24 +17,38 @@ jobs:
   prehled:
     runs-on: ubuntu-latest
     steps:
+      # Čtenáře zápisů bez jména hledá tools/ctenari.py v celé historii.
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install pyyaml
-      - run: python tools/prehled.py
-      - name: Commit PREHLED.md
+      - name: PREHLED.md a čtenáři zápisů bez jména
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet -- PREHLED.md; then exit 0; fi
+          soubory="PREHLED.md ciselniky/ctenari.tsv"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add PREHLED.md
-          git commit -m "PREHLED.md podle dat v main"
-          # Mezitím mohl přibýt další commit; přehled se pak přegeneruje nad ním.
-          for i in 1 2 3; do
-            git push && exit 0
-            git fetch origin main && git reset --hard origin/main && python tools/prehled.py
-            git diff --quiet -- PREHLED.md && exit 0
-            git add PREHLED.md && git commit -m "PREHLED.md podle dat v main"
+          # Mezitím mohl přibýt další commit; soubory se pak přegenerují nad ním.
+          for i in 1 2 3 4; do
+            python tools/prehled.py
+            # Chyba u čtenářů nezdrží přehled; doplní je další běh.
+            python tools/ctenari.py --repo "$GITHUB_REPOSITORY" || {
+              echo "::warning::čtenáře zápisů bez jména se nepodařilo doplnit"; git checkout -q -- ciselniky/ctenari.tsv; }
+            git add $soubory
+            if git diff --cached --quiet; then exit 0; fi
+            ctenari=$(git diff --cached --name-only -- ciselniky/ctenari.tsv)
+            git commit -q -m "PREHLED.md a čtenáři podle dat v main"
+            if git push; then
+              # Push tokenem workflow další workflow nespustí a web i Mapa matrik berou čtenáře z číselníku.
+              if [ -n "$ctenari" ]; then
+                for w in pages.yml mapa.yml; do gh workflow run "$w" --repo "$GITHUB_REPOSITORY" --ref main; done
+              fi
+              exit 0
+            fi
+            git fetch origin main && git reset --hard origin/main
           done
           exit 1

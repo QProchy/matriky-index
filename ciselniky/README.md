@@ -35,6 +35,12 @@ v souhrnu běhu; dvojice „k posouzení“ odtud ověřte v knize a doplňte do
 stahování: strany uložené z prohlížeče (celé jako HTML, nebo tabulka zkopírovaná jako text) dejte do jedné složky mimo
 repozitář a spusťte `python tools/indexy_jinde.py <složka> --nanecisto`, pak bez `--nanecisto`.
 
+`ctenari.tsv` – kdo četl zápisy, které ve sloupci `cetl` (u přepsaných řádků `prepsal`) jméno nemají: kniha, hodnota
+`cetl` a čtenář (`Neuvedeno`, `Mapa matrik` u zápisů z její sběrné schránky, nebo jméno na přání přispěvatele). Doplňuje
+ho `python tools/ctenari.py`; po každé změně dat ho spouští workflow [Přehled](../.github/workflows/prehled.yml). Hotové
+řádky nepřepisuje, takže jméno jde doplnit ručně (ve všech řádcích téhož přispěvatele, další zápisy ho pak dostanou samy).
+Podrobně [docs/FORMAT.md](../docs/FORMAT.md#kdo-četl).
+
 `mista.tsv` – kam patří jméno obce, jak ho píšou zápisy jedné fary (fara = archiv/klíč fary, u knihy bez fary
 archiv/kniha): kód části obce z RÚIAN (`obec:<kód>` u celé obce, `wikidata:<Q>` u místa mimo RÚIAN), název, okres,
 souřadnice, stav a zdroj. Mapa čtení bere polohu odtud a odhaduje jen jména, která v tabulce ještě nejsou. Stavy:

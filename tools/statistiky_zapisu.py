@@ -215,7 +215,7 @@ def hloubka(knihy):
 
 def novinky(zapisy, dnes, spravce, dni=7):
     """Co přibylo za posledních dni dní podle data čtení v cetl: zápisy a týž počet dní předtím, knihy, přispěvatelé
-    podle počtu zápisů a ti z nich, kdo v indexu dřív nebyli."""
+    podle počtu zápisů a ti z nich, kdo v indexu dřív nebyli; zápisy skupin bez jména (cteni.SKUPINY) zvlášť."""
     od, predtim = ((dnes - dt.timedelta(days=x)).isoformat() for x in (dni - 1, 2 * dni - 1))
     lide, knihy, prvni, drive = collections.Counter(), set(), {}, 0
     for r in zapisy:
@@ -228,7 +228,9 @@ def novinky(zapisy, dnes, spravce, dni=7):
         elif predtim <= den < od:
             drive += 1
     return {"od": od, "zapisu": sum(lide.values()), "drive": drive, "knih": len(knihy),
-            "lide": [[k, n] for k, n in lide.most_common()], "novi": sorted(k for k in lide if prvni[k] >= od and k != "Anonym")}
+            "lide": [[k, n] for k, n in lide.most_common() if k not in cteni.SKUPINY],
+            "bez_jmena": [[k, lide[k]] for k in cteni.SKUPINY if k in lide],
+            "novi": sorted(k for k in lide if prvni[k] >= od and k not in cteni.SKUPINY)}
 
 
 def naposledy(zapisy, pocet=12):
