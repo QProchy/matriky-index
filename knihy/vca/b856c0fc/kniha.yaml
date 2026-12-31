@@ -2,7 +2,7 @@ archiv: "vca"
 kniha: "b856c0fc"
 nazev: "Sbírka matrik Východočeského kraje, sign.: 1296 (poř.č. 6451), 7.1661-1695 – Litomyšl NAROZENÝCH (kniha B)"
 roky: "1661–1695"
-obsah: "N Litomyšl a okolí 7.1661–1695, tabulka (křtil, den, dítě, otec, matka, místo, kmotři), měsíc v záhlaví zápisů, rok v záhlaví strany; sn. 200 = pag. 386/387 (VI–VIII 1686), 201 = 388/389 (VIII–IX 1686), 255 = 496/497 (X 1690), 256 = 498/499 (X–XI 1690); stránka vpravo ≈ 2 × snímek − 13; rejstřík ve sign. 1335 a 1336; kód zipu IDQ2YE67, 310 snímků; snímek = pořadí snímku v ARON"
+obsah: "N Litomyšl a okolí 7.1661–1695, tabulka (křtil, den, dítě, otec, matka, místo, kmotři), měsíc v záhlaví zápisů, rok v záhlaví strany; sn. 200 = pag. 386/387 (VI–VIII 1686), 201 = 388/389 (VIII–IX 1686), 255 = 496/497 (X 1690), 256 = 498/499 (X–XI 1690), 216 = 418/419 (XII 1687 – I 1688), 236 = 458/459 (VII–VIII 1689), 261 = 508/509 (II 1691), 285 = 556/557 (XI 1692), 300 = 584/585 (IV–V 1694), 308 = 600/601 (VI–VIII 1695); pag. 521–524 (sn. 267R–269L) = křty 17. 9. – 30. 12. 1695, vevázané mezi rok 1691; stránka vpravo ≈ 2 × snímek − 13, od sn. 290 (opakuje list ze sn. 289) − 15; rejstřík ve sign. 1335 a 1336; kód zipu IDQ2YE67, 310 snímků; snímek = pořadí snímku v ARON"
 snimku: 310
 url: "https://aron.vychodoceskearchivy.cz/apu/b856c0fc-2326-4cd3-9867-220154c7c4b2"
 poznamka: "zápisy přečtené při práci na rodokmenu; jen vybrané zápisy, ne celá kniha"
@@ -26,9 +26,9 @@ ocr:
 - soubor: "ocr-pp6-b856c0fc-r1661.tsv"
   nastroj: "kraken 7.3 spuštěný lokálně na procesoru; řádky z rozložení kraken blla (max_endpoints 3000); skeny 2400 px (tytéž jako pro PERO)"
   model: "pp6-litomysl-lit5: PP-OCRv6 small (Zenodo 10.5281/zenodo.21788405, Apache-2.0) doladěný na ruce Litomyšl 1296 (1661–1695); soubor modelu sha256 ab9ec82be59fad8b"
-  nastaveni: "doladěno od modelu LIT4 na 50 řádcích (sn. 100–170; přepis claude-fable-5-2, většina s jedním nejistým slovem), 20 epoch; na 20 kontrolních řádcích (sn. 180, 200, 220) přesnost znaků 75,6 %, slov 18,8 % (LIT4 72,8 / 11,7, LD 67,7 / 7,8); PERO na řádcích neměřeno spolehlivě"
+  nastaveni: "doladěno od modelu LIT4 na 50 řádcích (sn. 100–170; přepis claude-fable-5-2, většina s jedním nejistým slovem), 20 epoch; na 20 kontrolních řádcích (sn. 180, 200, 220) přesnost znaků 75,6 %, slov 18,8 % (LIT4 72,8 / 11,7, LD 67,7 / 7,8); PERO na řádcích neměřeno spolehlivě; sn. 221–310 čteny 2026-12-31 týmž modelem bez dalšího ladění, na 53 kontrolních řádcích (sn. 227–306) znaků 75,2 %, slov 56,5 % proti PERO 72,3 / 54,2"
   datum: "2026-12-18"
-  snimky: "100–220"
-  stranek: 121
-  radku: 20587
+  snimky: "100–310"
+  stranek: 211
+  radku: 36194
   poznamka: "souřadnice v pixelech obrázku (viz stranky-pp6-b856c0fc-r1661.tsv); přesnost nízká (slova pod 20 %), hodí se k hledání jmen, ne ke čtení; hranice písařů v rozsahu nezjištěny; text je strojový, nekontrolovaný"
