@@ -4,7 +4,7 @@ Stav k 31. 12. 2026 (generuje `python tools/prehled.py`).
 
 - **6499 knih** (matrika 6269, sčítání lidu 116, pozemková kniha 47, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
 - **40 071 stran** převedených strojově (PERO OCR), **7 678 057 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **493 363 zápisů přečtených očima**: narození 204624, sňatky 76748, úmrtí 157047, převody gruntů 1700, soupisy 6054, katastrální mapy 42, jiné 47148
+- **493 364 zápisů přečtených očima**: narození 204624, sňatky 76749, úmrtí 157047, převody gruntů 1700, soupisy 6054, katastrální mapy 42, jiné 47148
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -4595,7 +4595,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [N Žlutava 1833–1875 (fara Napajedla), sign. 4441](https://www.mza.cz/actapublica/matrika/detail/4318) | matrika | 1833–1875 |  |  | 1 (N 1) |
 | [Z Mutěnice 1863–1917, kniha č. 5699](https://www.mza.cz/actapublica/matrika/detail/434) | matrika | 1863–1917 |  |  | 6 (Z 6) |
 | [N Střelice 1842–1894, kniha č. 1800 (tom. V)](https://www.mza.cz/actapublica/matrika/detail/4358) | matrika | 1800–1894 |  |  | 2 (N 2) |
-| [O Střelice 1847–1892, tomus IV (?), kniha č. 1804](https://www.mza.cz/actapublica/matrika/detail/4360) | matrika | 1804–1892 |  |  | 3 (O 3) |
+| [O Střelice 1847–1892, tomus IV (?), kniha č. 1804](https://www.mza.cz/actapublica/matrika/detail/4360) | matrika | 1804–1892 |  |  | 4 (O 4) |
 | [Z Střelice 1784–1873, kniha č. 1807](https://www.mza.cz/actapublica/matrika/detail/4361) | matrika | 1784–1873 |  |  | 1 (Z 1) |
 | [N Syrovice a Sobotovice 1783–1819, kniha č. 1833 (Syrovice sn. 4–67, Sobotovice sn. 68–112, rejstřík sn. 113–125)](https://www.mza.cz/actapublica/matrika/detail/4374) | matrika | 1783–1833 |  |  | 3 (N 3) |
 | [O Syrovice a Sobotovice 1784–1829, kniha č. 1837 (Syrovice sn. 3–30, rejstřík Syrovice sn. 31–41, Sobotovice sn. 42–65, rejstřík Sobotovice sn. 68–79)](https://www.mza.cz/actapublica/matrika/detail/4377) | matrika | 1784–1837 |  |  | 2 (O 2) |
