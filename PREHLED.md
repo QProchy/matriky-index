@@ -2,9 +2,9 @@
 
 Stav k 31. 12. 2026 (generuje `python tools/prehled.py`).
 
-- **6494 knih** (matrika 6264, sčítání lidu 116, pozemková kniha 47, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
+- **6495 knih** (matrika 6265, sčítání lidu 116, pozemková kniha 47, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
 - **40 071 stran** převedených strojově (PERO OCR), **7 678 057 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **478 993 zápisů přečtených očima**: narození 202582, sňatky 76075, úmrtí 154017, převody gruntů 1700, soupisy 6054, katastrální mapy 42, jiné 38523
+- **480 704 zápisů přečtených očima**: narození 202582, sňatky 76075, úmrtí 155728, převody gruntů 1700, soupisy 6054, katastrální mapy 42, jiné 38523
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -5655,7 +5655,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Josefský katastr 1787–1789, Babolky (obec Chlum, panství Letovice, Jihlavský kraj) – DGS 105918481, 121 snímků](https://www.familysearch.org/search/film/105918481) | pozemková kniha | 1787–1789 |  |  | 1 (K 1) |
 | [Babolky, stabilní katastr 1826 (D10, B00036) – protokoly parcel, DGS 106430968, 51 snímků](https://www.familysearch.org/search/film/106430968) | pozemková kniha | 1826 |  |  | 1 (K 1) |
 
-## Zemský archiv v Opavě (819)
+## Zemský archiv v Opavě (820)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
 |---|---|---|--:|--:|---|
@@ -5885,6 +5885,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [O Zubří 1807–1868, sign. VM XIII 5, inv. č. 2360](https://digi.archives.cz/da/permalink?xid=be87ccb2-f13c-102f-8255-0050568c0263) | matrika | 1807–1868 |  |  | 126 (O 126) |
 | [Z Zubří 1807–1865, sign. VM XIII 6, inv. č. 2361](https://digi.archives.cz/da/permalink?xid=be87cd34-f13c-102f-8255-0050568c0263) | matrika | 1807–1865 |  |  | 967 (Z 967) |
 | [Z Zubří 1866–1891, sign. VM XIII 10, inv. č. 2365](https://digi.archives.cz/da/permalink?xid=be87cf00-f13c-102f-8255-0050568c0263) | matrika |  |  |  | 56 (Z 56) |
+| [Zubří (fara), I-N, I-O, I-Z Zubří, Vidče 1820–1915, sign. VM XIII 11, inv. č. 2366](https://digi.archives.cz/da/permalink/be87cf6e-f13c-102f-8255-0050568c0263) | matrika | 1820–1915 |  |  | 1711 (Z 1711) |
 | [N + I-N Hovězí 1875–1897, ř.-kat. fara Hovězí, latinský opis („pro usibus ecclesiasticis“), sign. Vs IV 11, inv. č. 2422](https://digi.archives.cz/da/permalink/be87ecd8-f13c-102f-8255-0050568c0263) | matrika | 1875–1897 |  |  | 2 (N 2) |
 | [NOZ Liptál (katolická fara) 1760–1784, sign. Vs V 2 (Liptál, Lhota u Vsetína, Rokytnice, Seninka); křty 1764 = sn. 19–21, 1775 = sn. 60–61, od ~1771 i oddíl Seninka](https://digi.archives.cz/da/permalink/be87f08e-f13c-102f-8255-0050568c0263) | matrika | 1760–1784 |  |  | 2 (N 2) |
 | [Z Liptál (katolická fara) 1784–1829, sign. Vs V 9 (oddíly Liptál, Lhota u Vsetína, Seninka; zapsáni i evangelíci); rejstřík Vs V 10 (po písmenech, chronologicky; K = sn. 23–24). Oddíl Seninka: str. 8–](https://digi.archives.cz/da/permalink/be87f3cc-f13c-102f-8255-0050568c0263) | matrika | 1784–1829 |  |  | 3 (Z 3) |
