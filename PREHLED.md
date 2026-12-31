@@ -4,7 +4,7 @@ Stav k 31. 12. 2026 (generuje `python tools/prehled.py`).
 
 - **6516 knih** (matrika 6276, sčítání lidu 116, pozemková kniha 57, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
 - **40 146 stran** převedených strojově (PERO OCR), **7 699 259 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **496 805 zápisů přečtených očima**: narození 206321, sňatky 76978, úmrtí 158441, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47230
+- **496 810 zápisů přečtených očima**: narození 206323, sňatky 76979, úmrtí 158443, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47230
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -754,7 +754,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [velhartice-06](https://www.portafontium.eu/register/soap-pn/velhartice-06) | matrika | 1702–1740 |  |  | 7 (N 7) |
 | [Velhartice 07](https://www.portafontium.eu/register/soap-pn/velhartice-07) | matrika | 1715–1740 | 96 | 18954 | 439 (N 1 O 438) |
 | [Velhartice 08](https://www.portafontium.eu/register/soap-pn/velhartice-08) | matrika |  |  |  | 12 (N 6 O 4 Z 2) |
-| [Velhartice 09 (N 1765–1784, O a Z 1770–1784)](https://www.portafontium.eu/register/soap-pn/velhartice-09) | matrika | 1765–1784 |  |  | 9 (N 6 O 3) |
+| [Velhartice 09 (N 1765–1784, O a Z 1770–1784)](https://www.portafontium.eu/register/soap-pn/velhartice-09) | matrika | 1765–1784 |  |  | 13 (N 8 O 3 Z 2) |
 | [Velhartice 10, Matrika narozených Matrika oddaných Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/velhartice-10) | matrika | 1784–1822 |  |  | 1 (O 1) |
 | [Velhartice 16, Matrika narozených Matrika oddaných Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/velhartice-16) | matrika | 1808–1822 |  |  | 1 (N 1) |
 | [Velhartice 17](https://www.portafontium.eu/register/soap-pn/velhartice-17) | matrika |  |  |  | 1 (N 1) |
@@ -2954,7 +2954,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Borek 17 (N 1882–1900)](https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4086) | matrika | 1882–1900 |  |  | 1 (N 1) |
 | [Borotice 03 (N 1734–1749, O, Z 1734–1757)](https://ebadatelna.soapraha.cz/d/4089/) | matrika | 1734–1757 |  |  | 4 (N 2 O 2) |
 | [Borotice 04 (N 1750–1757)](https://ebadatelna.soapraha.cz/d/4090/) | matrika | 1750–1757 |  |  | 2 (N 2) |
-| [Borotice 05 (N, O, Z 1758–1770)](https://ebadatelna.soapraha.cz/d/4091/) | matrika | 1758–1770 |  |  | 6 (N 3 O 3) |
+| [Borotice 05 (N, O, Z 1758–1770)](https://ebadatelna.soapraha.cz/d/4091/) | matrika | 1758–1770 |  |  | 7 (N 3 O 4) |
 | [Borotice 07 (N 1821–1848)](https://ebadatelna.soapraha.cz/d/4093/) | matrika | 1821–1848 |  |  | 3 (N 3) |
 | [Borotice 08 (O 1771–1855)](https://ebadatelna.soapraha.cz/d/4094/) | matrika | 1771–1855 |  |  | 5 (O 5) |
 | [Borotice 09 (Z 1771–1845)](https://ebadatelna.soapraha.cz/d/4095/) | matrika | 1771–1845 |  |  | 1 (Z 1) |
