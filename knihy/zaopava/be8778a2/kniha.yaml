@@ -1,0 +1,17 @@
+archiv: "zaopava"
+kniha: "be8778a2"
+nazev: "Valašské Meziříčí (fara), I-N Bynina, Hrachovec, Jarcová, Jasenice, Juřinka, Krásno nad Bečvou, Krhová, Křivé, Mštěnovice, Valašské Meziříčí 1800–1893, sign. VM I 31, inv. č. 2194"
+druh: "matrika"
+signatura: "VM I 31"
+farnost: "Valašské Meziříčí (Bynina, Hrachovec, Jarcová, Jasenice, Juřinka, Krásno nad Bečvou, Krhová, Křivé, Mštěnovice, Poličná, Valašské Meziříčí)"
+roky: "1800–1893"
+obsah: "rejstřík narozených, německy; čtyři bloky na snímku, sloupce obec, jméno, strana v knize té obce; po písmenech a v nich po letech; sn. 122–126 = písmeno S 1806–1826, je v něm i Poličná; snímek = pořadové číslo snímku v prohlížeči Digitální badatelny ZA Opava"
+url: "https://digi.archives.cz/da/permalink/be8778a2-f13c-102f-8255-0050568c0263"
+poznamka: "rejstřík uvádí jen rok, obec, jméno dítěte a stranu; úplně přečteny snímky 122–126; L/R = levá/pravá strana; rejstřík sám není úplný"
+precteno_cele:
+  - snimky: "122–123"
+    typ: N
+    cetl: "claude-opus-5-6/medium 2026-12-31 (z rodokmenu)"
+  - snimky: "124–126"
+    typ: N
+    cetl: "claude-opus-5-6/medium 2026-12-31 (z rodokmenu)"
