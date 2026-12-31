@@ -2,9 +2,9 @@
 
 Stav k 31. 12. 2026 (generuje `python tools/prehled.py`).
 
-- **6493 knih** (matrika 6263, sčítání lidu 116, pozemková kniha 47, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
+- **6494 knih** (matrika 6264, sčítání lidu 116, pozemková kniha 47, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
 - **40 071 stran** převedených strojově (PERO OCR), **7 678 057 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **478 248 zápisů přečtených očima**: narození 201837, sňatky 76075, úmrtí 154017, převody gruntů 1700, soupisy 6054, katastrální mapy 42, jiné 38523
+- **478 993 zápisů přečtených očima**: narození 202582, sňatky 76075, úmrtí 154017, převody gruntů 1700, soupisy 6054, katastrální mapy 42, jiné 38523
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -5655,7 +5655,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Josefský katastr 1787–1789, Babolky (obec Chlum, panství Letovice, Jihlavský kraj) – DGS 105918481, 121 snímků](https://www.familysearch.org/search/film/105918481) | pozemková kniha | 1787–1789 |  |  | 1 (K 1) |
 | [Babolky, stabilní katastr 1826 (D10, B00036) – protokoly parcel, DGS 106430968, 51 snímků](https://www.familysearch.org/search/film/106430968) | pozemková kniha | 1826 |  |  | 1 (K 1) |
 
-## Zemský archiv v Opavě (818)
+## Zemský archiv v Opavě (819)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
 |---|---|---|--:|--:|---|
@@ -5849,6 +5849,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [N Hrachovec 1800–1893, sign. VM I 22, inv. č. 2185](https://digi.archives.cz/da/permalink?xid=be8774a6-f13c-102f-8255-0050568c0263) | matrika | 1800–1893 |  |  | 4 (N 4) |
 | [N Křivé 1875–1911, sign. VM I 27 (Tom XX), inv. č. 2190](https://digi.archives.cz/da/permalink?xid=be8776cc-f13c-102f-8255-0050568c0263) | matrika | 1875–1911 |  |  | 6 (N 6) |
 | [N Mštěnovice 1800–1891, sign. VM I 28, inv. č. 2191 (fara Valašské Meziříčí)](https://digi.archives.cz/da/permalink/be87774e-f13c-102f-8255-0050568c0263) | matrika | 1800–1891 |  |  | 26 (N 26) |
+| [Valašské Meziříčí (fara), I-N Bynina, Hrachovec, Jarcová, Jasenice, Juřinka, Krásno nad Bečvou, Krhová, Křivé, Mštěnovice, Valašské Meziříčí 1800–1893, sign. VM I 31, inv. č. 2194](https://digi.archives.cz/da/permalink/be8778a2-f13c-102f-8255-0050568c0263) | matrika | 1800–1893 |  |  | 745 (N 745) |
 | [O Valašské Meziříčí 1800–1883, sign. VM I 32, inv. č. 2195](https://digi.archives.cz/da/permalink?xid=be87791a-f13c-102f-8255-0050568c0263) | matrika | 1800–1883 |  |  | 2 (O 2) |
 | [O Bynina 1800–1893, sign. VM I 33, inv. č. 2196 (fara Valašské Meziříčí)](https://digi.archives.cz/da/permalink/be877992-f13c-102f-8255-0050568c0263) | matrika | 1800–1893 |  |  | 7 (O 7) |
 | [O Křivé 1800–1889, sign. VM I 40, inv. č. 2203](https://digi.archives.cz/da/permalink?xid=be877cc6-f13c-102f-8255-0050568c0263) | matrika | 1800–1889 |  |  | 9 (O 9) |
