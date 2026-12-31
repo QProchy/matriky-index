@@ -3,7 +3,7 @@ kniha: "velky-bor-01"
 nazev: "Velký Bor 01"
 farnost: "Velký Bor"
 roky: "1707–1754"
-obsah: "N 1707–1753 (snímky 2–180), O 1708–1754 (181–228), Z od 4/1727 (229–270, celá farnost podle data); snímek 135 na serveru prázdný, 252 chybí"
+obsah: "N 1707–1753 (snímky 2–180), O 1708–1754 (181–228), Z od 4/1727 (229–270, celá farnost podle data); snímek 135 na serveru prázdný, 252 (strany 546–547, 5.–8. 1748) chybí; strany 538–539 (8.–11. 1747) mezi snímky 248 a 249 nejsou nasnímané"
 url: "https://www.portafontium.eu/register/soap-pn/velky-bor-01"
 import:
   prefix: "velky-bor-01"
