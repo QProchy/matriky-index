@@ -1,0 +1,13 @@
+archiv: "portafontium"
+kniha: "stary-plzenec-46"
+nazev: "Starý Plzenec 46"
+druh: "matrika"
+farnost: "Starý Plzenec"
+url: "https://www.portafontium.eu/register/soap-pn/stary-plzenec-46"
+roky: "1708–1944"
+obsah: "abecední rejstřík zemřelých: písmeno a list matriky, jméno, místo, den a rok; snímek = číslo snímku na portálu"
+poznamka: "zatím jen část písmen; ve sloupci text odděluje ¦ sloupce tabulky; opakovací značky jsou opsané; kolem roku 1824 je v rejstříku den pohřbu"
+precteno_cele:
+  - snimky: "8–28, 70, 75–76, 85–105, 118–137, 145, 155–160, 165–167, 175, 177–185, 195, 202–221"
+    typ: J
+    cetl: chalda + claude-opus-5-6/medium 2026-12-31
