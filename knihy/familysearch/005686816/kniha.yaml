@@ -1,0 +1,11 @@
+archiv: "familysearch"
+kniha: "005686816"
+nazev: "Matrika narozených Radomyšl, sv. 7, 1824–1841 (pokračování filmu 005686815)"
+roky: "1824–1841"
+url: "https://www.familysearch.org/search/film/005686816"
+obsah: "druhá část knihy (131 snímků), křty po vsích; Zborovice sn. 111 (konec 1835 – 3/1836), 112 (1836), 113 (10/1836 – 7/1837), 114 (9–11/1837); snímek = číslo snímku v prohlížeči FamilySearch (v adrese i= o 1 menší), sn. 113 = snímek 416 v DigiArchivu (6865)"
+precteno_cele:
+  - snimky: "113–114"
+    typ: N
+    cetl: claude-opus-5-6/neuvedeno 2027-01-01
+poznamka: "jen vybrané snímky, ne celá kniha"
