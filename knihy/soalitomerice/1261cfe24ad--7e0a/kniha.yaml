@@ -1,0 +1,17 @@
+archiv: "soalitomerice"
+kniha: "1261cfe24ad--7e0a"
+nazev: "I-O Trmice (Türmitz) 1858–1940, sign. 168/D, inv. č. 10328"
+druh: "matrika"
+signatura: "168/D"
+farnost: "Trmice"
+roky: "1858–1940"
+obsah: "rejstřík oddaných podle ženichů, německy, uvnitř písmene po letech; ženich i nevěsta s povoláním, obcí, domem a rodiči, datum, číslo knihy a strana; písmeno S 1899–1931 na sn. 111–120; snímek = pořadí snímku na portálu; řádek jde přes obě strany, vedený je pod L"
+url: "https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:-1b1ffbd2:1261cfe24ad:-7e0a"
+poznamka: "začátky příjmení nevěst jsou často schované ve hřbetu a příjmení některých ženichů pod přelepkou, značeno […]"
+precteno_cele:
+  - snimky: "111–115"
+    typ: O
+    cetl: "claude-opus-5-6/medium 2026-12-31 (z rodokmenu)"
+  - snimky: "116–120"
+    typ: O
+    cetl: "claude-opus-5-6/medium 2026-12-31 (z rodokmenu)"
