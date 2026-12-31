@@ -1,0 +1,14 @@
+archiv: "zaopava"
+kniha: "be863780"
+nazev: "O Kateřinice 1785–1863, sign. P XIV 9"
+druh: "matrika"
+signatura: "P XIV 9"
+farnost: "Kateřinice"
+roky: "1785–1863"
+obsah: "oddaní; na konci knihy rejstřík ženichů (sn. 44 písmena K–P) s číslem listu, doplněný do roku 1875 i o druhý svazek (v knize značka II); snímek = pořadí snímku na portálu"
+url: "https://digi.archives.cz/da/permalink?xid=be863780-f13c-102f-8255-0050568c0263"
+poznamka: "rejstřík: rok je jen u několika posledních řádků, jinde je místo něj rozsah svazku; strana L/R podle snímku"
+precteno_cele:
+  - snimky: "44"
+    typ: O
+    cetl: "claude-opus-5-6/medium 2026-12-31 (z rodokmenu)"
