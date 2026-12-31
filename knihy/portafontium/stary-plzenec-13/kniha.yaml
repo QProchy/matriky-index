@@ -1,0 +1,11 @@
+archiv: "portafontium"
+kniha: "stary-plzenec-13"
+nazev: "Starý Plzenec 13, Matrika narozených"
+url: "https://www.portafontium.eu/register/soap-pn/stary-plzenec-13"
+roky: "1809–1857"
+obsah: "křty z Tymákova; snímek = číslo snímku na portálu"
+poznamka: "listy na snímcích 13–23 jsou svázané přeházeně, číslo strany je v poli ostatni; přes snímek 63 leží vložený list; od snímku 85 jde zápis přes obě strany"
+precteno_cele:
+  - snimky: "6–8, 11–12, 19–26, 31–32, 34, 37, 40, 70–81, 85, 97, 112, 115, 120, 128, 140"
+    typ: N
+    cetl: chalda + claude-opus-5-6/medium 2026-12-30
