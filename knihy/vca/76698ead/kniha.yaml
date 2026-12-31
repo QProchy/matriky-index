@@ -8,3 +8,8 @@ url: "https://aron.vychodoceskearchivy.cz/apu/76698ead-6a55-4962-a4d0-f49cfda4a7
 obsah: "narození, oddaní a zemřelí farnosti Rychnov nad Kněžnou s filiálkami Javornice, Liberk a Lukavice; oddaní 1758–1771 sn. 338R–390R, oddaní 1734–1757 sn. 391R–461L; snímek = číslo snímku na portálu, L/R = levá/pravá strana"
 mapa: "https://ondrnovy.github.io/mapa-matrik/v1/svazky/soa-zamrsk/76698ead-6a55-4962-a4d0-f49cfda4a7a3.json"
 poznamka: "oddaní leden 1750 – 5. 2. 1771 přepsaní celí, dvojí čtení ze snímků; z ostatních jen vybrané zápisy; liberský oddíl (Liberk, Hláska, Rampuše, Prorubky) v oddaných od roku 1768 chybí, i když strany na sebe navazují; několik sňatků je v knize zapsáno dvakrát"
+precteno_cele:
+  - snimky: "338R, 339–390, 419R, 420–460, 461L"
+    typ: O
+    cetl: Pátkovci + claude-opus-5-6/high 2026-12-27, ověřil claude-opus-5-6/high 2026-12-27
+    poznamka: "na 419L chybí v přepisu první zápis (ještě z roku 1749); na 446L jsou mezi oddanými dva přeškrtnuté křty, ty přepsané nejsou"

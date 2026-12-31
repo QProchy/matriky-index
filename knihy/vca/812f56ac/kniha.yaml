@@ -9,6 +9,10 @@ snimku: 335
 url: "https://aron.vychodoceskearchivy.cz/apu/812f56ac-3578-4005-ad29-240cf69de02e"
 mapa: "https://ondrnovy.github.io/mapa-matrik/v1/svazky/soa-zamrsk/812f56ac-3578-4005-ad29-240cf69de02e.json"
 poznamka: "oddaní 23. 10. 1746 – 14. 2. 1768 přepsaní celí, dvojí čtení ze snímků (do začátku roku 1756 latinsky, pak česky); z narozených a zemřelých jen vybrané zápisy"
+precteno_cele:
+  - snimky: "181R, 182–257, 258L"
+    typ: O
+    cetl: Pátkovci + claude-opus-5-6/high 2026-12-28
 import:
   prefix: "bu62"
   delitel: 1

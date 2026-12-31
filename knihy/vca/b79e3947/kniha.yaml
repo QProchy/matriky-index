@@ -8,3 +8,8 @@ url: "https://aron.vychodoceskearchivy.cz/apu/b79e3947-ce6f-4e7a-8070-3d7de1a149
 obsah: "narození, oddaní a zemřelí celé farnosti Vamberk chronologicky; zemřelí sn. 196R–250L; snímek = číslo snímku na portálu, L/R = levá/pravá strana"
 mapa: "https://ondrnovy.github.io/mapa-matrik/v1/svazky/soa-zamrsk/b79e3947-ce6f-4e7a-8070-3d7de1a149c9.json"
 poznamka: "zemřelí přepsaní celí (1751 – 24. 4. 1784), dvojí čtení ze snímků; z narozených a oddaných jen vybrané zápisy"
+precteno_cele:
+  - snimky: "196R, 197–249, 250L"
+    typ: Z
+    cetl: Pátkovci + claude-opus-5-6/high 2026-12-24, ověřil claude-opus-5-6/high 2026-12-24
+    poznamka: "bez dvou přeškrtnutých zápisů, které farář omylem opsal podruhé (201L, 225R)"
