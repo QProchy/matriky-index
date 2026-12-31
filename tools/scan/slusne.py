@@ -21,11 +21,16 @@ Obrázky (druh "obrazek", celý soubor bez Range) stažené přes urlopen se ukl
 skripty a sezení (~/.cache/rodokmen-snimky, jinde SLUSNE_MEZIPAMET); stejná adresa se podruhé ze serveru nestahuje.
 Kdo stahuje jinak (zip po částech v rzip.py, HTTP/2 v mza.py), volá z_mezipameti() a do_mezipameti() sám. Mezipaměť se
 sama nemaže. SLUSNE_BEZ_MEZIPAMETI=1 ji vypne.
+
+Serverům v MEZILEHLE, které neposílají mezilehlý certifikát svého vydavatele, ho urlopen a get doplní ze složky
+certifikaty/. Ověřuje se i u nich celý řetěz až ke kořeni a jméno serveru.
 """
+import functools
 import hashlib
 import io
 import json
 import os
+import ssl
 import sys
 import time
 import urllib.error
@@ -48,6 +53,8 @@ MEZIPAMET = Path(os.environ.get("SLUSNE_MEZIPAMET", Path.home() / ".cache" / "ro
 # Do mezipaměti jen opravdové obrázky; chybová stránka se stavem 200 se neuloží.
 OBRAZEK = (b"\xff\xd8", b"\x89PNG", b"II*\x00", b"MM\x00*", b"GIF8", b"RIFF")
 UA = "Mozilla/5.0 (rodokmen)"
+MEZILEHLE = {"www.portafontium.eu": "geant-tls-rsa-1.pem"}
+CERTIFIKATY = Path(__file__).resolve().parent / "certifikaty"
 
 
 class Zablokovano(RuntimeError):
@@ -134,6 +141,23 @@ def hlas(url, status):
         _zapis(host, st)
 
 
+@functools.lru_cache(maxsize=None)
+def _ssl_kontext(host):
+    """Ověřování s doplněným mezilehlým certifikátem; None = výchozí."""
+    if host not in MEZILEHLE:
+        return None
+    kontext = ssl.create_default_context()
+    try:
+        import certifi
+        kontext.load_verify_locations(certifi.where())  # úložiště Windows nemusí kořen obsahovat
+    except ImportError:
+        pass
+    kontext.load_verify_locations(CERTIFIKATY / MEZILEHLE[host])
+    # Python 3.13+ by jinak uznal řetěz končící už mezilehlým certifikátem, bez kořene.
+    kontext.verify_flags &= ~ssl.VERIFY_X509_PARTIAL_CHAIN
+    return kontext
+
+
 def _soubor(klic, pripona=""):
     return MEZIPAMET / _host(klic) / (hashlib.sha1(klic.encode("utf-8")).hexdigest() + pripona)
 
@@ -184,7 +208,10 @@ def urlopen(req, druh="stranka", timeout=120, opener=None):
         return _Ulozeny(ulozeny)
     pockej(req, druh)
     try:
-        r = (opener.open if opener else urllib.request.urlopen)(req, timeout=timeout)
+        if opener:
+            r = opener.open(req, timeout=timeout)
+        else:
+            r = urllib.request.urlopen(req, timeout=timeout, context=_ssl_kontext(_host(req)))
     except urllib.error.HTTPError as e:
         hlas(req, e.code)
         raise
@@ -199,13 +226,31 @@ def urlopen(req, druh="stranka", timeout=120, opener=None):
     return _Ulozeny(data)
 
 
+def _relace(url, kontext):
+    """requests.Session s vlastním ověřováním jen pro server dané adresy."""
+    import requests
+
+    class Adapter(requests.adapters.HTTPAdapter):
+        def init_poolmanager(self, *args, **kwargs):
+            super().init_poolmanager(*args, ssl_context=kontext, **kwargs)
+
+    relace = requests.Session()
+    relace.mount(f"https://{urllib.parse.urlsplit(url).netloc}/", Adapter())
+    return relace
+
+
 def get(url, druh="stranka", **kw):
     """requests.get s čekáním na limit a hlášením odpovědi."""
     import requests
     kw.setdefault("headers", {}).setdefault("User-Agent", UA)
+    kontext = _ssl_kontext(_host(url))
     pockej(url, druh)
     try:
-        r = requests.get(url, **kw)
+        if kontext is None:
+            r = requests.get(url, **kw)
+        else:
+            with _relace(url, kontext) as relace:
+                r = relace.get(url, **kw)
     except requests.exceptions.RequestException:
         hlas(url, None)
         raise

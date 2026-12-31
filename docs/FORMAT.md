@@ -75,7 +75,8 @@ tools/
   scan/           stahování skenů: pfl.py (Porta fontium podle snímku, i pozemkové knihy a urbáře adresou knihy; pf_snimky.py = snimky.tsv knihy), ebget.py (eBadatelna SOA Praha), zget.py + rzip.py (VČA Zámrsk; vcakniha.py = celá kniha pro PERO),
                   zayt.py, books.py, bfilter.py (zayt.org), mza.py (Acta Publica, MZA Brno), zaopava.py (ZA Opava, cesty
                   ke snímkům zjistí tools/pero/zaopava.js v prohlížeči), cr.py (výřez skenu);
-                  slusne.py = společný limit dotazů a mezipaměť stažených obrázků (~/.cache/rodokmen-snimky)
+                  slusne.py = společný limit dotazů a mezipaměť stažených obrázků (~/.cache/rodokmen-snimky),
+                  certifikaty/ = mezilehlé certifikáty serverů, které je samy neposílají (ověřování zůstává plné)
 ```
 
 ## Archivy
