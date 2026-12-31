@@ -25,6 +25,10 @@ precteno_cele:
   typ: "Z"
   cetl: "claude-opus-5-6/high+xhigh 2026-12-31"
   poznamka: "zlomek listu, konce řádků odtržené, rok 1706 odvozený"
+- snimky: "154–160"
+  typ: "O"
+  cetl: "claude-opus-5-6/high 2026-12-31"
+  poznamka: "oddaní Opočna II/1699 – XI/1706 (fol. 144v–151); některé zápisy nejsou v časovém pořadí; tím oddaní v knize končí"
 ocr:
 - soubor: "ocr-transkribus-czech-m1.tsv"
   nastroj: "Transkribus (app.transkribus.org), Process with AI – Text Recognition"
