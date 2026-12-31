@@ -4,7 +4,7 @@ Stav k 31. 12. 2026 (generuje `python tools/prehled.py`).
 
 - **6495 knih** (matrika 6265, sčítání lidu 116, pozemková kniha 47, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
 - **40 071 stran** převedených strojově (PERO OCR), **7 678 057 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **480 704 zápisů přečtených očima**: narození 202582, sňatky 76075, úmrtí 155728, převody gruntů 1700, soupisy 6054, katastrální mapy 42, jiné 38523
+- **480 723 zápisů přečtených očima**: narození 202582, sňatky 76094, úmrtí 155728, převody gruntů 1700, soupisy 6054, katastrální mapy 42, jiné 38523
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -1644,7 +1644,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sbírka matrik Východočeského kraje, sign.: 42-15 (poř.č. 2863), 5.1836-1861](https://aron.vychodoceskearchivy.cz/apu/803e42f9-79b3-4722-9eda-927301905404) | matrika |  |  |  | 1 (N 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 661 (poř.č. 3237), 10.1784-8.1834](https://aron.vychodoceskearchivy.cz/apu/804cb8c1-0b6b-4c80-b3d0-8b7770ee137c) | matrika | 1784–1834 |  |  | 1 (O 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 4390, 1870–1894](https://aron.vychodoceskearchivy.cz/apu/81138826-e9e7-4000-808f-3178559f939a) | matrika | 1870–1894 |  |  | 1 (Z 1) |
-| [Sbírka matrik Východočeského kraje, sign.: 6-2 (poř.č. 235), 1746-1770](https://aron.vychodoceskearchivy.cz/apu/812f56ac-3578-4005-ad29-240cf69de02e) | matrika | 1746–1770 | 335 | 44348 | 732 (N 10 O 713 Z 9) |
+| [Sbírka matrik Východočeského kraje, sign.: 6-2 (poř.č. 235), 1746-1770](https://aron.vychodoceskearchivy.cz/apu/812f56ac-3578-4005-ad29-240cf69de02e) | matrika | 1746–1770 | 335 | 44348 | 751 (N 10 O 732 Z 9) |
 | [Sbírka matrik Východočeského kraje, sign.: 2111, 1725-1785 – Choceň ZEMŘELÝCH](https://aron.vychodoceskearchivy.cz/apu/8149affc-cf2a-4471-8ce7-658bac3111ac) | matrika | 1725–1785 |  |  | 1 (Z 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 147-4313 (poř.č. 10364), 1787-1855](https://aron.vychodoceskearchivy.cz/apu/8149b827-4b19-4c27-ac00-0139af19bec9) | rejstřík | 1787–1855 |  |  | 1 (J 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 53-12 (poř.č. 3660), 1785-1824](https://aron.vychodoceskearchivy.cz/apu/814ab462-66d1-40dd-890a-f137899e8efe) | matrika |  |  |  | 1 (N 1) |
