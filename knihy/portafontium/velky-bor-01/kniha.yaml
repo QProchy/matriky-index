@@ -3,7 +3,7 @@ kniha: "velky-bor-01"
 nazev: "Velký Bor 01"
 farnost: "Velký Bor"
 roky: "1707–1754"
-obsah: "N 1707–1753 (snímky 2–180), O 1708–1754 (181–228); snímek 135 na serveru prázdný"
+obsah: "N 1707–1753 (snímky 2–180), O 1708–1754 (181–228), Z od 4/1727 (229–270, celá farnost podle data); snímek 135 na serveru prázdný, 252 chybí"
 url: "https://www.portafontium.eu/register/soap-pn/velky-bor-01"
 import:
   prefix: "velky-bor-01"
@@ -18,3 +18,14 @@ ocr:
   stranek: 226
   radku: 32078
   poznamka: "souřadnice v pixelech nahraného obrázku (viz stranky.tsv); text je strojový, nekontrolovaný"
+- soubor: "ocr-pero-czech.tsv"
+  nastroj: "PERO OCR (pero-ocr.fit.vutbr.cz)"
+  dokument: "ad13410f-a7e9-48d0-a9c5-6cb648e0d706"
+  model: "Czech Handwritten"
+  nastaveni: "rozbor rozložení Handwritten layout, řádky Universal, jazykový model žádný"
+  datum: "2026-12-31"
+  export: "pf-velky-bor-01-z.pagexml.zip"
+  snimky: "229–251, 253–254"
+  stranek: 25
+  radku: 2826
+  poznamka: "souřadnice v pixelech nahraného obrázku (viz stranky-pero-czech.tsv); text je strojový, nekontrolovaný"
