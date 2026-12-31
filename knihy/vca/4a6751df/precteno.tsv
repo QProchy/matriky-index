@@ -1,2 +1,6 @@
-snimek	datum	typ	obec	osoby	ostatni	jistota	cetl	odkaz
+snimek	datum	typ	obec	osoby	ostatni	jistota	cetl	odkaz	text
 83	1886-07-22	J	Libonice	zemřelá: Langrová Anna, choť Frtška (nad škrtnutým „Jos“), roz. Krejcarová	rejstřík zemřelých, oddíl L, rok 1886; úmrtí 22. července; kniha H, str. 16; další řádek: Langer Josef, syn Frtška (nad škrtnutým „Jo“), rol., Libonice, 4. srp., H, str. 17	vysoká	claude-opus-5-5/high 2026-11-20	
+83	1890-07-10	Z	Libonice	zemřelá: Langrová Anna	svobodná; rejstřík, odkaz H 19	vysoká	claude-opus-5-5/high 2026-12-16		1890|Langrová Anna, svob.|Libonice|„ (1890)|10. července|H|19
+73	1881-08-22	Z	Libonice	zemřelý: Václav Krejčar, rolník	rejstříkový záznam; odkaz H 12	vysoká	claude-opus-5-5/high 2026-12-16		Krejčar Václav, rolník|Libonice|22. srpna|H|12
+73	1882-05-12	Z	Libonice	zemřelá: Anna Krejčar; manžel: Josef (zemřelý)	rejstříkový záznam; vdova; H; 13	vysoká	claude-opus-5-5/high 2026-12-16		Krejčar Anna, vdova po Josefu|Libonice|12. [května]|H|13.
+23	1873-01-05	Z	Libonice	zemřelý: Dobeš Václav, výměník	rejstřík, odkaz H 7	vysoká	claude-opus-5-5/high 2026-12-18		Dobeš Václav, výměník|Libonice|5. ledna|H|7.
