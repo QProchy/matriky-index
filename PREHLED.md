@@ -2,9 +2,9 @@
 
 Stav k 1. 1. 2027 (generuje `python tools/prehled.py`).
 
-- **6790 knih** (matrika 6550, sčítání lidu 116, pozemková kniha 57, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
+- **6791 knih** (matrika 6551, sčítání lidu 116, pozemková kniha 57, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
 - **40 146 stran** převedených strojově (PERO OCR), **7 699 259 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **505 714 zápisů přečtených očima**: narození 207970, sňatky 77802, úmrtí 164873, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47234
+- **505 741 zápisů přečtených očima**: narození 207988, sňatky 77809, úmrtí 164875, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47234
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -2717,7 +2717,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Kolín, židovská matrika Z 1847–1865 (NA HBMa inv. 835)](https://zayt.org/collections/jewish-registers-1784-1949/z-835) | matrika | 1847–1865 |  |  | 5 (J 2 Z 3) |
 | [Kolín, židovská matrika Z 1866–1915, 1917–1949, NA HBMa inv. 836](https://zayt.org/collections/jewish-registers-1784-1949/z-836) | matrika | 1866–1949 |  |  | 1 (Z 1) |
 
-## SOA Praha – eBadatelna (719)
+## SOA Praha – eBadatelna (720)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
 |---|---|---|--:|--:|---|
@@ -2887,6 +2887,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Svojšice 17, N Nová Ves III 1801–1841](https://ebadatelna.soapraha.cz/d/12809) | matrika | 1801–1841 |  |  | 3 (J 3) |
 | [Šlapánov 15, kniha zemřelých fary Šlapánov 1800–1866 (IV.)](https://ebadatelna.soapraha.cz/d/12847/) | matrika | 1800–1866 |  |  | 1 (Z 1) |
 | [Šlapánov 7, kniha narozených fary Šlapánov 1800–1856 (farní „Tomus III“, na křestních listech citováno jako Tomus I · 1800)](https://ebadatelna.soapraha.cz/d/12855/) | matrika | 1800–1856 |  |  | 3 (N 3) |
+| [Šlapánov 03 (N, O, Z 1750–1771)](https://ebadatelna.soapraha.cz/d/12859/) | matrika | 1750–1771 |  |  | 2 (N 2) |
 | [Šlapánov 02 (N 1732–1749, O 1736–1761, Z 1734–1755)](https://ebadatelna.soapraha.cz/d/12860/) | matrika | 1732–1761 |  |  | 2 (N 2) |
 | [Postupice 03, kniha narozených (1717–1741), oddaných (1717–1749) a zemřelých (1717–1745) farnosti Postupice](https://ebadatelna.soapraha.cz/d/12923/) | matrika | 1717–1749 |  |  | 1 (N 1) |
 | [Týnec nad Sázavou 15, kniha narozených farnosti Týnec nad Sázavou 1871–1889](https://ebadatelna.soapraha.cz/d/12995/) | matrika | 1871–1889 |  |  | 1 (N 1) |
@@ -5778,8 +5779,8 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Třebechovice pod Orebem, matrika narozených, oddaných a zemřelých 1685–1716](https://www.familysearch.org/search/film/005655349) | matrika | 1685–1716 |  |  | 22 (N 9 O 8 Z 5) |
 | [Třebechovice pod Orebem, matrika zemřelých 12/1713–1/1716](https://www.familysearch.org/search/film/005655360) | matrika | 1713–1716 |  |  | 1 (Z 1) |
 | [Radomyšl, křty a sňatky 1642–1691 (Baptisms, marriages v. 1; SOA Třeboň, Radomyšl 1)](https://www.familysearch.org/search/film/005686807) | matrika | 1642–1691 |  |  | 730 (N 408 O 322) |
-| [Radomyšl, křty a sňatky 1692–1732 (Baptisms, marriages v. 2; SOA Třeboň, Radomyšl 2)](https://www.familysearch.org/search/film/005686810) | matrika | 1692–1732 |  |  | 742 (N 365 O 377) |
-| [Radomyšl, křty, sňatky, pohřby 1733–1768 (Baptisms, marriages, burials v. 3; SOA Třeboň, Radomyšl 3)](https://www.familysearch.org/search/catalog/film?dgs=005686811&i=0) | matrika | 1733–1768 |  |  | 460 (N 132 O 251 Z 77) |
+| [Radomyšl, křty a sňatky 1692–1732 (Baptisms, marriages v. 2; SOA Třeboň, Radomyšl 2)](https://www.familysearch.org/search/film/005686810) | matrika | 1692–1732 |  |  | 747 (N 367 O 380) |
+| [Radomyšl, křty, sňatky, pohřby 1733–1768 (Baptisms, marriages, burials v. 3; SOA Třeboň, Radomyšl 3)](https://www.familysearch.org/search/catalog/film?dgs=005686811&i=0) | matrika | 1733–1768 |  |  | 463 (N 134 O 252 Z 77) |
 | [Matrika narozených Radomyšl, sv. 7, 1824–1841](https://www.familysearch.org/search/film/005686815) | matrika | 1824–1841 |  |  | 1 (N 1) |
 | [Matrika narozených Radomyšl, sv. 8a, 1842–1853](https://www.familysearch.org/search/film/005686819) | matrika | 1842–1853 |  |  | 1 (N 1) |
 | [Bělčice, oddaní 1736–1784 (Marriages; SOA Třeboň, Bělčice)](https://www.familysearch.org/search/film/005687333) | matrika | 1736–1784 |  |  | 42 (O 42) |
@@ -5793,7 +5794,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Vrcholtovice, N, O, Z 1687–1717 (kniha 1) – snímky SOA Třeboň na FamilySearch, film DGS 005690577](https://www.familysearch.org/search/film/005690577) | matrika | 1687–1717 |  |  | 3 (N 2 O 1) |
 | [Vrcholtovice, Z 1816–1878 (kniha 15) – snímky SOA Třeboň na FamilySearch, film DGS 005690581](https://www.familysearch.org/search/film/005690581) | matrika | 1816–1878 |  |  | 2 (Z 2) |
 | [Vrcholtovice, N, O, Z 1717–1734 (kniha 2) – snímky SOA Třeboň na FamilySearch, film DGS 005690585](https://www.familysearch.org/search/film/005690585) | matrika | 1717–1734 |  |  | 3 (N 2 O 1) |
-| [Vrcholtovice, N, O, Z 1735–1768 (kniha 3) – snímky SOA Třeboň na FamilySearch, film DGS 005690586](https://www.familysearch.org/search/film/005690586) | matrika | 1735–1768 |  |  | 6 (N 5 O 1) |
+| [Vrcholtovice, N, O, Z 1735–1768 (kniha 3) – snímky SOA Třeboň na FamilySearch, film DGS 005690586](https://www.familysearch.org/search/film/005690586) | matrika | 1735–1768 |  |  | 7 (N 6 O 1) |
 | [Vrcholtovice, N, O, Z 1769–1797 (kniha 4) – snímky SOA Třeboň na FamilySearch, film DGS 005690587](https://www.familysearch.org/search/film/005690587) | matrika | 1769–1797 |  |  | 2 (O 2) |
 | [Vrcholtovice, N 1797–1816 (kniha 5) – snímky SOA Třeboň na FamilySearch, film DGS 005690588](https://www.familysearch.org/search/film/005690588) | matrika | 1797–1816 |  |  | 3 (N 3) |
 | [Lukavec, N 1784–1831 (kniha 6) – snímky SOA Třeboň na FamilySearch, film DGS 005692112](https://www.familysearch.org/search/film/005692112) | matrika | 1784–1831 |  |  | 1 (N 1) |
@@ -5804,14 +5805,14 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sedlice, křty, sňatky a úmrtí 1750–1770 (Baptisms, marriages, burials v. 5; SOA Třeboň, Sedlice)](https://www.familysearch.org/search/film/005694130) | matrika | 1750–1770 |  |  | 26 (O 26) |
 | [Záboří, sňatky 1741–1784 (v. 12; SOA Třeboň, Záboří)](https://www.familysearch.org/search/film/005694560) | matrika | 1741–1784 |  |  | 31 (O 31) |
 | [Milevsko, N 1831–1850 (kniha 11) – snímky SOA Třeboň na FamilySearch, film DGS 005695559](https://www.familysearch.org/search/film/005695559) | matrika | 1831–1850 |  |  | 3 (N 3) |
-| [Milevsko, O 1749–1784 (kniha 19) – snímky SOA Třeboň na FamilySearch, film DGS 005695572](https://www.familysearch.org/search/film/005695572) | matrika | 1749–1784 |  |  | 4 (O 4) |
+| [Milevsko, O 1749–1784 (kniha 19) – snímky SOA Třeboň na FamilySearch, film DGS 005695572](https://www.familysearch.org/search/film/005695572) | matrika | 1749–1784 |  |  | 6 (O 6) |
 | [Milevsko, O 1784–1801 (kniha 20) – snímky SOA Třeboň na FamilySearch, film DGS 005695573](https://www.familysearch.org/search/film/005695573) | matrika | 1784–1801 |  |  | 1 (O 1) |
 | [Milevsko, Z 1784–1799 (kniha 28) – snímky SOA Třeboň na FamilySearch, film DGS 005695585](https://www.familysearch.org/search/film/005695585) | matrika | 1784–1799 |  |  | 6 (Z 6) |
-| [Milevsko, N, O, Z 1692–1735 (kniha 3) – snímky SOA Třeboň na FamilySearch, film DGS 005695589](https://www.familysearch.org/search/film/005695589) | matrika | 1692–1735 |  |  | 20 (N 14 O 4 Z 2) |
+| [Milevsko, N, O, Z 1692–1735 (kniha 3) – snímky SOA Třeboň na FamilySearch, film DGS 005695589](https://www.familysearch.org/search/film/005695589) | matrika | 1692–1735 |  |  | 23 (N 17 O 4 Z 2) |
 | [Milevsko, Z 1814–1832 (kniha 32) – snímky SOA Třeboň na FamilySearch, film DGS 005695590](https://www.familysearch.org/search/film/005695590) | matrika | 1814–1832 |  |  | 3 (Z 3) |
 | [Milevsko, Z 1703–1714 (kniha 3a, konec knihy 3) – snímky SOA Třeboň na FamilySearch, film DGS 005695602](https://www.familysearch.org/search/film/005695602) | matrika | 1703–1714 |  |  | 1 (Z 1) |
-| [Milevsko, N, O, Z 1736–1764 (kniha 4) – snímky SOA Třeboň na FamilySearch, film DGS 005695605](https://www.familysearch.org/search/film/005695605) | matrika | 1736–1764 |  |  | 8 (N 5 O 1 Z 2) |
-| [Milevsko, N 1746–1784 (kniha 5) – snímky SOA Třeboň na FamilySearch, film DGS 005695612](https://www.familysearch.org/search/film/005695612) | matrika | 1746–1784 |  |  | 10 (N 10) |
+| [Milevsko, N, O, Z 1736–1764 (kniha 4) – snímky SOA Třeboň na FamilySearch, film DGS 005695605](https://www.familysearch.org/search/film/005695605) | matrika | 1736–1764 |  |  | 14 (N 8 O 2 Z 4) |
+| [Milevsko, N 1746–1784 (kniha 5) – snímky SOA Třeboň na FamilySearch, film DGS 005695612](https://www.familysearch.org/search/film/005695612) | matrika | 1746–1784 |  |  | 15 (N 15) |
 | [Milevsko, N 1746–1784 (kniha 5a) – snímky SOA Třeboň na FamilySearch, film DGS 005695613](https://www.familysearch.org/search/film/005695613) | matrika | 1746–1784 |  |  | 1 (N 1) |
 | [Milevsko, N 1784–1794 (kniha 6) – snímky SOA Třeboň na FamilySearch, film DGS 005695614](https://www.familysearch.org/search/film/005695614) | matrika | 1784–1794 |  |  | 2 (N 2) |
 | [Milevsko, N 1795–1802 (kniha 7) – snímky SOA Třeboň na FamilySearch, film DGS 005695615](https://www.familysearch.org/search/film/005695615) | matrika | 1795–1802 |  |  | 2 (N 2) |
@@ -6823,6 +6824,15 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 |---|---|---|--:|--:|---|
 | [Židovský hřbitov Batelov – fotodokumentace náhrobků „Batelov Steinová 2012“ (Židovská obec Brno)](https://cemeteries.zob.cz/batelov) | náhrobky | 1748?–1935 |  |  | 442 (Z 442) |
 
+## matricula (4)
+
+| kniha | druh | roky | OCR stran | OCR řádků | očima |
+|---|---|---|--:|--:|---|
+| [Wien 14, Penzing, Taufbuch 01-50 (1911) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-50/) | matrika | 1911 |  |  | 1 (N 1) |
+| [Wien 14, Penzing, Taufbuch 01-52 (1913) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-52/) | matrika | 1913 |  |  | 1 (N 1) |
+| [Wien 14, Penzing, Taufbuch 01-55 (1917) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-55/) | matrika | 1917 |  |  | 1 (N 1) |
+| [Wien 5, St. Florian (Matzleinsdorf), Trauungsbuch 02-42 (1909) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/05-st-florian-matzleinsdorf/02-42/) | matrika | 1909 |  |  | 1 (O 1) |
+
 ## soalitomerice (41)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
@@ -6868,12 +6878,3 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Z 1795–1837, evangelický reformovaný (h. v.) farní sbor Krabčice, Sbírka matrik Severočeského kraje, sign. N39/14](https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:18223211:1295e72213a:-7f10) | matrika | 1795–1837 |  |  | 3 (Z 3) |
 | [O 1785–1837, evangelický reformovaný (h. v.) farní sbor Krabčice, Sbírka matrik Severočeského kraje, sign. N39/9](https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:18223211:1295e72213a:-7f1b) | matrika | 1785–1837 |  |  | 3 (O 3) |
 | [N 1795–1815, evangelický reformovaný (h. v.) farní sbor Krabčice, Sbírka matrik Severočeského kraje, sign. N39/2](https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:18223211:1295e72213a:-7f22) | matrika | 1795–1815 |  |  | 1 (N 1) |
-
-## matricula (4)
-
-| kniha | druh | roky | OCR stran | OCR řádků | očima |
-|---|---|---|--:|--:|---|
-| [Wien 14, Penzing, Taufbuch 01-50 (1911) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-50/) | matrika | 1911 |  |  | 1 (N 1) |
-| [Wien 14, Penzing, Taufbuch 01-52 (1913) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-52/) | matrika | 1913 |  |  | 1 (N 1) |
-| [Wien 14, Penzing, Taufbuch 01-55 (1917) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-55/) | matrika | 1917 |  |  | 1 (N 1) |
-| [Wien 5, St. Florian (Matzleinsdorf), Trauungsbuch 02-42 (1909) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/05-st-florian-matzleinsdorf/02-42/) | matrika | 1909 |  |  | 1 (O 1) |
