@@ -2,13 +2,13 @@
 
 Stav k 1. 1. 2027 (generuje `python tools/prehled.py`).
 
-- **6642 knih** (matrika 6402, sčítání lidu 116, pozemková kniha 57, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
+- **6645 knih** (matrika 6405, sčítání lidu 116, pozemková kniha 57, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
 - **40 146 stran** převedených strojově (PERO OCR), **7 699 259 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **504 202 zápisů přečtených očima**: narození 207073, sňatky 77523, úmrtí 164538, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47233
+- **504 224 zápisů přečtených očima**: narození 207082, sňatky 77527, úmrtí 164547, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47233
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
-## SOA Plzeň – Porta fontium (827)
+## SOA Plzeň – Porta fontium (830)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
 |---|---|---|--:|--:|---|
@@ -92,8 +92,9 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Chříč 17 – Z 1832–1944 (Lhota, Dubjanský Dvůr, Polanec, U Marka)](https://www.portafontium.eu/register/soap-pn/chric-17) | matrika | 1832–1944 |  |  | 1 (Z 1) |
 | [Chříč 24 (Dolany, Hlince, Ptyč: Z 1828–1946)](https://www.portafontium.eu/register/soap-pn/chric-24) | matrika | 1828–1946 |  |  | 1 (Z 1) |
 | [Chříč 26 – O 1861–1949 (Chříč a farní obvod)](https://www.portafontium.eu/register/soap-pn/chric-26) | matrika | 1861–1949 |  |  | 1 (O 1) |
-| [Chudenice 01 – N 1670–1789 (římskokatolická fara Chudenice)](https://www.portafontium.eu/register/soap-pn/chudenice-01) | matrika | 1670–1789 |  |  | 9 (N 9) |
-| [Chudenice 02 – O 1670–1798 (římskokatolická fara Chudenice)](https://www.portafontium.eu/register/soap-pn/chudenice-02) | matrika | 1670–1798 |  |  | 1 (O 1) |
+| [Chudenice 01 – N 1670–1789 (římskokatolická fara Chudenice)](https://www.portafontium.eu/register/soap-pn/chudenice-01) | matrika | 1670–1789 |  |  | 13 (N 13) |
+| [Chudenice 02 – O 1670–1798 (římskokatolická fara Chudenice)](https://www.portafontium.eu/register/soap-pn/chudenice-02) | matrika | 1670–1798 |  |  | 2 (O 2) |
+| [Chudenice 07 – Z 1675–1784 (římskokatolická fara Chudenice)](https://www.portafontium.eu/register/soap-pn/chudenice-07) | matrika | 1675–1784 |  |  | 8 (Z 8) |
 | [Chválenice 01, Matrika narozených](https://www.portafontium.eu/register/soap-pn/chvalenice-01) | matrika | 1717–1745 |  |  | 1244 (N 1244) |
 | [Chválenice 03](https://www.portafontium.eu/register/soap-pn/chvalenice-03) | matrika | 1717–1797 |  |  | 404 (O 404) |
 | [Chválenice 04, Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/chvalenice-04) | matrika | 1717–1740 |  |  | 1209 (Z 1209) |
@@ -124,14 +125,14 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Dobřany 04](https://www.portafontium.eu/register/soap-pn/dobrany-04) | matrika | 1714–1747 | 109 | 12360 | 1480 (N 1269 O 211) |
 | [Dobřany 05](https://www.portafontium.eu/register/soap-pn/dobrany-05) | matrika | 1729–1770 |  |  | 107 (O 107) |
 | [Dobřany 90, Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/dobrany-90) | matrika |  |  |  | 1 (Z 1) |
-| [Dolany 01, Matrika narozených Matrika oddaných Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/dolany-01) | matrika |  |  |  | 3 (N 3) |
-| [Dolany 02, Matrika narozených](https://www.portafontium.eu/register/soap-pn/dolany-02) | matrika |  |  |  | 4 (N 4) |
+| [Dolany 01, Matrika narozených Matrika oddaných Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/dolany-01) | matrika |  |  |  | 4 (N 3 O 1) |
+| [Dolany 02, Matrika narozených](https://www.portafontium.eu/register/soap-pn/dolany-02) | matrika |  |  |  | 7 (N 7) |
 | [Dolany 03, Matrika narozených](https://www.portafontium.eu/register/soap-pn/dolany-03) | matrika |  |  |  | 1 (N 1) |
 | [Dolany 05, Matrika narozených](https://www.portafontium.eu/register/soap-pn/dolany-05) | matrika |  |  |  | 2 (N 2) |
 | [Dolany 07, Matrika narozených](https://www.portafontium.eu/register/soap-pn/dolany-07) | matrika |  |  |  | 1 (N 1) |
-| [Dolany 09, Matrika oddaných Index oddaných](https://www.portafontium.eu/register/soap-pn/dolany-09) | matrika |  |  |  | 2 (O 2) |
+| [Dolany 09, Matrika oddaných Index oddaných](https://www.portafontium.eu/register/soap-pn/dolany-09) | matrika |  |  |  | 3 (O 3) |
 | [Dolany 12, Matrika oddaných](https://www.portafontium.eu/register/soap-pn/dolany-12) | matrika |  |  |  | 1 (O 1) |
-| [Dolany 16, Matrika zemřelých Index zemřelých](https://www.portafontium.eu/register/soap-pn/dolany-16) | matrika |  |  |  | 3 (Z 3) |
+| [Dolany 16, Matrika zemřelých Index zemřelých](https://www.portafontium.eu/register/soap-pn/dolany-16) | matrika |  |  |  | 4 (Z 4) |
 | [Dolany 17, Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/dolany-17) | matrika |  |  |  | 2 (Z 2) |
 | [Dolany 19, Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/dolany-19) | matrika |  |  |  | 2 (Z 2) |
 | [Dolany 21, Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/dolany-21) | matrika |  |  |  | 3 (Z 3) |
@@ -303,6 +304,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Kolinec 01](https://www.portafontium.eu/register/soap-pn/kolinec-01) | matrika | 1644–1755 |  |  | 26 (O 26) |
 | [Kolinec 02](https://www.portafontium.eu/register/soap-pn/kolinec-02) | matrika | 1702–1732 |  |  | 24 (N 1 O 23) |
 | [kolinec-18](https://www.portafontium.eu/register/soap-pn/kolinec-18) | matrika | 1697–1733 |  |  | 1 (Z 1) |
+| [Koloveč 01 – N, O, Z 1650–1701 (římskokatolická fara Koloveč)](https://www.portafontium.eu/register/soap-pn/kolovec-01) | matrika | 1650–1701 |  |  | 2 (N 2) |
 | [Kotouň 01](https://www.portafontium.eu/register/soap-pn/kotoun-01) | matrika | 1662–1679 |  |  | 466 (J 31 N 283 O 58 Z 94) |
 | [Kotouň 02](https://www.portafontium.eu/register/soap-pn/kotoun-02) | matrika | 1681–1734 | 187 | 18351 | 2334 (J 1 N 1101 O 334 Z 898) |
 | [Kotouň 03](https://www.portafontium.eu/register/soap-pn/kotoun-03) | matrika |  | 234 | 26828 | 499 (J 7 N 363 O 39 Z 90) |
@@ -410,6 +412,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Meclov 04, Matrika oddaných](https://www.portafontium.eu/register/soap-pn/meclov-04) | matrika | 1724–1802 |  |  | 13 (O 13) |
 | [Meclov 05, Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/meclov-05) | matrika | 1724–1802 |  |  | 18 (Z 18) |
 | [Meclov 12, Matrika narozených Matrika oddaných Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/meclov-12) | matrika | 1803–1813 |  |  | 4 (N 1 O 1 Z 2) |
+| [Merklín 02 – N, O, Z 1698–1736 (římskokatolická fara Merklín)](https://www.portafontium.eu/register/soap-pn/merklin-02) | matrika | 1698–1736 |  |  | 1 (O 1) |
 | [Merklín 21, Matrika narozených Matrika oddaných Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/merklin-21) | matrika |  |  |  | 1 (N 1) |
 | [Merklín 30](https://www.portafontium.eu/register/soap-pn/merklin-30) | matrika |  | 66 | 17492 | 33 (J 7 O 26) |
 | [Merklín 32](https://www.portafontium.eu/register/soap-pn/merklin-32) | matrika | 1699–1736 |  |  | 7 (J 7) |
@@ -6675,6 +6678,15 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 |---|---|---|--:|--:|---|
 | [Židovský hřbitov Batelov – fotodokumentace náhrobků „Batelov Steinová 2012“ (Židovská obec Brno)](https://cemeteries.zob.cz/batelov) | náhrobky | 1748?–1935 |  |  | 442 (Z 442) |
 
+## matricula (4)
+
+| kniha | druh | roky | OCR stran | OCR řádků | očima |
+|---|---|---|--:|--:|---|
+| [Wien 14, Penzing, Taufbuch 01-50 (1911) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-50/) | matrika | 1911 |  |  | 1 (N 1) |
+| [Wien 14, Penzing, Taufbuch 01-52 (1913) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-52/) | matrika | 1913 |  |  | 1 (N 1) |
+| [Wien 14, Penzing, Taufbuch 01-55 (1917) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-55/) | matrika | 1917 |  |  | 1 (N 1) |
+| [Wien 5, St. Florian (Matzleinsdorf), Trauungsbuch 02-42 (1909) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/05-st-florian-matzleinsdorf/02-42/) | matrika | 1909 |  |  | 1 (O 1) |
+
 ## soalitomerice (41)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
@@ -6720,12 +6732,3 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Z 1795–1837, evangelický reformovaný (h. v.) farní sbor Krabčice, Sbírka matrik Severočeského kraje, sign. N39/14](https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:18223211:1295e72213a:-7f10) | matrika | 1795–1837 |  |  | 3 (Z 3) |
 | [O 1785–1837, evangelický reformovaný (h. v.) farní sbor Krabčice, Sbírka matrik Severočeského kraje, sign. N39/9](https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:18223211:1295e72213a:-7f1b) | matrika | 1785–1837 |  |  | 3 (O 3) |
 | [N 1795–1815, evangelický reformovaný (h. v.) farní sbor Krabčice, Sbírka matrik Severočeského kraje, sign. N39/2](https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:18223211:1295e72213a:-7f22) | matrika | 1795–1815 |  |  | 1 (N 1) |
-
-## matricula (4)
-
-| kniha | druh | roky | OCR stran | OCR řádků | očima |
-|---|---|---|--:|--:|---|
-| [Wien 14, Penzing, Taufbuch 01-50 (1911) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-50/) | matrika | 1911 |  |  | 1 (N 1) |
-| [Wien 14, Penzing, Taufbuch 01-52 (1913) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-52/) | matrika | 1913 |  |  | 1 (N 1) |
-| [Wien 14, Penzing, Taufbuch 01-55 (1917) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-55/) | matrika | 1917 |  |  | 1 (N 1) |
-| [Wien 5, St. Florian (Matzleinsdorf), Trauungsbuch 02-42 (1909) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/05-st-florian-matzleinsdorf/02-42/) | matrika | 1909 |  |  | 1 (O 1) |
