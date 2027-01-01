@@ -9,9 +9,15 @@
 # skeny jako artefakt jen 3 dny, pro opakování přípravy bez nového stahování. Stav knihy je v komentáři workflow.
 #
 # Text issue čte jen tools/cteni_issue.py (python -I); do příkazů jdou jen čísla a ověřená kniha. Štítek smí dát jen
-# člověk s právem zápisu. Stahování z jednoho archivu běží vždy jen jedno (concurrency podle archivu); třetí
-# čekající běh téhož archivu by GitHub zrušil, proto knihy jednoho archivu připravujte po jedné.
+# člověk s právem zápisu. Stahování z jednoho archivu běží vždy jen jedno (concurrency podle archivu), další knihy
+# téhož archivu čekají ve frontě.
+#
+# Stahování má na běh 300 minut. Co se do nich nevejde, zůstane v artefaktu skeny-cast-<issue> a workflow spustí samo
+# sebe, aby navázalo. Přibude-li za běh méně než 100 snímků, archiv nestíhá: další běh se nespustí, dokud správce
+# nedá štítek znovu. Po chybě se stahování samo neopakuje a po odmítnutí nebo výpadku archivu drží běh frontu
+# 30 minut.
 name: Čtení knihy – příprava
+run-name: "Příprava #${{ github.event.issue.number || inputs.issue }}: ${{ github.event.label.name || 'ručně' }}"
 on:
   issues:
     types: [labeled]
@@ -55,7 +61,14 @@ jobs:
           KDO: ${{ github.event.sender.login || github.actor }}
         run: |
           . tools/cteni_gh.sh
-          if ! cteni_spravce_nebo_bot "$KDO"; then
+          # štítek jedné žádosti umí přijít dvakrát; pracuje jen starší z obou běhů
+          if [ "$GITHUB_EVENT_NAME" = issues ]; then
+            starsi=$(gh api "repos/$REPO/actions/workflows/cteni-priprava.yml/runs?per_page=100" --jq \
+              "[.workflow_runs[] | select(.display_title == \"Příprava #$ISSUE: připravit\" and .status != \"completed\" and .id < $GITHUB_RUN_ID)] | length")
+            if [ "$starsi" != 0 ]; then echo "na tuto žádost už běží starší běh"; exit 0; fi
+          fi
+          # navazující běh spouští workflow samo, tokenem tohoto repozitáře
+          if [ "$GITHUB_EVENT_NAME $KDO" != "workflow_dispatch $BOT_JMENO" ] && ! cteni_spravce_nebo_bot "$KDO"; then
             echo "štítek připravit dal uživatel bez práva zápisu, nic se nedělá"
             cteni_bez_stitku připravit
             exit 1
@@ -69,13 +82,20 @@ jobs:
 
   stazeni:
     needs: over
+    if: needs.over.outputs.kniha != ''
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 355
     concurrency:
       group: cteni-archiv-${{ needs.over.outputs.archiv }}
       cancel-in-progress: false
+      queue: max
     outputs:
+      hotovo: ${{ steps.drive.outputs.hotovo || steps.stazeni.outputs.hotovo }}
+      pokracovat: ${{ steps.stazeni.outputs.pokracovat }}
       duvod: ${{ steps.stazeni.outputs.duvod }}
+      snimku: ${{ steps.stazeni.outputs.snimku }}
+      celkem: ${{ steps.stazeni.outputs.celkem }}
+      ulozeno: ${{ steps.ulozeni.outcome == 'success' }}
       run: ${{ steps.drive.outputs.run || github.run_id }}
     env:
       KNIHA: ${{ needs.over.outputs.kniha }}
@@ -88,45 +108,105 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pyyaml pillow
-      - name: Opakovaná příprava bez nového stahování
+      - name: Skeny z dřívějších běhů
         id: drive
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          # skeny z běhu přípravy této knihy v posledních 3 dnech (artefakt skeny-<issue>)
-          run=$(gh api "repos/$REPO/actions/artifacts?name=skeny-$ISSUE" --jq \
-            '[.artifacts[] | select(.expired | not)] | sort_by(.created_at) | last | .workflow_run.id // empty')
+          # celé skeny (artefakt skeny-<issue>) se nestahují znovu, na rozdělané (skeny-cast-<issue>) se naváže
+          posledni() {
+            gh api "repos/$REPO/actions/artifacts?name=$1" --jq \
+              '[.artifacts[] | select(.expired | not)] | sort_by(.created_at) | last | .workflow_run.id // empty'
+          }
+          run=$(posledni "skeny-$ISSUE")
           if [ -n "$run" ] && gh run download "$run" --repo "$REPO" -n "skeny-$ISSUE" -D "$RUNNER_TEMP/skeny"; then
             echo "skeny z běhu $run"
-            echo "run=$run" >> "$GITHUB_OUTPUT"
+            printf 'run=%s\nhotovo=1\n' "$run" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          run=$(posledni "skeny-cast-$ISSUE")
+          if [ -n "$run" ]; then
+            gh run download "$run" --repo "$REPO" -n "skeny-cast-$ISSUE" -D "$RUNNER_TEMP/skeny"
+            echo "rozdělané skeny z běhu $run"
           fi
       - name: Stažení skenů (tools/scan/slusne.py)
         id: stazeni
-        if: steps.drive.outputs.run == ''
+        if: steps.drive.outputs.hotovo != '1'
         run: |
+          mkdir -p "$RUNNER_TEMP/skeny"
+          pocet() { find "$RUNNER_TEMP/skeny" -name '*.jpg' | wc -l; }
+          pred=$(pocet)
           set +e
-          python tools/ocr/stahni.py "$KNIHA" "$RUNNER_TEMP/skeny" 2>&1 | tee "$RUNNER_TEMP/stazeni.log"
+          PYTHONUNBUFFERED=1 timeout 300m python tools/ocr/stahni.py "$KNIHA" "$RUNNER_TEMP/skeny" 2>&1 \
+            | tee "$RUNNER_TEMP/stazeni.log"
           kod=${PIPESTATUS[0]}
           set -e
-          if [ "$kod" != 0 ]; then
-            if grep -qE "HTTP Error (403|429|503)|Zablokovano|zablokován|odstaven" "$RUNNER_TEMP/stazeni.log"; then
-              echo "duvod=odmitnuto" >> "$GITHUB_OUTPUT"
-            else
-              echo "duvod=chyba" >> "$GITHUB_OUTPUT"
-            fi
-            exit 1
+          po=$(pocet)
+          echo "snimku=$po" >> "$GITHUB_OUTPUT"
+          echo "celkem=$(sed -n 's/^snímků v knize: \([0-9]*\)$/\1/p' "$RUNNER_TEMP/stazeni.log" | tail -n 1)" \
+            >> "$GITHUB_OUTPUT"
+          ma() { grep -qE "$1" "$RUNNER_TEMP/stazeni.log"; }
+          if [ "$kod" = 0 ]; then
+            python -I tools/cteni_issue.py over-skeny "$RUNNER_TEMP/skeny"
+            echo "hotovo=1" >> "$GITHUB_OUTPUT"
+            exit 0
           fi
-          python -I tools/cteni_issue.py over-skeny "$RUNNER_TEMP/skeny"
-      - uses: actions/upload-artifact@v4
-        if: steps.drive.outputs.run == ''
+          if [ "$kod" = 124 ]; then
+            echo "časový limit běhu: přibylo $((po - pred)) snímků, celkem staženo $po"
+            if [ $((po - pred)) -ge 100 ]; then
+              echo "pokracovat=1" >> "$GITHUB_OUTPUT"
+              if [ "$pred" = 0 ]; then echo "prvni=1" >> "$GITHUB_OUTPUT"; fi
+              exit 0
+            fi
+            duvod=pomaly
+          elif ma "\(HTTP nedostupný\)"; then duvod=vypadek  # slusne.py odstavil server po selhaných spojeních
+          elif ma "HTTP Error (403|429|503)|Zablokovano|zablokován|odstaven"; then duvod=odmitnuto
+          elif ma "not an image, not saved|UnidentifiedImageError|BadZipFile|RangeProtocolError"; then duvod=stranka
+          elif ma "nepodařilo se stáhnout bytes|URLError|TimeoutError|timed out|Connection|RemoteDisconnected"; then
+            duvod=vypadek
+          else duvod=chyba
+          fi
+          echo "duvod=$duvod" >> "$GITHUB_OUTPUT"
+          exit 1
+      - name: Uložení skenů (i rozdělaných)
+        id: ulozeni
+        # always(): stažené se neztratí ani po chybě nebo zrušení běhu
+        if: always() && steps.stazeni.outcome != 'skipped'
+        uses: actions/upload-artifact@v4
         with:
-          name: skeny-${{ env.ISSUE }}
+          name: ${{ steps.stazeni.outputs.hotovo == '1' && 'skeny' || 'skeny-cast' }}-${{ env.ISSUE }}
           path: ${{ runner.temp }}/skeny
           retention-days: 3
           compression-level: 0
+          if-no-files-found: ignore
+          overwrite: true
+      - name: Pauza vůči archivu
+        # další kniha z fronty téhož archivu běží na jiném stroji, kde slusne.py o odmítnutí neví
+        if: always() && (steps.stazeni.outputs.duvod == 'odmitnuto' || steps.stazeni.outputs.duvod == 'vypadek')
+        run: sleep 30m
+      - name: Navázání dalším během
+        if: steps.stazeni.outputs.pokracovat == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SNIMKU: ${{ steps.stazeni.outputs.snimku }}
+          CELKEM: ${{ steps.stazeni.outputs.celkem }}
+          PRVNI: ${{ steps.stazeni.outputs.prvni }}
+        run: |
+          . tools/cteni_gh.sh
+          if [ "$(gh api "repos/$REPO/issues/$ISSUE" --jq .state)" != open ]; then
+            echo "issue je zavřené, nepokračuje se"
+            exit 0
+          fi
+          gh workflow run cteni-priprava.yml --repo "$REPO" --ref main -f issue="$ISSUE"
+          if [ "$PRVNI" = 1 ]; then
+            printf 'Kniha je velká, do jednoho běhu se stahování nevešlo: staženo %s snímků%s. Pokračuje samo dalšími běhy, nic není potřeba dělat; až budou podklady hotové, napíšu sem.\n' \
+              "$SNIMKU" "${CELKEM:+ z $CELKEM}" > "$TMP/zprava.md"
+            cteni_komentuj "$TMP/zprava.md"
+          fi
 
   priprav:
     needs: [over, stazeni]
+    if: needs.stazeni.outputs.hotovo == '1'
     runs-on: ubuntu-latest
     timeout-minutes: 350
     concurrency:
@@ -207,7 +287,9 @@ jobs:
 
   chyba:
     needs: [over, stazeni, priprav]
-    if: always() && needs.over.result == 'success' && needs.priprav.result != 'success'
+    if: >-
+      always() && needs.over.result == 'success' && needs.over.outputs.kniha != '' && needs.priprav.result != 'success' &&
+      !(needs.stazeni.result == 'success' && needs.stazeni.outputs.pokracovat == '1')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -219,15 +301,31 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           STAZENI: ${{ needs.stazeni.result }}
           DUVOD: ${{ needs.stazeni.outputs.duvod }}
+          SNIMKU: ${{ needs.stazeni.outputs.snimku }}
+          CELKEM: ${{ needs.stazeni.outputs.celkem }}
+          ULOZENO: ${{ needs.stazeni.outputs.ulozeno }}
           ODKAZ: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           . tools/cteni_gh.sh
-          if [ "$STAZENI" != success ] && [ "$DUVOD" = odmitnuto ]; then
-            zprava="Archiv stahování odmítl nebo nestíhá (HTTP 403, 429 nebo 503). Stahování skončilo a znovu se nezkouší; archiv necháme být. Správce může štítek \`připravit\` dát znovu za několik hodin."
-          elif [ "$STAZENI" != success ]; then
-            zprava="Skeny se nepodařilo stáhnout (archiv místo snímků vrátil stránku, nebo jiná chyba). Ověření robotů (CAPTCHA) workflow neřeší; takovou knihu připravte na svém počítači podle cesty 2."
+          stazeno="${SNIMKU:-0}${CELKEM:+ z $CELKEM}"
+          if [ "$STAZENI" = success ]; then
+            zprava="Skeny jsou stažené, ale příprava podkladů nedoběhla (chyba, nebo limit 6 h na běh u velké knihy). Skeny zůstávají 3 dny uložené, nový štítek \`připravit\` je znovu nestahuje."
+          elif [ "$STAZENI" = cancelled ]; then
+            zprava="Běh přípravy byl zrušen dřív, než se kniha stáhla; archiv stahování neodmítl. Správce může štítek \`připravit\` dát znovu."
           else
-            zprava="Příprava knihy nedoběhla (chyba, nebo limit 6 h na běh u velké knihy). Skeny zůstávají 3 dny v artefaktu běhu, nový štítek \`připravit\` je znovu nestahuje."
+            case "$DUVOD" in
+              odmitnuto) zprava="Archiv stahování odmítl (HTTP 403, 429 nebo 503). Stahování skončilo a znovu se nezkouší; archiv necháme být. Správce může štítek \`připravit\` dát znovu za několik hodin." ;;
+              pomaly) zprava="Archiv teď posílá snímky velmi pomalu, celá kniha by se stahovala příliš dlouho, a tak se stahování zastavilo. Archiv ho neodmítl. Správce může štítek \`připravit\` dát znovu jiný den." ;;
+              vypadek) zprava="Archiv neodpovídal nebo spojení s ním vypadlo. Stahování skončilo; správce může štítek \`připravit\` dát znovu za několik hodin." ;;
+              stranka) zprava="Archiv místo snímku poslal něco jiného než obrázek (ověření robotů, nebo poškozený snímek). Ověření robotů (CAPTCHA) workflow neřeší; takovou knihu připravte na svém počítači podle cesty 2." ;;
+              malo) zprava="Kniha má stažených méně než 10 snímků, z toho se podklady nepřipraví." ;;
+              *) zprava="Stahování skončilo chybou, která není na straně čtenáře; podrobnosti jsou v běhu." ;;
+            esac
+            if [ "${SNIMKU:-0}" -gt 0 ] && [ "$ULOZENO" = true ]; then
+              zprava="$zprava
+
+          Stažené snímky ($stazeno) zůstávají 3 dny uložené a nový běh na ně naváže."
+            fi
           fi
           printf '%s\n\nPodrobnosti: [běh](%s).\n' "$zprava" "$ODKAZ" > "$TMP/chyba.md"
           cteni_komentuj "$TMP/chyba.md"

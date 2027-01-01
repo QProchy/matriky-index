@@ -68,6 +68,8 @@ if archiv == "portafontium":
     snimky_tsv = INDEX / "knihy" / a.kniha / "snimky.tsv"
     nejvic = sum(1 for _ in open(snimky_tsv, encoding="utf-8")) - 1 if snimky_tsv.exists() else 9999
     cisla = rozsah(a.snimky, nejvic)
+    if snimky_tsv.exists():
+        print(f"snímků v knize: {nejvic}", flush=True)
     useky, i = [], 0
     while i < len(cisla):
         j = i
@@ -119,6 +121,7 @@ if archiv == "vca":
     zurl = f"https://storage.vychodoceskearchivy.cz/matriky/{kod[0]}/CZ_215000010_00190_{kod}_sign-{sign}.zip"
     z = ZipKnihy(zurl)
     jmena = sorted(z.namelist())
+    print(f"snímků v knize: {len(jmena)}", flush=True)
     for k in rozsah(a.snimky, len(jmena)):
         p = out / f"{k:04d}.jpg"
         if p.exists():
@@ -126,7 +129,10 @@ if archiv == "vca":
         im = Image.open(io.BytesIO(z.read(jmena[k - 1]))).convert("L")
         if im.width > a.sirka:
             im = im.resize((a.sirka, round(im.height * a.sirka / im.width)), Image.LANCZOS)
-        im.save(p, "JPEG", quality=85)
+        # přerušené stahování nesmí nechat useknutý soubor, který by další běh považoval za hotový
+        cast = p.with_suffix(".part")
+        im.save(cast, "JPEG", quality=85)
+        cast.replace(p)
         print(p.name, flush=True)
     sys.exit(0)
 

@@ -54,8 +54,10 @@ def one(k):
         # for a damaged .jp2 the image server sends an error text with status 200
         if not data.startswith(JPEG):
             return f"{k}{suf}", " ".join(data[:200].decode("utf-8", "replace").split())
-        with open(p, "wb") as f:
+        # an interrupted run must not leave a truncated file that the next one takes as saved
+        with open(p + ".part", "wb") as f:
             f.write(data)
+        os.replace(p + ".part", p)
     return f"{k}{suf}", None
 
 
