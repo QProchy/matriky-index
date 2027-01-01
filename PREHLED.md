@@ -4,7 +4,7 @@ Stav k 1. 1. 2027 (generuje `python tools/prehled.py`).
 
 - **6639 knih** (matrika 6399, sčítání lidu 116, pozemková kniha 57, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
 - **40 146 stran** převedených strojově (PERO OCR), **7 699 259 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **503 244 zápisů přečtených očima**: narození 207068, sňatky 77521, úmrtí 163587, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47233
+- **504 191 zápisů přečtených očima**: narození 207068, sňatky 77521, úmrtí 164534, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47233
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -98,7 +98,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Chválenice 03](https://www.portafontium.eu/register/soap-pn/chvalenice-03) | matrika | 1717–1797 |  |  | 404 (O 404) |
 | [Chválenice 04, Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/chvalenice-04) | matrika | 1717–1740 |  |  | 1209 (Z 1209) |
 | [Chválenice 06, Matrika oddaných](https://www.portafontium.eu/register/soap-pn/chvalenice-06) | matrika |  |  |  | 1 (O 1) |
-| [Chválenice 07, Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/chvalenice-07) | matrika |  |  |  | 4 (Z 4) |
+| [Chválenice 07, Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/chvalenice-07) | matrika | 1740–1766 a dál |  |  | 951 (Z 951) |
 | [Chválenice 09, Matrika narozených](https://www.portafontium.eu/register/soap-pn/chvalenice-09) | matrika |  |  |  | 1 (N 1) |
 | [Chválenice 13, Matrika narozených](https://www.portafontium.eu/register/soap-pn/chvalenice-13) | matrika |  |  |  | 3 (N 3) |
 | [Čížkov 01](https://www.portafontium.eu/register/soap-pn/cizkov-01) | matrika | 1701–1720 | 61 | 4999 |  |
