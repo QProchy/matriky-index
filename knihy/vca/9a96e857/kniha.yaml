@@ -1,0 +1,12 @@
+archiv: "vca"
+kniha: "9a96e857"
+nazev: "Sbírka matrik Východočeského kraje, sign.: 4414, 1851-1888"
+farnost: "Svinčany"
+roky: "1851–1888"
+url: "https://aron.vychodoceskearchivy.cz/apu/9a96e857-e0bb-4cb6-9e50-ea08294de1d7"
+snimku: 72
+obsah: "snímek = číslo snímku na portálu; Z Svinčany 3–38 a 66–71, Horní Raškovice 38–54 a 56, Dolní Raškovice 56–66; strany 106–109 chybějí"
+precteno_cele:
+  - snimky: "3R, 4–54, 56–70, 71L"
+    typ: Z
+    cetl: chalda + claude-opus-5-6/medium 2027-01-01
