@@ -1,0 +1,19 @@
+archiv: "vca"
+kniha: "ddbe7915"
+nazev: "Sbírka matrik Východočeského kraje, sign.: 1854, 1784-1795"
+farnost: "Svinčany"
+roky: "1784–1795"
+url: "https://aron.vychodoceskearchivy.cz/apu/ddbe7915-51dc-4cad-8b4f-3db4b3fd486a"
+snimku: 40
+obsah: "snímek = číslo snímku na portálu; Z celé farnosti 4–6, dále jen Stojice: N 7–26, Z 27–33, O 34–39"
+poznamka: "přečtené všechny zápisy knihy; dvě úmrtí jsou omylem zapsaná mezi křty (sn. 23) a mezi svatbami (sn. 36)"
+precteno_cele:
+  - snimky: "7L, 8L, 9L, 10L, 11L, 12L, 13L, 14L, 15L, 16L, 17L, 18L, 19L, 20L, 21L, 22L, 23L, 24L, 25L, 26L"
+    typ: N
+    cetl: chalda, claude-opus-5-6/medium 2027-01-01
+  - snimky: "34L, 35L, 36L, 37L, 38L, 39L"
+    typ: O
+    cetl: chalda, claude-opus-5-6/medium 2027-01-01
+  - snimky: "4R, 5–6, 23L, 27–32, 33L, 36L"
+    typ: Z
+    cetl: chalda, claude-opus-5-6/medium 2027-01-01
