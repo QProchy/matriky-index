@@ -2,9 +2,9 @@
 
 Stav k 1. 1. 2027 (generuje `python tools/prehled.py`).
 
-- **6809 knih** (matrika 6564, sčítání lidu 116, pozemková kniha 62, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
+- **6810 knih** (matrika 6565, sčítání lidu 116, pozemková kniha 62, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
 - **40 146 stran** převedených strojově (PERO OCR), **7 699 259 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **510 096 zápisů přečtených očima**: narození 208785, sňatky 78485, úmrtí 167455, převody gruntů 1821, soupisy 6096, katastrální mapy 42, jiné 47412
+- **510 106 zápisů přečtených očima**: narození 208785, sňatky 78495, úmrtí 167455, převody gruntů 1821, soupisy 6096, katastrální mapy 42, jiné 47412
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -5954,7 +5954,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Josefský katastr 1787–1789, Babolky (obec Chlum, panství Letovice, Jihlavský kraj) – DGS 105918481, 121 snímků](https://www.familysearch.org/search/film/105918481) | pozemková kniha | 1787–1789 |  |  | 1 (K 1) |
 | [Babolky, stabilní katastr 1826 (D10, B00036) – protokoly parcel, DGS 106430968, 51 snímků](https://www.familysearch.org/search/film/106430968) | pozemková kniha | 1826 |  |  | 1 (K 1) |
 
-## Zemský archiv v Opavě (834)
+## Zemský archiv v Opavě (835)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
 |---|---|---|--:|--:|---|
@@ -6308,6 +6308,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Z Návsí evang. 1867–1903, sign. ET IV 12](https://digi.archives.cz/da/permalink/be8afeb4-f13c-102f-8255-0050568c0263) | matrika | 1867–1903 |  |  | 9 (Z 9) |
 | [N evang. fara Orlová 1862–1874 (Bohumín, Darkov, Dětmarovice, … Lazy, Orlová, Poruba …), sign. ET V 1](https://digi.archives.cz/da/permalink/be8affae-f13c-102f-8255-0050568c0263) | matrika | 1862–1874 |  |  | 1 (N 1) |
 | [O evang. fara Orlová 1862–1876 (Bohumín, … Lazy, Orlová …), sign. ET V 3](https://digi.archives.cz/da/permalink/be8b00f8-f13c-102f-8255-0050568c0263) | matrika | 1862–1876 |  |  | 1 (O 1) |
+| [O, I-O Klimkovice 1880–1921, inv. č. 8511, sign. Bi VI 34](https://digi.archives.cz/da/permalink?xid=be8e8052-f13c-102f-8255-0050568c0263) | matrika | 1880–1921 |  |  | 10 (O 10) |
 | [Z Klimkovice (úmrtí kolem 1887–1889), sign. Bi VI 35](https://digi.archives.cz/da/permalink?xid=be8e80ca-f13c-102f-8255-0050568c0263) | matrika |  |  |  | 3 (Z 3) |
 | [Z Horní Václavov, Karlova Studánka, Malá Morávka 1856–1911, sign. Br VII 15, inv. č. 8573](https://digi.archives.cz/da/permalink/be8e9d8a-f13c-102f-8255-0050568c0263) | matrika | 1856–1911 |  |  | 1 (Z 1) |
 | [O, I-O Březová, Gručovice, Jančí, Jelenice, Leskovec, Lesní Albrechtice 1885–1924, inv. č. 8590, sign. Hr II 18](https://digi.archives.cz/da/permalink/be8ea550-f13c-102f-8255-0050568c0263) | matrika | 1885–1924 |  |  | 2 (O 2) |
