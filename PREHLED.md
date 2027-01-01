@@ -4,7 +4,7 @@ Stav k 1. 1. 2027 (generuje `python tools/prehled.py`).
 
 - **6790 knih** (matrika 6550, sčítání lidu 116, pozemková kniha 57, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
 - **40 146 stran** převedených strojově (PERO OCR), **7 699 259 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **504 896 zápisů přečtených očima**: narození 207447, sňatky 77751, úmrtí 164630, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47233
+- **504 963 zápisů přečtených očima**: narození 207514, sňatky 77751, úmrtí 164630, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47233
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -6039,7 +6039,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Poruba, Svinov, Vřesina](https://digi.archives.cz/da/permalink?xid=be83d0d0-f13c-102f-8255-0050568c0263) | matrika |  |  |  | 1 (Z 1) |
 | [Vřesina](https://digi.archives.cz/da/permalink?xid=be83d396-f13c-102f-8255-0050568c0263) | matrika |  |  |  | 1 (N 1) |
 | [Vřesina](https://digi.archives.cz/da/permalink?xid=be83d418-f13c-102f-8255-0050568c0263) | matrika |  |  |  | 4 (Z 4) |
-| [N, Z, O fary Slatina 1707–1779, sign. Bi XIII 3](https://digi.archives.cz/da/permalink/be83da26-f13c-102f-8255-0050568c0263) | matrika | 1707–1779 |  |  | 31 (N 30 O 1) |
+| [N, Z, O fary Slatina 1707–1779, sign. Bi XIII 3](https://digi.archives.cz/da/permalink/be83da26-f13c-102f-8255-0050568c0263) | matrika | 1707–1779 |  |  | 98 (N 97 O 1) |
 | [N, Z, O fary Slatina 1779–1784, sign. Bi XIII 4](https://digi.archives.cz/da/permalink/be83dab2-f13c-102f-8255-0050568c0263) | matrika | 1779–1784 |  |  | 3 (N 1 O 2) |
 | [N fary Slatina (Bravinné, Karlovice, Nový Svět, Ohrada, Slatina, Tísek, Výškovice) 1784–1826, sign. Bi XIII 5](https://digi.archives.cz/da/permalink/be83db3e-f13c-102f-8255-0050568c0263) | matrika | 1784–1826 |  |  | 6 (N 6) |
 | [N Bravinné, Karlovice, Nový Svět, Ohrada, Slatina, Tísek, Výškovice (fara Slatina u Bílovce) 1827–1847, sign. Bi XIII 6](https://digi.archives.cz/da/permalink/be83dbc0-f13c-102f-8255-0050568c0263) | matrika | 1827–1847 |  |  | 1 (N 1) |
