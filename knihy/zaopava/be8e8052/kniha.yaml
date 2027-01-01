@@ -1,0 +1,16 @@
+archiv: "zaopava"
+kniha: "be8e8052"
+nazev: "O, I-O Klimkovice 1880–1921, inv. č. 8511, sign. Bi VI 34"
+signatura: "Bi VI 34"
+druh: "matrika"
+farnost: "Klimkovice"
+roky: "1880–1921"
+url: "https://digi.archives.cz/da/permalink?xid=be8e8052-f13c-102f-8255-0050568c0263"
+snimku: 215
+obsah: "O 1–192 (sňatky 1880–1921), závěrečné potvrzení 193, rejstřík 194–214, vložený křestní list 215; snímek = pořadové číslo skenu v prohlížeči ZA Opava, shoduje se s číslem strany"
+pismo: "čeština, místy němčina, latinka, tištěná tabulka"
+precteno_cele:
+  - snimky: "1–5"
+    typ: O
+    cetl: PecaKL + claude-opus-5-6/medium 2027-01-01
+    poznamka: počty sňatků souhlasí s průběžnými součty v knize, jména ženichů porovnána s rejstříkem na konci knihy
