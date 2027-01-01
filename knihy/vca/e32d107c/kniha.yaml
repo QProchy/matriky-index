@@ -1,0 +1,12 @@
+archiv: "vca"
+kniha: "e32d107c"
+nazev: "Sbírka matrik Východočeského kraje, sign.: 4416, 1851-1900"
+farnost: "Svinčany"
+roky: "1851–1900"
+url: "https://aron.vychodoceskearchivy.cz/apu/e32d107c-af20-4ab8-aa3c-acf24864742b"
+snimku: 95
+obsah: "snímek = číslo snímku na portálu; Z Veselí 3–37, Chrtníky 38–64, Jedousov 68–94 (1851–7/1894) a 65–67 (10/1894–1900); 38L je prázdná"
+precteno_cele:
+  - snimky: "3R, 4–37, 38R, 39–67, 68R, 69–93, 94L"
+    typ: Z
+    cetl: chalda + claude-opus-5-6/medium 2027-01-01
