@@ -2,13 +2,13 @@
 
 Stav k 1. 1. 2027 (generuje `python tools/prehled.py`).
 
-- **6622 knih** (matrika 6382, sčítání lidu 116, pozemková kniha 57, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
+- **6623 knih** (matrika 6383, sčítání lidu 116, pozemková kniha 57, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
 - **40 146 stran** převedených strojově (PERO OCR), **7 699 259 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **500 503 zápisů přečtených očima**: narození 206680, sňatky 77124, úmrtí 161634, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47230
+- **501 714 zápisů přečtených očima**: narození 206682, sňatky 77124, úmrtí 162843, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47230
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
-## SOA Plzeň – Porta fontium (826)
+## SOA Plzeň – Porta fontium (827)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
 |---|---|---|--:|--:|---|
@@ -94,8 +94,9 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Chříč 26 – O 1861–1949 (Chříč a farní obvod)](https://www.portafontium.eu/register/soap-pn/chric-26) | matrika | 1861–1949 |  |  | 1 (O 1) |
 | [Chudenice 01 – N 1670–1789 (římskokatolická fara Chudenice)](https://www.portafontium.eu/register/soap-pn/chudenice-01) | matrika | 1670–1789 |  |  | 9 (N 9) |
 | [Chudenice 02 – O 1670–1798 (římskokatolická fara Chudenice)](https://www.portafontium.eu/register/soap-pn/chudenice-02) | matrika | 1670–1798 |  |  | 1 (O 1) |
-| [Chválenice 01, Matrika narozených](https://www.portafontium.eu/register/soap-pn/chvalenice-01) | matrika | 1717–1745 |  |  | 1242 (N 1242) |
+| [Chválenice 01, Matrika narozených](https://www.portafontium.eu/register/soap-pn/chvalenice-01) | matrika | 1717–1745 |  |  | 1244 (N 1244) |
 | [Chválenice 03](https://www.portafontium.eu/register/soap-pn/chvalenice-03) | matrika | 1717–1797 |  |  | 114 (O 114) |
+| [Chválenice 04, Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/chvalenice-04) | matrika | 1717–1740 |  |  | 1209 (Z 1209) |
 | [Chválenice 06, Matrika oddaných](https://www.portafontium.eu/register/soap-pn/chvalenice-06) | matrika |  |  |  | 1 (O 1) |
 | [Chválenice 07, Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/chvalenice-07) | matrika |  |  |  | 4 (Z 4) |
 | [Chválenice 09, Matrika narozených](https://www.portafontium.eu/register/soap-pn/chvalenice-09) | matrika |  |  |  | 1 (N 1) |
@@ -6655,6 +6656,15 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 |---|---|---|--:|--:|---|
 | [Židovský hřbitov Batelov – fotodokumentace náhrobků „Batelov Steinová 2012“ (Židovská obec Brno)](https://cemeteries.zob.cz/batelov) | náhrobky | 1748?–1935 |  |  | 442 (Z 442) |
 
+## matricula (4)
+
+| kniha | druh | roky | OCR stran | OCR řádků | očima |
+|---|---|---|--:|--:|---|
+| [Wien 14, Penzing, Taufbuch 01-50 (1911) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-50/) | matrika | 1911 |  |  | 1 (N 1) |
+| [Wien 14, Penzing, Taufbuch 01-52 (1913) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-52/) | matrika | 1913 |  |  | 1 (N 1) |
+| [Wien 14, Penzing, Taufbuch 01-55 (1917) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-55/) | matrika | 1917 |  |  | 1 (N 1) |
+| [Wien 5, St. Florian (Matzleinsdorf), Trauungsbuch 02-42 (1909) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/05-st-florian-matzleinsdorf/02-42/) | matrika | 1909 |  |  | 1 (O 1) |
+
 ## soalitomerice (41)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
@@ -6700,12 +6710,3 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Z 1795–1837, evangelický reformovaný (h. v.) farní sbor Krabčice, Sbírka matrik Severočeského kraje, sign. N39/14](https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:18223211:1295e72213a:-7f10) | matrika | 1795–1837 |  |  | 3 (Z 3) |
 | [O 1785–1837, evangelický reformovaný (h. v.) farní sbor Krabčice, Sbírka matrik Severočeského kraje, sign. N39/9](https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:18223211:1295e72213a:-7f1b) | matrika | 1785–1837 |  |  | 3 (O 3) |
 | [N 1795–1815, evangelický reformovaný (h. v.) farní sbor Krabčice, Sbírka matrik Severočeského kraje, sign. N39/2](https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:18223211:1295e72213a:-7f22) | matrika | 1795–1815 |  |  | 1 (N 1) |
-
-## matricula (4)
-
-| kniha | druh | roky | OCR stran | OCR řádků | očima |
-|---|---|---|--:|--:|---|
-| [Wien 14, Penzing, Taufbuch 01-50 (1911) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-50/) | matrika | 1911 |  |  | 1 (N 1) |
-| [Wien 14, Penzing, Taufbuch 01-52 (1913) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-52/) | matrika | 1913 |  |  | 1 (N 1) |
-| [Wien 14, Penzing, Taufbuch 01-55 (1917) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-55/) | matrika | 1917 |  |  | 1 (N 1) |
-| [Wien 5, St. Florian (Matzleinsdorf), Trauungsbuch 02-42 (1909) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/05-st-florian-matzleinsdorf/02-42/) | matrika | 1909 |  |  | 1 (O 1) |
