@@ -4,7 +4,7 @@ Stav k 1. 1. 2027 (generuje `python tools/prehled.py`).
 
 - **6790 knih** (matrika 6550, sčítání lidu 116, pozemková kniha 57, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
 - **40 146 stran** převedených strojově (PERO OCR), **7 699 259 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **505 012 zápisů přečtených očima**: narození 207514, sňatky 77763, úmrtí 164667, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47233
+- **505 322 zápisů přečtených očima**: narození 207823, sňatky 77763, úmrtí 164667, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47234
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -523,7 +523,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Plánice 01](https://www.portafontium.eu/register/soap-pn/planice-01) | matrika | 1630–1645 |  |  | 218 (N 218) |
 | [Plánice 02](https://www.portafontium.eu/register/soap-pn/planice-02) | matrika | 1681–1690 | 97 | 5132 | 164 (N 33 O 114 Z 17) |
 | [Plánice 03](https://www.portafontium.eu/register/soap-pn/planice-03) | matrika | 1690–1704 | 31 | 1681 | 202 (J 10 N 3 O 189) |
-| [Plánice 04](https://www.portafontium.eu/register/soap-pn/planice-04) | matrika | 1705–1720 | 59 | 3606 | 406 (J 1 N 141 O 264) |
+| [Plánice 04](https://www.portafontium.eu/register/soap-pn/planice-04) | matrika | 1705–1720 | 59 | 3606 | 716 (J 2 N 450 O 264) |
 | [Plánice 05](https://www.portafontium.eu/register/soap-pn/planice-05) | matrika | 1720–1770 | 323 | 41930 | 702 (N 6 O 696) |
 | [Plzeň 003, Matrika narozených](https://www.portafontium.eu/register/soap-pn/plzen-003) | matrika |  |  |  | 1 (N 1) |
 | [Plzeň 011, Matrika narozených Index narozených](https://www.portafontium.eu/register/soap-pn/plzen-011) | matrika |  |  |  | 1 (N 1) |
