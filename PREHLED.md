@@ -2,9 +2,9 @@
 
 Stav k 1. 1. 2027 (generuje `python tools/prehled.py`).
 
-- **6639 knih** (matrika 6399, sčítání lidu 116, pozemková kniha 57, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
+- **6642 knih** (matrika 6402, sčítání lidu 116, pozemková kniha 57, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
 - **40 146 stran** převedených strojově (PERO OCR), **7 699 259 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **504 191 zápisů přečtených očima**: narození 207068, sňatky 77521, úmrtí 164534, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47233
+- **504 202 zápisů přečtených očima**: narození 207073, sňatky 77523, úmrtí 164538, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47233
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -5787,7 +5787,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Josefský katastr 1787–1789, Babolky (obec Chlum, panství Letovice, Jihlavský kraj) – DGS 105918481, 121 snímků](https://www.familysearch.org/search/film/105918481) | pozemková kniha | 1787–1789 |  |  | 1 (K 1) |
 | [Babolky, stabilní katastr 1826 (D10, B00036) – protokoly parcel, DGS 106430968, 51 snímků](https://www.familysearch.org/search/film/106430968) | pozemková kniha | 1826 |  |  | 1 (K 1) |
 
-## Zemský archiv v Opavě (831)
+## Zemský archiv v Opavě (834)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
 |---|---|---|--:|--:|---|
@@ -6215,6 +6215,9 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [N, Z, O Dolní Moravice, Horní Moravice, Malá Štáhle, Velká Štáhle 1738–1780, ř.-kat. farní úřad Dolní Moravice, sign. R IV 3, inv. č. 7425](https://digi.archives.cz/da/permalink?xid=be941d6e-f13c-102f-8255-0050568c0263) | matrika | 1738–1780 |  |  | 1 (O 1) |
 | [O Prusinky (farnost Pavlovice u Přerova) 1784–1895, sign. Př XI 15, inv. č. 7292](https://digi.archives.cz/da/permalink/be9461e8-f13c-102f-8255-0050568c0263) | matrika |  |  |  | 1 (O 1) |
 | [N Prusinky (farnost Pavlovice u Přerova) 1784–1864, sign. Př XI 14, inv. č. 7291](https://digi.archives.cz/da/permalink/be946256-f13c-102f-8255-0050568c0263) | matrika |  |  |  | 1 (N 1) |
+| [O Čekyně, Čelechovice, Kokory, Lhotka, Luková, Majetín, Nelešovice, Rokytnice, Žeravice 1784–1824, sign. Př VIII 9, inv. č. 7266](https://digi.archives.cz/da/permalink/be94702a-f13c-102f-8255-0050568c0263) | matrika | 1784–1824 |  |  | 1 (O 1) |
+| [N Čekyně, Čelechovice, Kokory, Lhotka, Luková, Majetín, Nelešovice, Rokytnice, Žeravice 1784–1816, sign. Př VIII 4, inv. č. 7261](https://digi.archives.cz/da/permalink/be9472a0-f13c-102f-8255-0050568c0263) | matrika | 1784–1816 |  |  | 1 (N 1) |
+| [N, Z, O Brodek u Přerova, Citov, Čekyně, Čelechovice, Kokory, Lhotka, Luková, Majetín, Nelešovice, Rokytnice, Žeravice 1759–1780, sign. Př VIII 2, inv. č. 7259](https://digi.archives.cz/da/permalink/be9473ae-f13c-102f-8255-0050568c0263) | matrika | 1759–1780 |  |  | 7 (N 3 O 1 Z 3) |
 | [O, I-O Heltínov, Luboměř, Spálov 1845–1890, Tom. IV](https://digi.archives.cz/da/permalink/be949a32-f13c-102f-8255-0050568c0263) | matrika | 1845–1890 |  |  | 4 (O 4) |
 | [O Heltínov, Luboměř, Spálov 1784–1844, fara Spálov, sign. Od XI 9, inv. č. 7182](https://digi.archives.cz/da/permalink?xid=be949b0e-f13c-102f-8255-0050568c0263) | matrika | 1784–1844 |  |  | 2 (O 2) |
 | [N Luboměř 1812–1859, fara Spálov, sign. Od XI 6, inv. č. 7179](https://digi.archives.cz/da/permalink?xid=be949bfe-f13c-102f-8255-0050568c0263) | matrika | 1812–1859 |  |  | 1 (N 1) |
@@ -6223,7 +6226,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [N Heltínov, Luboměř, Spálov 1784–1833, fara Spálov, sign. Od XI 3, inv. č. 7176 (tom. II)](https://digi.archives.cz/da/permalink?xid=be949d70-f13c-102f-8255-0050568c0263) | matrika | 1784–1833 |  |  | 1 (N 1) |
 | [N, Z, O Spálov, Luboměř, Heltínov, Klokočov, Klokočůvek, Barnov 1711–1784, fara Spálov, sign. Od XI 2, inv. č. 7175](https://digi.archives.cz/da/permalink?xid=be949de8-f13c-102f-8255-0050568c0263) | matrika | 1711–1784 |  |  | 1 (N 1) |
 | [O, I-O Potštát (Bodenstadt) 1786–1856, sign. Od VII 12](https://digi.archives.cz/da/permalink/be94aeb4-f13c-102f-8255-0050568c0263) | matrika | 1786–1856 |  |  | 1 (O 1) |
-| [Z Bílá Lhota, Červená Lhota, Doubravice, Hrabí, Moravičany, Obectov, Palonín, Řimice 1678–1771, sign. Mh V 10, inv. č. 7069](https://digi.archives.cz/da/permalink/be94d6a0-f13c-102f-8255-0050568c0263) | matrika | 1678–1771 |  |  | 1 (Z 1) |
+| [Z Bílá Lhota, Červená Lhota, Doubravice, Hrabí, Moravičany, Obectov, Palonín, Řimice 1678–1771, sign. Mh V 10, inv. č. 7069](https://digi.archives.cz/da/permalink/be94d6a0-f13c-102f-8255-0050568c0263) | matrika | 1678–1771 |  |  | 2 (Z 2) |
 | [O, I-O Moravičany, Doubravice, Mitrovice, Nové Mlýny, Palonín 1799–1832, sign. Mh V 9, inv. č. 7068](https://digi.archives.cz/da/permalink?xid=be94d722-f13c-102f-8255-0050568c0263) | matrika | 1799–1832 |  |  | 2 (O 2) |
 | [O Moravičany 1678–1798](https://digi.archives.cz/da/permalink/be94d9ac-f13c-102f-8255-0050568c0263) | matrika | 1678–1798 |  |  | 2 (O 2) |
 | [Z Bouzov 1789–1831](https://digi.archives.cz/da/permalink/be94db78-f13c-102f-8255-0050568c0263) | matrika | 1789–1831 |  |  | 3 (Z 3) |
@@ -6237,7 +6240,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [O Bílá Lhota, Červená Lhota, Hrabí, Měník, Pateřín, Řimice, Trpín 1786–1839](https://digi.archives.cz/da/permalink/be94e37a-f13c-102f-8255-0050568c0263) | matrika | 1786–1839 |  |  | 2 (O 2) |
 | [N, I-N Moravičany, Doubravice, Mitrovice, Nové Mlýny, Palonín, Tkanovice 1799–1843, sign. Mh V 4, inv. č. 7063](https://digi.archives.cz/da/permalink?xid=be94e474-f13c-102f-8255-0050568c0263) | matrika | 1799–1843 |  |  | 1 (N 1) |
 | [N Moravičany 1756–1798](https://digi.archives.cz/da/permalink/be94e4ec-f13c-102f-8255-0050568c0263) | matrika | 1756–1798 |  |  | 3 (N 3) |
-| [N Moravičany 1678–1755](https://digi.archives.cz/da/permalink/be94e5b4-f13c-102f-8255-0050568c0263) | matrika | 1678–1755 |  |  | 8 (N 8) |
+| [N Moravičany 1678–1755](https://digi.archives.cz/da/permalink/be94e5b4-f13c-102f-8255-0050568c0263) | matrika | 1678–1755 |  |  | 9 (N 9) |
 | [Mh IV 1, inv. č. 7050, N 1647–1743, Z 1656–1743, O 1653–1743](https://digi.archives.cz/da/permalink?xid=be94e97e-f13c-102f-8255-0050568c0263) | matrika | 1647–1743 |  |  | 2 (N 2) |
 | [Z Bouzov, Bezděkov, Blažov a další obce fary 1832–1879](https://digi.archives.cz/da/permalink/be94eb22-f13c-102f-8255-0050568c0263) | matrika | 1832–1879 |  |  | 2 (Z 2) |
 | [N Bílá Lhota, Červená Lhota, Hrabí, Měník, Pateřín, Řimice (fara Bílá Lhota) 1863–1891](https://digi.archives.cz/da/permalink/be94eb9a-f13c-102f-8255-0050568c0263) | matrika | 1863–1891 |  |  | 3 (N 3) |
