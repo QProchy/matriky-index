@@ -2,9 +2,9 @@
 
 Stav k 1. 1. 2027 (generuje `python tools/prehled.py`).
 
-- **6620 knih** (matrika 6380, sčítání lidu 116, pozemková kniha 57, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
+- **6621 knih** (matrika 6381, sčítání lidu 116, pozemková kniha 57, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
 - **40 146 stran** převedených strojově (PERO OCR), **7 699 259 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **498 204 zápisů přečtených očima**: narození 206680, sňatky 77124, úmrtí 159335, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47230
+- **499 358 zápisů přečtených očima**: narození 206680, sňatky 77124, úmrtí 160489, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47230
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -839,7 +839,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Žinkovy 12](https://www.portafontium.eu/register/soap-pn/zinkovy-12) | matrika | 1740–1784 |  |  | 9 (J 9) |
 | [Zvíkovec 07, Matrika oddaných Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/zvikovec-07) | matrika | 1687–1765 |  |  | 1 (O 1) |
 
-## SOA Zámrsk – Východočeské archivy (ARON) (1740)
+## SOA Zámrsk – Východočeské archivy (ARON) (1741)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
 |---|---|---|--:|--:|---|
@@ -1798,6 +1798,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sbírka matrik Východočeského kraje, sign.: 85-8 (poř.č. 5850), 1811-1824 – římskokatolická matrika NAROZENÝCH, římskokatolický index NAROZENÝCH, Lázně Bělohrad (do 1.1824), Brtev (do 1823), Černín (do 1823), Dolní Nová Ves (do 1.1824), Horní Nová Ves (do 1.1824), Prostřední Nová Ves (do 1.1824), Lány (do 8.1823), Lukavec u Hořic (do 1.1824), Svatojánský Újezd (do 1.1824),](https://aron.vychodoceskearchivy.cz/apu/8fbdf6f7-be3d-41f5-bd48-c08afaf0e291) | matrika | 1811–1824 |  |  | 1 (N 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 1566 (poř.č. 10602), 6.1818-1850](https://aron.vychodoceskearchivy.cz/apu/8fd52e27-52c6-46d2-80d5-725987e4b8b9) | matrika | 1818–1850 |  |  | 1 (N 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 90-5 (poř.č. 6328), 1784-1809 – římskokatolická matrika ODDANÍ, Lično (10.1784-8.1808), Hoděčín (8.1784-1.1809), Ježkovice (8.1786), Třebešov (10.1784-2.1787), Ostašovice (11.1784-1.1809)](https://aron.vychodoceskearchivy.cz/apu/90137d89-83c1-42d0-9987-00a1a8fcbc1e) | matrika | 1784–1809 |  |  | 6 (J 1 O 5) |
+| [Sbírka matrik Východočeského kraje, sign.: 4415, 1851-1889](https://aron.vychodoceskearchivy.cz/apu/90459550-3443-4ba7-95f5-771943f300a4) | matrika | 1851–1889 |  |  | 1154 (Z 1154) |
 | [Sbírka matrik Východočeského kraje, sign.: 15-15 (poř.č. 914), 1809-1838 – římskokatolická matrika ODDANÝCH, Častolovice (2.1809-1838), Čestice (2.1809-1838), Ledská (1809-1838), Libel (1809-1838), Paseky (1810-1838), Hřibiny (2.1809-1838), Synkov (1809-1837), Olešnice (1810-1838)](https://aron.vychodoceskearchivy.cz/apu/907792ff-87ee-45eb-9bfa-f539e5778d24) | matrika | 1809–1838 |  |  | 13 (O 13) |
 | [Sbírka matrik Východočeského kraje, sign.: 6796 , 1829-1907](https://aron.vychodoceskearchivy.cz/apu/90b96c78-ef1f-437b-9a44-1f5a51b3acb2) | matrika | 1829–1907 |  |  | 3 (Z 3) |
 | [Sbírka matrik Východočeského kraje, sign.: 5659 (poř.č. 8921), 1782-1873 – římskokatolická matrika ODDANÝCH, římskokatolický index ODDANÝCH, farnost Poniklá (Jestřabí v Krkonoších, Nová Ves, Poniklá, Víchovská Lhota) + filiální obvod Křížlice (Křížlice, Roudnice) a Vítkovice (Vítkovice) 1782-2.1784, filiální obvod Křížlice (Křížlice, Roudnice) 6-11.1784, filiální obvod Vítkovice (Vítkovice) 8-11.1784, farnost Poniklá (Jestřabí v Krkonoších, Nová Ves, Poniklá) 5-11.1784, Poniklá (2.1785-5.1873)](https://aron.vychodoceskearchivy.cz/apu/90cd4291-2cab-4361-bd30-f92c32b939af) | matrika | 1782–1873 |  |  | 14 (O 14) |
@@ -6653,6 +6654,15 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 |---|---|---|--:|--:|---|
 | [Židovský hřbitov Batelov – fotodokumentace náhrobků „Batelov Steinová 2012“ (Židovská obec Brno)](https://cemeteries.zob.cz/batelov) | náhrobky | 1748?–1935 |  |  | 442 (Z 442) |
 
+## matricula (4)
+
+| kniha | druh | roky | OCR stran | OCR řádků | očima |
+|---|---|---|--:|--:|---|
+| [Wien 14, Penzing, Taufbuch 01-50 (1911) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-50/) | matrika | 1911 |  |  | 1 (N 1) |
+| [Wien 14, Penzing, Taufbuch 01-52 (1913) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-52/) | matrika | 1913 |  |  | 1 (N 1) |
+| [Wien 14, Penzing, Taufbuch 01-55 (1917) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-55/) | matrika | 1917 |  |  | 1 (N 1) |
+| [Wien 5, St. Florian (Matzleinsdorf), Trauungsbuch 02-42 (1909) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/05-st-florian-matzleinsdorf/02-42/) | matrika | 1909 |  |  | 1 (O 1) |
+
 ## soalitomerice (41)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
@@ -6698,12 +6708,3 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Z 1795–1837, evangelický reformovaný (h. v.) farní sbor Krabčice, Sbírka matrik Severočeského kraje, sign. N39/14](https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:18223211:1295e72213a:-7f10) | matrika | 1795–1837 |  |  | 3 (Z 3) |
 | [O 1785–1837, evangelický reformovaný (h. v.) farní sbor Krabčice, Sbírka matrik Severočeského kraje, sign. N39/9](https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:18223211:1295e72213a:-7f1b) | matrika | 1785–1837 |  |  | 3 (O 3) |
 | [N 1795–1815, evangelický reformovaný (h. v.) farní sbor Krabčice, Sbírka matrik Severočeského kraje, sign. N39/2](https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:18223211:1295e72213a:-7f22) | matrika | 1795–1815 |  |  | 1 (N 1) |
-
-## matricula (4)
-
-| kniha | druh | roky | OCR stran | OCR řádků | očima |
-|---|---|---|--:|--:|---|
-| [Wien 14, Penzing, Taufbuch 01-50 (1911) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-50/) | matrika | 1911 |  |  | 1 (N 1) |
-| [Wien 14, Penzing, Taufbuch 01-52 (1913) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-52/) | matrika | 1913 |  |  | 1 (N 1) |
-| [Wien 14, Penzing, Taufbuch 01-55 (1917) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-55/) | matrika | 1917 |  |  | 1 (N 1) |
-| [Wien 5, St. Florian (Matzleinsdorf), Trauungsbuch 02-42 (1909) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/05-st-florian-matzleinsdorf/02-42/) | matrika | 1909 |  |  | 1 (O 1) |
