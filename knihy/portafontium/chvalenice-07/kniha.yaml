@@ -2,5 +2,14 @@ archiv: "portafontium"
 kniha: "chvalenice-07"
 nazev: "Chválenice 07, Matrika zemřelých"
 url: "https://www.portafontium.eu/register/soap-pn/chvalenice-07"
-obsah: "snímek = číslo snímku na portálu"
-poznamka: "zápisy přečtené při práci na rodokmenu; jen vybrané zápisy, ne celá kniha"
+druh: "matrika"
+farnost: "Chválenice"
+roky: "1740–1766 a dál"
+obsah: "Z (úmrtí) v jedné řadě pro celou farnost, česky; Žákava, Milínov, Nezvěstice, Olešná a Šťáhlavice jsou tu naposledy v dubnu 1755 nebo dřív; snímek = pořadí snímku na portálu; 112 snímků"
+poznamka: "Přečteny snímky 2–63 (V 1740 – VI 1760) po zápisech s doslovným textem. Další snímky nečteny, jen jeden vybraný zápis ze snímku 69. Rok 1741 začíná na 4 R, 1742 na 7 R, 1743 na 10 R, 1744 na 13 L, 1745 na 14 R, 1746 na 16 R, 1747 na 21 L, 1748 na 25 R, 1749 na 27 R, 1750 na 31 L, 1751 na 36 L, 1752 na 40 R, 1753 na 45 R, 1754 na 49 L, 1755 na 53 R, 1756 na 55 L, 1757 na 57 L, 1758 na 58 L, 1759 na 60 L, 1760 na 62 R."
+import:
+  prefix: "chvalenice-07"
+precteno_cele:
+  - snimky: "2R, 3–63"
+    typ: Z
+    cetl: chalda, claude-opus-5-6/medium 2027-01-01
