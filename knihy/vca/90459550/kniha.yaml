@@ -1,0 +1,12 @@
+archiv: "vca"
+kniha: "90459550"
+nazev: "Sbírka matrik Východočeského kraje, sign.: 4415, 1851-1889"
+farnost: "Svinčany"
+roky: "1851–1889"
+url: "https://aron.vychodoceskearchivy.cz/apu/90459550-3443-4ba7-95f5-771943f300a4"
+snimku: 94
+obsah: "snímek = číslo snímku na portálu; Z Stojice 3–40, Svojšice 41–76 a 91–93, Ledec 76–90"
+precteno_cele:
+  - snimky: "3R, 4–40, 41R, 42–89, 90L, 91–92, 93L"
+    typ: Z
+    cetl: claude-opus-5-6/medium 2027-01-01
