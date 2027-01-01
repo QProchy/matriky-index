@@ -1,10 +1,10 @@
 # Přehled indexu
 
-Stav k 31. 12. 2026 (generuje `python tools/prehled.py`).
+Stav k 1. 1. 2027 (generuje `python tools/prehled.py`).
 
-- **6614 knih** (matrika 6374, sčítání lidu 116, pozemková kniha 57, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
+- **6619 knih** (matrika 6379, sčítání lidu 116, pozemková kniha 57, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
 - **40 146 stran** převedených strojově (PERO OCR), **7 699 259 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **497 380 zápisů přečtených očima**: narození 206663, sňatky 77115, úmrtí 158537, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47230
+- **497 414 zápisů přečtených očima**: narození 206680, sňatky 77124, úmrtí 158545, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47230
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -4232,7 +4232,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [DEJ N7 O4 Z3 1800–1840 – fara Dejvice, Lysolaje](https://katalog.ahmp.cz/pragapublica/permalink?xid=FD11D92A50274F529AC18A0202EB7AD4) | matrika | 1800–1840 |  |  | 1 (N 1) |
 | [Praha Holešovice, kostel sv. Antonína, HOL O4, kniha oddaných 1908–1911](https://katalog.ahmp.cz/pragapublica/permalink?xid=FEB65928A8164A179838C257B63211E9) | matrika | 1908–1911 |  |  | 1 (O 1) |
 
-## Moravský zemský archiv – Acta Publica (1181)
+## Moravský zemský archiv – Acta Publica (1184)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
 |---|---|---|--:|--:|---|
@@ -4926,8 +4926,8 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [O fara Želetice 1857–1900, kniha č. 6073](https://www.mza.cz/actapublica/matrika/detail/5424) | matrika | 1857–1900 |  |  | 2 (O 2) |
 | [Z Želetice 1784–1822, kniha č. 6076 (kód B06747; po obcích: Želetice sn. 19–57 + index 58–73, Nenkovice 73–134, Stavěšice 135–187, Strážovice 188–244, Dražůvky 245–273 + index 274–288; Dražůvky 1810–1](https://www.mza.cz/actapublica/matrika/detail/5425) | matrika | 1784–1822 |  |  | 1 (Z 1) |
 | [Matriky, kniha č. 15539 (fara Doubravník), 1785-1857](https://www.mza.cz/actapublica/matrika/detail/5446) | matrika |  |  |  | 1 (O 1) |
-| [N, O, Z Bohuslavice u Konice 1658–1706, kniha 8737](https://www.mza.cz/actapublica/matrika/detail/5477) | matrika | 1658–1706 |  |  | 52 (N 28 O 13 Z 11) |
-| [N, O, Z Bohuslavice u Konice 1707–1745, kniha 8738](https://www.mza.cz/actapublica/matrika/detail/5478) | matrika | 1707–1745 |  |  | 35 (N 17 O 9 Z 9) |
+| [N, O, Z Bohuslavice u Konice 1658–1706, kniha 8737](https://www.mza.cz/actapublica/matrika/detail/5477) | matrika | 1658–1706 |  |  | 53 (N 28 O 13 Z 12) |
+| [N, O, Z Bohuslavice u Konice 1707–1745, kniha 8738](https://www.mza.cz/actapublica/matrika/detail/5478) | matrika | 1707–1745 |  |  | 37 (N 17 O 9 Z 11) |
 | [N, O, Z Bohuslavice u Konice 1746–1803, kniha 8739](https://www.mza.cz/actapublica/matrika/detail/5479) | matrika | 1746–1803 |  |  | 30 (N 5 O 7 Z 18) |
 | [N Bohuslavice u Konice 1786–1812, kniha 8740 (M 861, sv. IV)](https://www.mza.cz/actapublica/matrika/detail/5480) | matrika | 1786–1812 |  |  | 6 (N 6) |
 | [N Bohuslavice u Konice 1811–1828, kniha 8741](https://www.mza.cz/actapublica/matrika/detail/5481) | matrika | 1811–1828 |  |  | 5 (N 5) |
@@ -4967,6 +4967,9 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Horní Bory, kn. 15644, Z 1813–1883 (rejstřík kn. 15648)](https://www.mza.cz/actapublica/matrika/detail/5684) | matrika | 1813–1883 |  |  | 3 (Z 3) |
 | [N Jámy 1784–1821, kniha č. 15653 (Jámy sn. 1–37, Slavkovice sn. 37–69)](https://www.mza.cz/actapublica/matrika/detail/5688) | matrika | 1784–1821 |  |  | 5 (N 5) |
 | [N Jámy 1822–1836, kniha č. 15654 (Slavkovice snímky 24–38)](https://www.mza.cz/actapublica/matrika/detail/5689) | matrika | 1822–1836 |  |  | 3 (N 3) |
+| [N, O, Z Konice 1632–1679, kniha 9065](https://www.mza.cz/actapublica/matrika/detail/5691) | matrika | 1632–1679 |  |  | 7 (N 5 O 2) |
+| [N, O, Z Konice 1656–1663, kniha 9066](https://www.mza.cz/actapublica/matrika/detail/5692) | matrika | 1656–1663 |  |  | 5 (N 3 Z 2) |
+| [N Konice 1680–1750, O, Z 1680–1715, kniha 9068](https://www.mza.cz/actapublica/matrika/detail/5694) | matrika | 1680–1750 |  |  | 1 (Z 1) |
 | [kniha č. 9075, Konice, narození 1834–1846](https://www.mza.cz/actapublica/matrika/detail/5701) | matrika | 1834–1846 |  |  | 1 (N 1) |
 | [N Jámy 1844–1870, kniha č. 15659 (jen obec Slavkovice)](https://www.mza.cz/actapublica/matrika/detail/5716) | matrika | 1844–1870 |  |  | 2 (N 2) |
 | [O Jámy 1772–1836, kniha č. 15663 (po obcích; Slavkovice snímky 24–36)](https://www.mza.cz/actapublica/matrika/detail/5719) | matrika | 1772–1836 |  |  | 3 (O 3) |
@@ -5771,7 +5774,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Josefský katastr 1787–1789, Babolky (obec Chlum, panství Letovice, Jihlavský kraj) – DGS 105918481, 121 snímků](https://www.familysearch.org/search/film/105918481) | pozemková kniha | 1787–1789 |  |  | 1 (K 1) |
 | [Babolky, stabilní katastr 1826 (D10, B00036) – protokoly parcel, DGS 106430968, 51 snímků](https://www.familysearch.org/search/film/106430968) | pozemková kniha | 1826 |  |  | 1 (K 1) |
 
-## Zemský archiv v Opavě (822)
+## Zemský archiv v Opavě (824)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
 |---|---|---|--:|--:|---|
@@ -6200,6 +6203,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [N Heltínov, Luboměř, Spálov 1784–1833, fara Spálov, sign. Od XI 3, inv. č. 7176 (tom. II)](https://digi.archives.cz/da/permalink?xid=be949d70-f13c-102f-8255-0050568c0263) | matrika | 1784–1833 |  |  | 1 (N 1) |
 | [N, Z, O Spálov, Luboměř, Heltínov, Klokočov, Klokočůvek, Barnov 1711–1784, fara Spálov, sign. Od XI 2, inv. č. 7175](https://digi.archives.cz/da/permalink?xid=be949de8-f13c-102f-8255-0050568c0263) | matrika | 1711–1784 |  |  | 1 (N 1) |
 | [O, I-O Potštát (Bodenstadt) 1786–1856, sign. Od VII 12](https://digi.archives.cz/da/permalink/be94aeb4-f13c-102f-8255-0050568c0263) | matrika | 1786–1856 |  |  | 1 (O 1) |
+| [Z Bílá Lhota, Červená Lhota, Doubravice, Hrabí, Moravičany, Obectov, Palonín, Řimice 1678–1771, sign. Mh V 10, inv. č. 7069](https://digi.archives.cz/da/permalink/be94d6a0-f13c-102f-8255-0050568c0263) | matrika | 1678–1771 |  |  | 1 (Z 1) |
 | [O, I-O Moravičany, Doubravice, Mitrovice, Nové Mlýny, Palonín 1799–1832, sign. Mh V 9, inv. č. 7068](https://digi.archives.cz/da/permalink?xid=be94d722-f13c-102f-8255-0050568c0263) | matrika | 1799–1832 |  |  | 2 (O 2) |
 | [O Moravičany 1678–1798](https://digi.archives.cz/da/permalink/be94d9ac-f13c-102f-8255-0050568c0263) | matrika | 1678–1798 |  |  | 2 (O 2) |
 | [Z Bouzov 1789–1831](https://digi.archives.cz/da/permalink/be94db78-f13c-102f-8255-0050568c0263) | matrika | 1789–1831 |  |  | 3 (Z 3) |
@@ -6213,7 +6217,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [O Bílá Lhota, Červená Lhota, Hrabí, Měník, Pateřín, Řimice, Trpín 1786–1839](https://digi.archives.cz/da/permalink/be94e37a-f13c-102f-8255-0050568c0263) | matrika | 1786–1839 |  |  | 2 (O 2) |
 | [N, I-N Moravičany, Doubravice, Mitrovice, Nové Mlýny, Palonín, Tkanovice 1799–1843, sign. Mh V 4, inv. č. 7063](https://digi.archives.cz/da/permalink?xid=be94e474-f13c-102f-8255-0050568c0263) | matrika | 1799–1843 |  |  | 1 (N 1) |
 | [N Moravičany 1756–1798](https://digi.archives.cz/da/permalink/be94e4ec-f13c-102f-8255-0050568c0263) | matrika | 1756–1798 |  |  | 3 (N 3) |
-| [N Moravičany 1678–1755](https://digi.archives.cz/da/permalink/be94e5b4-f13c-102f-8255-0050568c0263) | matrika | 1678–1755 |  |  | 3 (N 3) |
+| [N Moravičany 1678–1755](https://digi.archives.cz/da/permalink/be94e5b4-f13c-102f-8255-0050568c0263) | matrika | 1678–1755 |  |  | 8 (N 8) |
 | [Mh IV 1, inv. č. 7050, N 1647–1743, Z 1656–1743, O 1653–1743](https://digi.archives.cz/da/permalink?xid=be94e97e-f13c-102f-8255-0050568c0263) | matrika | 1647–1743 |  |  | 2 (N 2) |
 | [Z Bouzov, Bezděkov, Blažov a další obce fary 1832–1879](https://digi.archives.cz/da/permalink/be94eb22-f13c-102f-8255-0050568c0263) | matrika | 1832–1879 |  |  | 2 (Z 2) |
 | [N Bílá Lhota, Červená Lhota, Hrabí, Měník, Pateřín, Řimice (fara Bílá Lhota) 1863–1891](https://digi.archives.cz/da/permalink/be94eb9a-f13c-102f-8255-0050568c0263) | matrika | 1863–1891 |  |  | 3 (N 3) |
@@ -6279,13 +6283,14 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [N, Z, O Hněvotín, Topolany 1754–1781, sign. Ch II 3, inv. č. 6327](https://digi.archives.cz/da/permalink?xid=be964d0a-f13c-102f-8255-0050568c0263) | matrika |  |  |  | 1 (O 1) |
 | [O, I-O Bílsko, Dubčany, Haňovice, Cholina, Kluzov, Loučka, Myslechovice, Odrlice, Rozvadovice 1818–1853, sign. Ch I 21, inv. č. 6317](https://digi.archives.cz/da/permalink?xid=be965246-f13c-102f-8255-0050568c0263) | matrika | 1818–1853 |  |  | 3 (O 3) |
 | [Ch I 18, inv. č. 6314, zemřelí a oddaní 1759–1784](https://digi.archives.cz/da/permalink?xid=be9653ae-f13c-102f-8255-0050568c0263) | matrika | 1759–1784 |  |  | 10 (O 6 Z 4) |
-| [Ch I 17, inv. č. 6313, oddaní 1720–1758](https://digi.archives.cz/da/permalink?xid=be965444-f13c-102f-8255-0050568c0263) | matrika | 1720–1758 |  |  | 6 (O 6) |
-| [Z 1677–1719, O 1641–1645 a 1677–1706 Bílsko, Dubčany, Haňovice, Cholina, Chořelice, Chudobín, Kluzov, Loučka, Myslechovice, Nová Ves, Odrlice, Rozvadovice, Sobáčov, sign. Ch I 16, inv. č. 6312](https://digi.archives.cz/da/permalink?xid=be9654d0-f13c-102f-8255-0050568c0263) | matrika | 1641–1719 |  |  | 6 (O 3 Z 3) |
+| [Ch I 17, inv. č. 6313, oddaní 1720–1758](https://digi.archives.cz/da/permalink?xid=be965444-f13c-102f-8255-0050568c0263) | matrika | 1720–1758 |  |  | 7 (O 7) |
+| [Z 1677–1719, O 1641–1645 a 1677–1706 Bílsko, Dubčany, Haňovice, Cholina, Chořelice, Chudobín, Kluzov, Loučka, Myslechovice, Nová Ves, Odrlice, Rozvadovice, Sobáčov, sign. Ch I 16, inv. č. 6312](https://digi.archives.cz/da/permalink?xid=be9654d0-f13c-102f-8255-0050568c0263) | matrika | 1641–1719 |  |  | 13 (O 9 Z 4) |
 | [N, I-N Bílsko, Dubčany, Haňovice, Cholina, Kluzov, Loučka, Myslechovice, Odrlice, Rozvadovice 1818–1846, sign. Ch I 8, inv. č. 6304](https://digi.archives.cz/da/permalink?xid=be9658b8-f13c-102f-8255-0050568c0263) | matrika | 1818–1846 |  |  | 1 (N 1) |
 | [N, I-N Bílsko, Dubčany, Haňovice, Cholina, Kluzov, Loučka, Myslechovice, Odrlice, Rozvadovice 1784–1803, sign. Ch I 6, inv. č. 6302](https://digi.archives.cz/da/permalink/be965a20-f13c-102f-8255-0050568c0263) | matrika | 1784–1803 |  |  | 1 (N 1) |
 | [N Bílsko, Dubčany, Haňovice, Cholina, Chořelice, Chudobín, Kluzov, Loučka, Myslechovice, Nasobůrky, Odrlice, Rozvadovice, Sobáčov, Víska 1759–1784, sign. Ch I 5, inv. č. 6301](https://digi.archives.cz/da/permalink?xid=be965a98-f13c-102f-8255-0050568c0263) | matrika | 1759–1784 |  |  | 6 (N 6) |
 | [N Bílsko, Dubčany, Haňovice, Cholina, Chořelice, Chudobín, Kluzov, Loučka, Myslechovice, Nasobůrky, Odrlice, Rozvadovice, Sobáčov, Víska 1720–1758, sign. Ch I 4, inv. č. 6300](https://digi.archives.cz/da/permalink?xid=be965b24-f13c-102f-8255-0050568c0263) | matrika | 1720–1758 |  |  | 5 (N 5) |
-| [N Bílsko, Dubčany, Haňovice, Cholina, Chořelice, Chudobín, Kluzov, Loučka, Myslechovice, Nasobůrky, Nová Ves, Odrlice, Rozvadovice, Sobáčov, Víska 1666–1707, sign. Ch I 2, inv. č. 6298](https://digi.archives.cz/da/permalink?xid=be965c5a-f13c-102f-8255-0050568c0263) | matrika | 1666–1707 |  |  | 4 (N 4) |
+| [N, O Bílsko, Dubčany, Haňovice, Cholina, Chořelice, Chudobín, Kluzov, Loučka, Myslechovice, Nasobůrky, Odrlice, Rozvadovice, Sobáčov, Víska 1707–1719, sign. Ch I 3, inv. č. 6299](https://digi.archives.cz/da/permalink/be965bb0-f13c-102f-8255-0050568c0263) | matrika | 1707–1719 |  |  | 1 (N 1) |
+| [N Bílsko, Dubčany, Haňovice, Cholina, Chořelice, Chudobín, Kluzov, Loučka, Myslechovice, Nasobůrky, Nová Ves, Odrlice, Rozvadovice, Sobáčov, Víska 1666–1707, sign. Ch I 2, inv. č. 6298](https://digi.archives.cz/da/permalink?xid=be965c5a-f13c-102f-8255-0050568c0263) | matrika | 1666–1707 |  |  | 7 (N 7) |
 | [N Bílsko, Cakov, Dubčany, Haňovice, Cholina, Chořelice, Chudobín, Kluzov, Loučka, Myslechovice, Náklo, Nasobůrky, Nová Ves, Odrlice, Rozvadovice, Senice na Hané, Sobáčov, Vilémov, Víska 1614–1666, sig](https://digi.archives.cz/da/permalink?xid=be965cfa-f13c-102f-8255-0050568c0263) | matrika | 1614–1666 |  |  | 6 (N 6) |
 | [O, I-O Moravský Beroun, Čabová, Dětřichov nad Bystřicí, Nová Véska, Ondrášov, Sedm Dvorů, Stará Libavá 1740–1775, ř.-kat. farní úřad Moravský Beroun, sign. Dv VIII 11](https://digi.archives.cz/da/permalink?xid=be967e6a-f13c-102f-8255-0050568c0263) | matrika | 1740–1775 |  |  | 2 (O 2) |
 | [O, I-O Moravský Beroun, Čabová, Dětřichov nad Bystřicí, Nová Véska, Ondrášov, Sedm Dvorů, Stará Libavá 1776–1826, ř.-kat. farní úřad Moravský Beroun, sign. Dv VIII 12](https://digi.archives.cz/da/permalink?xid=be967f6e-f13c-102f-8255-0050568c0263) | matrika | 1776–1826 |  |  | 1 (O 1) |
