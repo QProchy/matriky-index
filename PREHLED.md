@@ -4,7 +4,7 @@ Stav k 1. 1. 2027 (generuje `python tools/prehled.py`).
 
 - **6790 knih** (matrika 6550, sčítání lidu 116, pozemková kniha 57, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
 - **40 146 stran** převedených strojově (PERO OCR), **7 699 259 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **505 607 zápisů přečtených očima**: narození 207941, sňatky 77802, úmrtí 164795, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47234
+- **505 616 zápisů přečtených očima**: narození 207950, sňatky 77802, úmrtí 164795, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47234
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -6372,7 +6372,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [N Spálov 1851–1883, Sv. IV](https://digi.archives.cz/da/permalink/be949c80-f13c-102f-8255-0050568c0263) | matrika | 1851–1883 |  |  | 4 (N 4) |
 | [N Spálov 1812–1850, Tom. III, sign. Od XI 4](https://digi.archives.cz/da/permalink/be949d02-f13c-102f-8255-0050568c0263) | matrika | 1812–1850 |  |  | 2 (N 2) |
 | [N Heltínov, Luboměř, Spálov 1784–1833, fara Spálov, sign. Od XI 3, inv. č. 7176 (tom. II)](https://digi.archives.cz/da/permalink?xid=be949d70-f13c-102f-8255-0050568c0263) | matrika | 1784–1833 |  |  | 1 (N 1) |
-| [N, Z, O Spálov, Luboměř, Heltínov, Klokočov, Klokočůvek, Barnov 1711–1784, fara Spálov, sign. Od XI 2, inv. č. 7175](https://digi.archives.cz/da/permalink?xid=be949de8-f13c-102f-8255-0050568c0263) | matrika | 1711–1784 |  |  | 499 (N 256 O 78 Z 165) |
+| [N, Z, O Spálov, Luboměř, Heltínov, Klokočov, Klokočůvek, Barnov 1711–1784, fara Spálov, sign. Od XI 2, inv. č. 7175](https://digi.archives.cz/da/permalink?xid=be949de8-f13c-102f-8255-0050568c0263) | matrika | 1711–1784 |  |  | 508 (N 265 O 78 Z 165) |
 | [O, I-O Potštát (Bodenstadt) 1786–1856, sign. Od VII 12](https://digi.archives.cz/da/permalink/be94aeb4-f13c-102f-8255-0050568c0263) | matrika | 1786–1856 |  |  | 1 (O 1) |
 | [Z Bílá Lhota, Červená Lhota, Doubravice, Hrabí, Moravičany, Obectov, Palonín, Řimice 1678–1771, sign. Mh V 10, inv. č. 7069](https://digi.archives.cz/da/permalink/be94d6a0-f13c-102f-8255-0050568c0263) | matrika | 1678–1771 |  |  | 2 (Z 2) |
 | [O, I-O Moravičany, Doubravice, Mitrovice, Nové Mlýny, Palonín 1799–1832, sign. Mh V 9, inv. č. 7068](https://digi.archives.cz/da/permalink?xid=be94d722-f13c-102f-8255-0050568c0263) | matrika | 1799–1832 |  |  | 2 (O 2) |
@@ -6823,6 +6823,15 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 |---|---|---|--:|--:|---|
 | [Židovský hřbitov Batelov – fotodokumentace náhrobků „Batelov Steinová 2012“ (Židovská obec Brno)](https://cemeteries.zob.cz/batelov) | náhrobky | 1748?–1935 |  |  | 442 (Z 442) |
 
+## matricula (4)
+
+| kniha | druh | roky | OCR stran | OCR řádků | očima |
+|---|---|---|--:|--:|---|
+| [Wien 14, Penzing, Taufbuch 01-50 (1911) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-50/) | matrika | 1911 |  |  | 1 (N 1) |
+| [Wien 14, Penzing, Taufbuch 01-52 (1913) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-52/) | matrika | 1913 |  |  | 1 (N 1) |
+| [Wien 14, Penzing, Taufbuch 01-55 (1917) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-55/) | matrika | 1917 |  |  | 1 (N 1) |
+| [Wien 5, St. Florian (Matzleinsdorf), Trauungsbuch 02-42 (1909) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/05-st-florian-matzleinsdorf/02-42/) | matrika | 1909 |  |  | 1 (O 1) |
+
 ## soalitomerice (41)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
@@ -6868,12 +6877,3 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Z 1795–1837, evangelický reformovaný (h. v.) farní sbor Krabčice, Sbírka matrik Severočeského kraje, sign. N39/14](https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:18223211:1295e72213a:-7f10) | matrika | 1795–1837 |  |  | 3 (Z 3) |
 | [O 1785–1837, evangelický reformovaný (h. v.) farní sbor Krabčice, Sbírka matrik Severočeského kraje, sign. N39/9](https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:18223211:1295e72213a:-7f1b) | matrika | 1785–1837 |  |  | 3 (O 3) |
 | [N 1795–1815, evangelický reformovaný (h. v.) farní sbor Krabčice, Sbírka matrik Severočeského kraje, sign. N39/2](https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:18223211:1295e72213a:-7f22) | matrika | 1795–1815 |  |  | 1 (N 1) |
-
-## matricula (4)
-
-| kniha | druh | roky | OCR stran | OCR řádků | očima |
-|---|---|---|--:|--:|---|
-| [Wien 14, Penzing, Taufbuch 01-50 (1911) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-50/) | matrika | 1911 |  |  | 1 (N 1) |
-| [Wien 14, Penzing, Taufbuch 01-52 (1913) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-52/) | matrika | 1913 |  |  | 1 (N 1) |
-| [Wien 14, Penzing, Taufbuch 01-55 (1917) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-55/) | matrika | 1917 |  |  | 1 (N 1) |
-| [Wien 5, St. Florian (Matzleinsdorf), Trauungsbuch 02-42 (1909) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/05-st-florian-matzleinsdorf/02-42/) | matrika | 1909 |  |  | 1 (O 1) |
