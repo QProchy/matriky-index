@@ -2,9 +2,9 @@
 
 Stav k 1. 1. 2027 (generuje `python tools/prehled.py`).
 
-- **6791 knih** (matrika 6551, sčítání lidu 116, pozemková kniha 57, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
+- **6792 knih** (matrika 6552, sčítání lidu 116, pozemková kniha 57, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
 - **40 146 stran** převedených strojově (PERO OCR), **7 699 259 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **505 741 zápisů přečtených očima**: narození 207988, sňatky 77809, úmrtí 164875, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47234
+- **505 889 zápisů přečtených očima**: narození 207988, sňatky 77957, úmrtí 164875, převody gruntů 1736, soupisy 6057, katastrální mapy 42, jiné 47234
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -2717,7 +2717,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Kolín, židovská matrika Z 1847–1865 (NA HBMa inv. 835)](https://zayt.org/collections/jewish-registers-1784-1949/z-835) | matrika | 1847–1865 |  |  | 5 (J 2 Z 3) |
 | [Kolín, židovská matrika Z 1866–1915, 1917–1949, NA HBMa inv. 836](https://zayt.org/collections/jewish-registers-1784-1949/z-836) | matrika | 1866–1949 |  |  | 1 (Z 1) |
 
-## SOA Praha – eBadatelna (720)
+## SOA Praha – eBadatelna (721)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
 |---|---|---|--:|--:|---|
@@ -2748,6 +2748,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Okrouhlice 05, kniha oddaných farnosti Okrouhlice 1806–1843](https://ebadatelna.soapraha.cz/d/10605/) | matrika | 1806–1843 |  |  | 1 (O 1) |
 | [Okrouhlice 06, kniha zemřelých farnosti Okrouhlice 1740–1805](https://ebadatelna.soapraha.cz/d/10606/) | matrika | 1740–1805 |  |  | 2 (Z 2) |
 | [Okrouhlice 07, kniha zemřelých farnosti Okrouhlice 1806–1845](https://ebadatelna.soapraha.cz/d/10607/) | matrika | 1806–1845 |  |  | 4 (Z 4) |
+| [Ořech 22 (eBadatelna 10702)](https://ebadatelna.soapraha.cz/d/10702/) | matrika | 1883–1900 |  |  | 148 (O 148) |
 | [Osov 04](https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10730) | matrika |  |  |  | 1 (O 1) |
 | [Ovčáry 03, N 1784–1832, oddíl Býchory](https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10790) | matrika | 1784–1832 |  |  | 2 (N 2) |
 | [Ovčáry 11, O 1784–1867, oddíl Býchory](https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10798) | matrika | 1784–1867 |  |  | 2 (O 2) |
