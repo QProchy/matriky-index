@@ -1,0 +1,11 @@
+archiv: "portafontium"
+kniha: "chvalenice-04"
+nazev: "Chválenice 04, Matrika zemřelých"
+url: "https://www.portafontium.eu/register/soap-pn/chvalenice-04"
+roky: "1717–1740"
+obsah: "úmrtí 1717–1740 (snímky 3–88); snímek = číslo snímku na portálu"
+poznamka: "kniha začíná 10. 9. 1717 a končí 29. 4. 1740; snímky 3L a 88R jsou bez zápisů"
+precteno_cele:
+  - snimky: "3R, 4–87, 88L"
+    typ: Z
+    cetl: chalda + claude-opus-5-6/medium 2027-01-01
