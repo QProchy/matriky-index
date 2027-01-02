@@ -1,0 +1,13 @@
+archiv: "vca"
+kniha: "653331ba"
+nazev: "Sbírka matrik Východočeského kraje, sign.: 1869, 1794-1823"
+farnost: "Svinčany"
+roky: "1794–1823"
+url: "https://aron.vychodoceskearchivy.cz/apu/653331ba-981c-436a-b34b-97d1b574213b"
+snimku: 77
+obsah: "snímek = číslo snímku na portálu; L/R = levá/pravá strana, zápis jde přes obě; jen oddaní, po vsích: Svinčany 3–14, Chrtníky 32–35, Jedousov 39–43, Svojšice 59, Ledec 68, Veselí 69–73"
+poznamka: "přečtena jen část knihy (28 snímků ze 77), tyto snímky celé; na snímku 41 je vložený list se svatbou, která je i v knize na snímku 40"
+precteno_cele:
+  - snimky: "3–14, 32–35, 39–41, 43, 59, 68–73"
+    typ: O
+    cetl: chalda, claude-opus-5-6/medium 2027-01-02
