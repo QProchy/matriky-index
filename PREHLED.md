@@ -2,9 +2,9 @@
 
 Stav k 2. 1. 2027 (generuje `python tools/prehled.py`).
 
-- **6814 knih** (matrika 6569, sčítání lidu 116, pozemková kniha 62, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
+- **6817 knih** (matrika 6569, sčítání lidu 119, pozemková kniha 62, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
 - **40 146 stran** převedených strojově (PERO OCR), **7 699 259 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **511 390 zápisů přečtených očima**: narození 209275, sňatky 78659, úmrtí 168085, převody gruntů 1821, soupisy 6096, katastrální mapy 42, jiné 47412
+- **511 409 zápisů přečtených očima**: narození 209286, sňatky 78664, úmrtí 168085, převody gruntů 1821, soupisy 6099, katastrální mapy 42, jiné 47412
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -5022,11 +5022,11 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Z Bohuslavice u Konice 1858–1887, kniha 8755](https://www.mza.cz/actapublica/matrika/detail/5490) | matrika | 1858–1887 |  |  | 2 (Z 2) |
 | [N Brodek u Prostějova 1849–1875 (fara Brodek u Prostějova, kniha 8786)](https://www.mza.cz/actapublica/matrika/detail/5512) | matrika | 1849–1875 |  |  | 1 (N 1) |
 | [Sbírka matrik, kniha 8857 (Drahany), N 1706–1772, O 1705–1772, Z 1704–1772](https://www.mza.cz/actapublica/matrika/detail/5555) | matrika | 1704–1772 |  |  | 5 (N 5) |
-| [Drahany N 1773–1819, Acta Publica id 5556 (obce Bousín, Drahany, Niva/Hartmanice, Otinoves, Rostěnice, Nebstich …)](https://www.mza.cz/actapublica/matrika/detail/5556) | matrika |  |  |  | 5 (N 5) |
-| [N Drahany 1820–1846, kniha 8859](https://www.mza.cz/actapublica/matrika/detail/5557) | matrika | 1820–1846 |  |  | 2 (N 2) |
+| [Drahany N 1773–1819, Acta Publica id 5556 (obce Bousín, Drahany, Niva/Hartmanice, Otinoves, Rostěnice, Nebstich …)](https://www.mza.cz/actapublica/matrika/detail/5556) | matrika |  |  |  | 11 (N 11) |
+| [N Drahany 1820–1846, kniha 8859](https://www.mza.cz/actapublica/matrika/detail/5557) | matrika | 1820–1846 |  |  | 4 (N 4) |
 | [N Drahany 1847–1875, kniha 8860 (Tom. IV)](https://www.mza.cz/actapublica/matrika/detail/5558) | matrika | 1847–1875 |  |  | 2 (N 2) |
 | [N Drahany 1874–1891, kniha 8863](https://www.mza.cz/actapublica/matrika/detail/5561) | matrika | 1874–1891 |  |  | 2 (N 2) |
-| [O Drahany 1773–1849, kniha 8872](https://www.mza.cz/actapublica/matrika/detail/5563) | matrika | 1773–1849 |  |  | 3 (O 3) |
+| [O Drahany 1773–1849, kniha 8872](https://www.mza.cz/actapublica/matrika/detail/5563) | matrika | 1773–1849 |  |  | 7 (O 7) |
 | [O Drahany 1850–1882, kniha 8873 (Tom. III)](https://www.mza.cz/actapublica/matrika/detail/5564) | matrika | 1850–1882 |  |  | 2 (O 2) |
 | [O Drahany 1883–1906, kniha 8874 (Tom. V)](https://www.mza.cz/actapublica/matrika/detail/5565) | matrika | 1883–1906 |  |  | 1 (O 1) |
 | [Drahany, kniha 8877 (orig. M 1408), zemřelí 1773–1835 (svazek II)](https://www.mza.cz/actapublica/matrika/detail/5572) | matrika | 1773–1835 |  |  | 1 (Z 1) |
@@ -5085,7 +5085,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Telč, kniha 6995, zemřelí 1729–1783](https://www.mza.cz/actapublica/matrika/detail/5954) | matrika | 1729–1783 |  |  | 2 (Z 2) |
 | [O Svitávka 1886–1912, kniha č. 829 (oddíly podle obcí; Svitávka sn. 1–82)](https://www.mza.cz/actapublica/matrika/detail/60) | matrika | 1886–1912 |  |  | 1 (O 1) |
 | [N, O, Z Protivanov 1706–1747, kniha 9641](https://www.mza.cz/actapublica/matrika/detail/6016) | matrika | 1706–1747 |  |  | 1 (N 1) |
-| [N Protivanov 1802–1828, kniha 9645](https://www.mza.cz/actapublica/matrika/detail/6020) | matrika | 1802–1828 |  |  | 2 (N 2) |
+| [N Protivanov 1802–1828, kniha 9645](https://www.mza.cz/actapublica/matrika/detail/6020) | matrika | 1802–1828 |  |  | 3 (N 3) |
 | [N Protivanov 1829–1850, kniha 9646](https://www.mza.cz/actapublica/matrika/detail/6021) | matrika | 1829–1850 |  |  | 2 (N 2) |
 | [N Protivanov 1851–1865, kniha 9647](https://www.mza.cz/actapublica/matrika/detail/6022) | matrika | 1851–1865 |  |  | 1 (N 1) |
 | [N Protivanov 1866–1883, kniha 9648](https://www.mza.cz/actapublica/matrika/detail/6023) | matrika | 1866–1883 |  |  | 2 (N 2) |
@@ -5096,7 +5096,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [E 67, kniha 9720 (II), oddaní 1816–1842](https://www.mza.cz/actapublica/matrika/detail/6068) | matrika | 1816–1842 |  |  | 1 (O 1) |
 | [E 67, kniha 9728, zemřelí 1804–1830](https://www.mza.cz/actapublica/matrika/detail/6071) | matrika | 1804–1830 |  |  | 2 (Z 2) |
 | [N Smržice, kniha 9737](https://www.mza.cz/actapublica/matrika/detail/6086) | matrika |  |  |  | 1 (N 1) |
-| [N Stražisko 1858–1873, kniha 9755](https://www.mza.cz/actapublica/matrika/detail/6091) | matrika | 1858–1873 |  |  | 1 (N 1) |
+| [N Stražisko 1858–1873, kniha 9755](https://www.mza.cz/actapublica/matrika/detail/6091) | matrika | 1858–1873 |  |  | 2 (N 2) |
 | [N, O Šubířov 1797–1833, kniha 9781a](https://www.mza.cz/actapublica/matrika/detail/6108) | matrika | 1797–1833 |  |  | 2 (N 2) |
 | [N Šubířov 1834–1875, kniha 9781b](https://www.mza.cz/actapublica/matrika/detail/6109) | matrika | 1834–1875 |  |  | 4 (N 4) |
 | [O Šubířov 1835–1875, kniha 9786b](https://www.mza.cz/actapublica/matrika/detail/6111) | matrika | 1835–1875 |  |  | 2 (O 2) |
@@ -5617,7 +5617,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [596](http://digi.nacr.cz/prihlasky2/index.php?action=link&ref=czarch:CZ-100000010:874&karton=596&folium=258) | policejní přihlášky |  |  |  | 4 (S 4) |
 | [Konskripce pražského policejního ředitelství 1850–1914, karton 735 (Národní archiv, Policejní ředitelství Praha I)](https://digi.nacr.cz/prihlasky2/index.php?action=link&ref=czarch:CZ-100000010:874&karton=735&folium=84) | policejní přihlášky |  |  |  | 4 (S 4) |
 
-## FamilySearch – digitalizované fondy českých archivů (336)
+## FamilySearch – digitalizované fondy českých archivů (339)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
 |---|---|---|--:|--:|---|
@@ -5878,10 +5878,13 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sčítání lidu 1869, Poníkev, sada 227102010-001200-000543-000869-000304-01-OL0764 – DGS 100139397](https://www.familysearch.org/search/film/100139397) | sčítání lidu | 1869 |  |  | 1 (S 1) |
 | [Sčítání lidu 1857, Rakůvka (Malá Raková), sada 227102010-001200-000543-000869-000188-01-OL0646 – DGS 100139409](https://www.familysearch.org/search/film/100139409) | sčítání lidu | 1857 |  |  | 1 (S 1) |
 | [Sčítání lidu 1857, Poníkev, sada 227102010-001200-000543-000869-000185-01-OL0643 – DGS 100139417](https://www.familysearch.org/search/film/100139417) | sčítání lidu | 1857 |  |  | 1 (S 1) |
+| [Sčítání lidu 1857, Maleny, okres Litovel – DGS 100139434](https://www.familysearch.org/search/film/100139434) | sčítání lidu | 1857 |  |  | 1 (S 1) |
 | [Sčítání lidu 1857, Hvozd, sada 227102010-001200-000543-000869-000127-01-OL0584 – DGS 100139437](https://www.familysearch.org/search/film/100139437) | sčítání lidu | 1857 |  |  | 6 (S 6) |
+| [Sčítání lidu 1857, Luká, sada 227102010-001200-000543-000869-000157-01-OL0615 – DGS 100139590](https://www.familysearch.org/search/film/100139590) | sčítání lidu | 1857 |  |  | 1 (S 1) |
 | [Sčítání lidu 1857, Ludmírov, sada 227102010-001200-000543-000869-000156-01-OL0614 – DGS 100139592](https://www.familysearch.org/search/film/100139592) | sčítání lidu | 1857 |  |  | 1 (S 1) |
 | [Sčítání lidu 1869, Vojtěchov, sada 227102010-001200-000543-000869-000334-01-OL0795 – DGS 100139853](https://www.familysearch.org/search/film/100139853) | sčítání lidu | 1869 |  |  | 3 (S 3) |
 | [Sčítání lidu 1869, Raková u Konice, sada 227102010-001200-000543-000869-000306-01-OL0766 – DGS 100139862](https://www.familysearch.org/search/film/100139862) | sčítání lidu | 1869 |  |  | 1 (S 1) |
+| [Sčítání lidu 1869, Maleny, okres Litovel – DGS 100139870](https://www.familysearch.org/search/film/100139870) | sčítání lidu | 1869 |  |  | 1 (S 1) |
 | [Sčítání lidu 1869, Rakůvka (Malá Raková), sada 227102010-001200-000543-000869-000307-01-OL0767 – DGS 100139876](https://www.familysearch.org/search/film/100139876) | sčítání lidu | 1869 |  |  | 1 (S 1) |
 | [Sčítání lidu 1857, Raková u Konice, sada 227102010-001200-000543-000869-000187-01-OL0645 – DGS 100139886](https://www.familysearch.org/search/film/100139886) | sčítání lidu | 1857 |  |  | 1 (S 1) |
 | [Sčítání lidu 1857, Ladín, sada 227102010-001200-000543-000869-000149-01-OL0606 – DGS 100139892](https://www.familysearch.org/search/film/100139892) | sčítání lidu | 1857 |  |  | 1 (S 1) |
@@ -6463,7 +6466,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [N, I-N 1809–1832, sign. Ch VII 4, inv. č. 6405](https://digi.archives.cz/da/permalink?xid=be962492-f13c-102f-8255-0050568c0263) | matrika |  |  |  | 2 (N 2) |
 | [N, I-N 1784–1808, sign. Ch VII 3, inv. č. 6404](https://digi.archives.cz/da/permalink?xid=be96251e-f13c-102f-8255-0050568c0263) | matrika |  |  |  | 2 (N 2) |
 | [O, I-O Chořelice 1785–1864, sign. Ch VI 15, inv. č. 6390](https://digi.archives.cz/da/permalink?xid=be962b7c-f13c-102f-8255-0050568c0263) | matrika | 1785–1864 |  |  | 1 (O 1) |
-| [N, I-N Červenka, Chořelice, Tři Dvory 1785–1863, sign. Ch VI 8, inv. č. 6383](https://digi.archives.cz/da/permalink?xid=be962f64-f13c-102f-8255-0050568c0263) | matrika | 1785–1863 |  |  | 2 (N 2) |
+| [N, I-N Červenka, Chořelice, Tři Dvory 1785–1863, sign. Ch VI 8, inv. č. 6383](https://digi.archives.cz/da/permalink?xid=be962f64-f13c-102f-8255-0050568c0263) | matrika | 1785–1863 |  |  | 3 (N 3) |
 | [O, I-O Křelov 1855–1883, sign. Ch V 13, inv. č. 6371](https://digi.archives.cz/da/permalink?xid=be963572-f13c-102f-8255-0050568c0263) | matrika | 1855–1883 |  |  | 3 (O 3) |
 | [O Břuchotín, Křelov, Řepčín, Skrbeň 1829–1854, sign. Ch V 12, inv. č. 6370](https://digi.archives.cz/da/permalink?xid=be9635ea-f13c-102f-8255-0050568c0263) | matrika | 1829–1854 |  |  | 1 (O 1) |
 | [O Křelov 1793–1828, sign. Ch V 11, inv. č. 6369 (němčina)](https://digi.archives.cz/da/permalink?xid=be96366c-f13c-102f-8255-0050568c0263) | matrika | 1793–1828 |  |  | 1 (O 1) |
@@ -6536,7 +6539,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Z 1866–1895, římskokatolická fara Kojetín, sign. Km VI 22, inv. č. 9844 (371 snímků, dvoustrany; sn. 24 = str. 46–47, červen–červenec 1869, sn. 42 = říjen 1871)](https://digi.archives.cz/da/permalink?xid=be98547e-f13c-102f-8255-0050568c0263) | matrika | 1866–1895 |  |  | 1 (Z 1) |
 | [N Bílá Lhota, Červená Lhota, Hrabí, Měník, Pateřín, Řimice (fara Bílá Lhota) 1892–1915](https://digi.archives.cz/da/permalink/be98689c-f13c-102f-8255-0050568c0263) | matrika | 1892–1915 |  |  | 1 (N 1) |
 | [O Bílá Lhota, Červená Lhota, Hrabí, Měník, Pateřín, Řimice (fara Bílá Lhota) 1882–1911](https://digi.archives.cz/da/permalink/be986914-f13c-102f-8255-0050568c0263) | matrika | 1882–1911 |  |  | 1 (O 1) |
-| [O Doubravice 1833–1925, sign. Mh V 14, inv. č. 9892](https://digi.archives.cz/da/permalink?xid=be986ab8-f13c-102f-8255-0050568c0263) | matrika | 1833–1925 |  |  | 1 (O 1) |
+| [O Doubravice 1833–1925, sign. Mh V 14, inv. č. 9892](https://digi.archives.cz/da/permalink?xid=be986ab8-f13c-102f-8255-0050568c0263) | matrika | 1833–1925 |  |  | 2 (O 2) |
 | [Z Přerov 1910–1922, sv. VIII, sign. Př I 43, inv. č. 9927](https://digi.archives.cz/da/permalink/be987a94-f13c-102f-8255-0050568c0263) | matrika |  |  |  | 1 (Z 1) |
 | [O Pňovice 1861–1913, sign. Št XI 14, inv. č. 10017](https://digi.archives.cz/da/permalink?xid=be98a5c8-f13c-102f-8255-0050568c0263) | matrika |  |  |  | 1 (O 1) |
 | [O Chválkovice, Týneček, Pavlovičky, Bělidla 1874–1918, sign. VB IX 12, inv. č. 10080](https://digi.archives.cz/da/permalink?xid=be98c4e0-f13c-102f-8255-0050568c0263) | matrika |  |  |  | 3 (O 3) |
@@ -6847,15 +6850,6 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 |---|---|---|--:|--:|---|
 | [Židovský hřbitov Batelov – fotodokumentace náhrobků „Batelov Steinová 2012“ (Židovská obec Brno)](https://cemeteries.zob.cz/batelov) | náhrobky | 1748?–1935 |  |  | 442 (Z 442) |
 
-## matricula (4)
-
-| kniha | druh | roky | OCR stran | OCR řádků | očima |
-|---|---|---|--:|--:|---|
-| [Wien 14, Penzing, Taufbuch 01-50 (1911) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-50/) | matrika | 1911 |  |  | 1 (N 1) |
-| [Wien 14, Penzing, Taufbuch 01-52 (1913) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-52/) | matrika | 1913 |  |  | 1 (N 1) |
-| [Wien 14, Penzing, Taufbuch 01-55 (1917) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-55/) | matrika | 1917 |  |  | 1 (N 1) |
-| [Wien 5, St. Florian (Matzleinsdorf), Trauungsbuch 02-42 (1909) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/05-st-florian-matzleinsdorf/02-42/) | matrika | 1909 |  |  | 1 (O 1) |
-
 ## soalitomerice (41)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
@@ -6901,3 +6895,12 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Z 1795–1837, evangelický reformovaný (h. v.) farní sbor Krabčice, Sbírka matrik Severočeského kraje, sign. N39/14](https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:18223211:1295e72213a:-7f10) | matrika | 1795–1837 |  |  | 3 (Z 3) |
 | [O 1785–1837, evangelický reformovaný (h. v.) farní sbor Krabčice, Sbírka matrik Severočeského kraje, sign. N39/9](https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:18223211:1295e72213a:-7f1b) | matrika | 1785–1837 |  |  | 3 (O 3) |
 | [N 1795–1815, evangelický reformovaný (h. v.) farní sbor Krabčice, Sbírka matrik Severočeského kraje, sign. N39/2](https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:18223211:1295e72213a:-7f22) | matrika | 1795–1815 |  |  | 1 (N 1) |
+
+## matricula (4)
+
+| kniha | druh | roky | OCR stran | OCR řádků | očima |
+|---|---|---|--:|--:|---|
+| [Wien 14, Penzing, Taufbuch 01-50 (1911) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-50/) | matrika | 1911 |  |  | 1 (N 1) |
+| [Wien 14, Penzing, Taufbuch 01-52 (1913) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-52/) | matrika | 1913 |  |  | 1 (N 1) |
+| [Wien 14, Penzing, Taufbuch 01-55 (1917) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/14-penzing/01-55/) | matrika | 1917 |  |  | 1 (N 1) |
+| [Wien 5, St. Florian (Matzleinsdorf), Trauungsbuch 02-42 (1909) (Matricula Online)](https://data.matricula-online.eu/de/oesterreich/wien/05-st-florian-matzleinsdorf/02-42/) | matrika | 1909 |  |  | 1 (O 1) |
