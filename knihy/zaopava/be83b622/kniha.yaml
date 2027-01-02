@@ -1,0 +1,16 @@
+archiv: "zaopava"
+kniha: "be83b622"
+nazev: "Z, I-Z Lagnov 1835–1872, inv. č. 304, sign. Bi VI 28"
+signatura: "Bi VI 28"
+druh: "matrika"
+farnost: "Klimkovice"
+roky: "1835–1872"
+url: "https://digi.archives.cz/da/permalink?xid=be83b622-f13c-102f-8255-0050568c0263"
+snimku: 69
+obsah: "Z 1–47 (úmrtí 1835–1872), rejstřík 48–69; snímek = pořadové číslo skenu v prohlížeči ZA Opava, shoduje se s foliem"
+pismo: "němčina, kurent a latinka, tištěná tabulka"
+precteno_cele:
+  - snimky: "1–5"
+    typ: Z
+    cetl: PecaKL + claude-opus-5-6/medium 2027-01-01
+    poznamka: počty zápisů 1835–1838 souhlasí s ročními součty farářů, jména porovnána s rejstříkem na konci knihy
