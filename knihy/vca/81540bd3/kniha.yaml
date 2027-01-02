@@ -1,0 +1,19 @@
+archiv: "vca"
+kniha: "81540bd3"
+nazev: "Sbírka matrik Východočeského kraje, sign.: 857, 1721-1759"
+farnost: "Heřmanův Městec"
+roky: "1721–1759"
+url: "https://aron.vychodoceskearchivy.cz/apu/81540bd3-8b4e-4937-a4a6-685ef09dec57"
+snimku: 590
+obsah: "snímek = číslo snímku na portálu, L a R = levá a pravá strana; narození od začátku, sňatky kolem sn. 345–424, zemřelí kolem sn. 450–584; česky s latinskými výrazy, od poloviny roku 1754 latinsky v tabulce; i obvod Morašice"
+poznamka: "přečtena jen část knihy (80 snímků z 590), tyto snímky celé; sn. 152 je totéž co 151 a sn. 267 totéž co 266"
+precteno_cele:
+  - snimky: "140–141, 148–151, 153, 221–222, 231–232, 240–241, 244, 248, 255, 261–262, 264–266, 268, 270, 276, 284, 290–292, 294, 296, 300–301, 309–311, 315–316, 318–320, 322–323"
+    typ: N
+    cetl: chalda, claude-opus-5-6/medium 2027-01-02
+  - snimky: "345, 350–352, 379–382, 397, 402, 411–413, 419–420, 422, 424"
+    typ: O
+    cetl: chalda, claude-opus-5-6/medium 2027-01-02
+  - snimky: "450, 464–465, 476–477, 519–520, 526–528, 568–569, 575, 577–584"
+    typ: Z
+    cetl: chalda, claude-opus-5-6/medium 2027-01-02
