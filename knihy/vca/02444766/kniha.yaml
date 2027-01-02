@@ -1,0 +1,16 @@
+archiv: "vca"
+kniha: "02444766"
+nazev: "Sbírka matrik Východočeského kraje, sign.: 1866, 1794-1823"
+farnost: "Svinčany"
+roky: "1794–1823"
+url: "https://aron.vychodoceskearchivy.cz/apu/02444766-9cc9-4a85-805c-5477e50d3b86"
+snimku: 351
+obsah: "snímek = číslo snímku na portálu; zápis jde přes celou dvoustranu (L = začátek vlevo); jen narození, po vsích; z přečtených snímků: Svinčany 4–80, Chrtníky 84–85, 155–157, Jedousov 88, 158–161, Stojice 201, Veselí 246, 318–338, Svojšice 273–282, Ledec 316–317"
+poznamka: "přečtena jen část knihy (51 snímků z 351), tyto snímky celé; snímek 327 je druhá fotka dvoustrany 326 bez vloženého lístku"
+precteno_cele:
+  - snimky: "4, 8, 12, 15, 16, 22, 23, 30, 31, 32, 80, 84, 85, 88, 155, 156, 157, 158, 159, 160, 161, 201, 246, 273, 276, 279, 280, 282, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338"
+    typ: N
+    cetl: chalda, claude-opus-5-6/medium 2027-01-02
+  - snimky: "336L"
+    typ: Z
+    cetl: chalda, claude-opus-5-6/medium 2027-01-02
