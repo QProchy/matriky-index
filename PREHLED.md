@@ -2,9 +2,9 @@
 
 Stav k 2. 1. 2027 (generuje `python tools/prehled.py`).
 
-- **6818 knih** (matrika 6570, sčítání lidu 119, pozemková kniha 62, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
+- **6819 knih** (matrika 6571, sčítání lidu 119, pozemková kniha 62, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, kronika 1, náhrobky 1)
 - **40 146 stran** převedených strojově (PERO OCR), **7 699 259 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **511 762 zápisů přečtených očima**: narození 209289, sňatky 78664, úmrtí 168435, převody gruntů 1821, soupisy 6099, katastrální mapy 42, jiné 47412
+- **513 589 zápisů přečtených očima**: narození 210248, sňatky 78893, úmrtí 169074, převody gruntů 1821, soupisy 6099, katastrální mapy 42, jiné 47412
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -864,7 +864,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Žinkovy 12](https://www.portafontium.eu/register/soap-pn/zinkovy-12) | matrika | 1740–1784 |  |  | 9 (J 9) |
 | [Zvíkovec 07, Matrika oddaných Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/zvikovec-07) | matrika | 1687–1765 |  |  | 1 (O 1) |
 
-## SOA Zámrsk – Východočeské archivy (ARON) (1754)
+## SOA Zámrsk – Východočeské archivy (ARON) (1755)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
 |---|---|---|--:|--:|---|
@@ -1716,6 +1716,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sbírka matrik Východočeského kraje, sign.: 2111, 1725-1785 – Choceň ZEMŘELÝCH](https://aron.vychodoceskearchivy.cz/apu/8149affc-cf2a-4471-8ce7-658bac3111ac) | matrika | 1725–1785 |  |  | 1 (Z 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 147-4313 (poř.č. 10364), 1787-1855](https://aron.vychodoceskearchivy.cz/apu/8149b827-4b19-4c27-ac00-0139af19bec9) | rejstřík | 1787–1855 |  |  | 1 (J 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 53-12 (poř.č. 3660), 1785-1824](https://aron.vychodoceskearchivy.cz/apu/814ab462-66d1-40dd-890a-f137899e8efe) | matrika |  |  |  | 1 (N 1) |
+| [Sbírka matrik Východočeského kraje, sign.: 857, 1721-1759](https://aron.vychodoceskearchivy.cz/apu/81540bd3-8b4e-4937-a4a6-685ef09dec57) | matrika | 1721–1759 |  |  | 1827 (N 959 O 229 Z 639) |
 | [Sbírka matrik Východočeského kraje, sign.: 2327 (poř.č. 2430), 1819-1843 – římskokatolická matrika NAROZENÝCH, Havlíčkův Brod fol. 461 židovské zápisy 1826-1847](https://aron.vychodoceskearchivy.cz/apu/8155b685-765c-4594-91e9-f0153734bf3c) | matrika | 1819–1843 |  |  | 1 (N 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 12-4 (poř.č. 457), 6.1784-6.1853](https://aron.vychodoceskearchivy.cz/apu/816b61d4-3bc4-4c30-bf85-e65a7ae148f8) | matrika | 1784–1853 |  |  | 1 (O 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 4-11 (poř.č. 157), 1746-1780](https://aron.vychodoceskearchivy.cz/apu/8182c1fa-f389-4af3-b70e-b9bf786d34fe) | matrika |  |  |  | 4 (Z 4) |
