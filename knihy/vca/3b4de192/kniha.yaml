@@ -1,0 +1,13 @@
+archiv: "vca"
+kniha: "3b4de192"
+nazev: "Sbírka matrik Východočeského kraje, sign.: 4405, 1844-1892"
+farnost: "Svinčany"
+roky: "1844–1892"
+url: "https://aron.vychodoceskearchivy.cz/apu/3b4de192-fd8b-496d-9018-26e7431e25b0"
+snimku: 146
+obsah: "snímek = číslo snímku na portálu; zápis jde přes celou dvoustranu (L = začátek vlevo); jen narození, Lepějovice a Veselí; přečtené snímky 82–108 jsou Veselí 1870–1880"
+poznamka: "přečtena jen část knihy (27 snímků z 146), tyto snímky celé"
+precteno_cele:
+  - snimky: "82–108"
+    typ: N
+    cetl: chalda, claude-opus-5-6/medium 2027-01-02
