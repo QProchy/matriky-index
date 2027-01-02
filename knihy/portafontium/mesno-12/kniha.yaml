@@ -1,0 +1,13 @@
+archiv: "portafontium"
+kniha: "mesno-12"
+nazev: "Mešno 12, Matrika zemřelých"
+farnost: "Mešno"
+roky: "1847–1892"
+url: "https://www.portafontium.eu/register/soap-pn/mesno-12"
+snimku: 232
+obsah: "snímek = číslo snímku na portálu; kniha zemřelých dělená po vsích, zápis jde přes celou dvoustranu (L = začátek vlevo); přečtené snímky 100–155 jsou Nevid 1847–1892, snímek 156 je začátek Kakejcova 1847–1848; snímek 116 je stejná strana jako 115 s vloženým listem"
+poznamka: "přečtena jen část knihy (57 snímků z 232), tyto snímky celé; zápisy Nevidu pokračují na jiném místě knihy"
+precteno_cele:
+  - snimky: "100L, 101L, 102L, 103L, 104L, 105L, 106L, 107L, 108L, 109L, 110L, 111L, 112L, 113L, 114L, 115L, 117L, 118L, 119L, 120L, 121L, 122L, 123L, 124L, 125L, 126L, 127L, 128L, 129L, 130L, 131L, 132L, 133L, 134L, 135L, 136L, 137L, 138L, 139L, 140L, 141L, 142L, 143L, 144L, 145L, 146L, 147L, 148L, 149L, 150L, 151L, 152L, 153L, 154L, 155L, 156L"
+    typ: Z
+    cetl: chalda, claude-opus-5-6/medium 2027-01-02
