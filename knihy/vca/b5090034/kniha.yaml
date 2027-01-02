@@ -1,0 +1,13 @@
+archiv: "vca"
+kniha: "b5090034"
+nazev: "Sbírka matrik Východočeského kraje, sign.: 1767, 1844-11.1867"
+farnost: "Choltice"
+roky: "1844–1867"
+url: "https://aron.vychodoceskearchivy.cz/apu/b5090034-2129-4212-9d29-3f861ae22405"
+snimku: 69
+obsah: "snímek = číslo snímku na portálu; L/R = levá/pravá strana, zápis jde přes obě; Choltice a Luhy: O 4–68"
+poznamka: "přečtené všechny zápisy knihy; rok 1866 je bez svateb"
+precteno_cele:
+  - snimky: "4–68"
+    typ: O
+    cetl: chalda, claude-opus-5-6/medium 2027-01-02
