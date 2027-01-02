@@ -2,13 +2,13 @@
 
 Stav k 2. 1. 2027 (generuje `python tools/prehled.py`).
 
-- **6861 knih** (matrika 6608, sčítání lidu 122, pozemková kniha 62, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, berní rula 3, noviny 3, kronika 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, náhrobky 1)
+- **6862 knih** (matrika 6608, sčítání lidu 122, pozemková kniha 62, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, kronika 4, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, náhrobky 1)
 - **40 146 stran** převedených strojově (PERO OCR), **7 699 259 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **516 270 zápisů přečtených očima**: narození 210880, sňatky 79337, úmrtí 170574, převody gruntů 1821, soupisy 6112, katastrální mapy 42, jiné 47504
+- **516 279 zápisů přečtených očima**: narození 210880, sňatky 79337, úmrtí 170574, převody gruntů 1821, soupisy 6112, katastrální mapy 42, jiné 47513
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
-## SOA Plzeň – Porta fontium (866)
+## SOA Plzeň – Porta fontium (867)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
 |---|---|---|--:|--:|---|
@@ -344,6 +344,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Kralovice 20, Matrika narozených Matrika oddaných Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/kralovice-20) | matrika |  |  |  | 2 (N 1 Z 1) |
 | [Kralovice 39, Matrika narozených Matrika oddaných Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/kralovice-39) | matrika |  |  |  | 4 (N 2 Z 2) |
 | [Kralovice – okresní úřad 10 (Kralovice, Kožlany, Bohy, Břežany: O 1931–1947)](https://www.portafontium.eu/register/soap-pn/kralovice-okresni-urad-10) | matrika | 1931–1947 |  |  | 1 (O 1) |
+| [Pamětní kniha obce Bojanovice 1927–1939 (SOkA Klatovy)](https://www.portafontium.eu/chronicle/soap-kt/00713-obec-bojanovice-1927-1939) | kronika |  |  |  | 9 (J 9) |
 | [Památník četnické stanice Rabí 1849–1949 (SOkA Klatovy)](https://www.portafontium.eu/chronicle/soap-kt/02516-cetnici-rabi-1849-1949) | kronika |  |  |  | 2 (J 2) |
 | [Kronika školy Malý Bor 1880–1916 (SOkA Klatovy)](https://www.portafontium.eu/chronicle/soap-kt/01339-skola-maly-bor-1880-1916) | kronika |  |  |  | 2 (J 2) |
 | [Kvasňovice 01](https://www.portafontium.eu/register/soap-pn/kvasnovice-01) | matrika | 1738–1765 | 122 | 16910 | 240 (J 3 N 141 O 78 Z 18) |
