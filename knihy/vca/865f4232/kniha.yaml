@@ -1,0 +1,13 @@
+archiv: "vca"
+kniha: "865f4232"
+nazev: "Sbírka matrik Východočeského kraje, sign.: 1873, 1824-1850"
+farnost: "Svinčany"
+roky: "1824–1850"
+url: "https://aron.vychodoceskearchivy.cz/apu/865f4232-f8d7-438c-8954-265f25954971"
+snimku: 132
+obsah: "snímek = číslo snímku na portálu; L/R = levá/pravá strana; jen zemřelí, po vsích: Svinčany 12, 21, Chrtníky 23–24, 85–95, Horní Raškovice (v knize Skály) 27–33, Svojšice a Cihelna 25–26, 57–73, Ledec 75–76, Jedousov 96–98, Veselí 109–123"
+poznamka: "přečtena jen část knihy (33 snímků ze 132), tyto snímky celé; strany 23L, 24R a 25L jsou prázdné"
+precteno_cele:
+  - snimky: "12, 21, 23R, 24L, 25R, 26–28, 33, 57–61, 71–73, 75–76, 85–86, 90, 92–98, 109, 112, 119, 123"
+    typ: Z
+    cetl: chalda, claude-opus-5-6/medium 2027-01-02
